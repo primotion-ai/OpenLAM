@@ -1,0 +1,8 @@
+# Selected versions observed in the Python 3.12 CPU check. External source trees are separate.
+torch==2.9.1
+numpy==1.26.4
+einops==0.8.2
+safetensors==0.8.0
+omegaconf==2.4.0
+pyyaml==6.0.5
+pytest==9.2.0

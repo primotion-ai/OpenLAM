@@ -1,0 +1,57 @@
+# Table 17, A4: independent per-camera 7168 -> 4096, full_mutual, LA weight 0.1.
+# Defaults use 32 GPUs. Auto fields follow the merged configuration.
+defaults:
+  - dexjocox-la4096-clean50k-perview-p2-velocity-bs1024
+  - _self_
+
+hydra:
+  searchpath:
+    - file://${oc.env:DEXJOCO_CODE_ROOT}/presets/downstream
+
+downstream:
+  method: dexjocox_per_view_ablation
+  ablation_id: 4
+  nodes: 4
+  gpus: 8
+
+model:
+  architecture:
+    attention_mask_mode: auto
+    video_attention_mask_mode: first_frame_causal
+
+training:
+  gradient_checkpointing_layers: ${oc.decode:${oc.env:DEXJOCO_REMAT_LAYERS,30}}
+  speed_preset: ${oc.env:DEXJOCO_CODE_ROOT}/dexjocox/scripts/fast.env
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  num_epochs: null
+  max_steps: 10000
+  # Match the historical checkpoint interval in sample count: 1024*1000 = 512*2000.
+  save_steps: 2000
+  save_at_epoch_ends: [5]
+  keep_last_k_ckpts: 6
+  save_full_states_for_resume: true
+  retain_full_states_on_completion: true
+
+la:
+  implementation: auto
+  token_layout: per_view
+  cameras: [front, wrist_left, wrist_right]
+  per_view_input_dim: 7168
+  noise_space_dim: 21504
+  hidden_dim: 4096
+  ffn_dim: auto
+  joint_attention_dim: 3072
+  tokens: 96
+  attention_mode: full_mutual
+  loss_weight: 0.1
+  prediction_type: velocity
+  normalization: train_moments_v1
+  independent_timestep: true
+  frame_gap: 1
+  tail_input: repeat_last_transition
+
+project:
+  seed: 42
+  wandb:
+    run_name: auto

@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "frames": 17,
+  "size": 256,
+  "mix": {
+    "oxe": 24,
+    "rt1": 16,
+    "nuscenes": 12,
+    "sekai": 12,
+    "mira93k": 12,
+    "gameplay_rgb": 12,
+    "navigation_rgb": 12
+  },
+  "steps": 3000,
+  "global_batch": 32,
+  "micro_batch_size": 2,
+  "prefetch_steps": 8,
+  "decode_workers": 3,
+  "lr": 1e-05,
+  "align_steps": 0,
+  "native_probability": 0.2,
+  "dropout": 0.1,
+  "action_loss_weight": 0.05,
+  "cosine_weight": 0.1,
+  "save_every": 500
+}

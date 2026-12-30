@@ -1,0 +1,12 @@
+# Python 3.12 CPU checks only. Use a separate environment for pi0.5.
+# See docs/REAL_ROBOT.md for the pinned OpenWAM source and the GPU training setup.
+-r core-cpu.txt
+torchvision==0.24.1
+accelerate==1.16.0
+transformers==5.5.4
+diffusers==0.38.0
+pillow==12.3.0
+imageio==2.39.0
+ftfy==6.3.1
+sentencepiece==0.2.3
+modelscope==1.40.3

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" width="1440" height="260" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Human, Robot, Mean Top-1 (%), YAM success (%)</title>
+<defs>
+<linearGradient id="shade0" x2="0" y2="1"><stop stop-color="#309fdf" stop-opacity=".14"/><stop offset="1" stop-color="#309fdf" stop-opacity=".012"/></linearGradient>
+<linearGradient id="shade1" x2="0" y2="1"><stop stop-color="#134ea9" stop-opacity=".14"/><stop offset="1" stop-color="#134ea9" stop-opacity=".012"/></linearGradient>
+</defs><rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0,0)"><title>Human · 10k updates, 1B 57.86, 3B 62.27, 7B 63.17, 14B 64.25 / 50k updates, 1B 66.12, 3B 66.71, 7B 66.98, 14B 67.34</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">Human</text>
+<path d="M46 197.07H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="202.07" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">58</text>
+<path d="M46 158.19H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="163.19" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">61</text>
+<path d="M46 119.3H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="124.3" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">64</text>
+<path d="M46 80.41H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="85.41" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">67</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,198.89 L124.7,141.72 L191.3,130.06 L258,116.06 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,198.89 L124.7,141.72 L191.3,130.06 L258,116.06" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="198.89" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="141.72" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="130.06" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,91.81 L124.7,84.17 L191.3,80.67 L258,76 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,91.81 L124.7,84.17 L191.3,80.67 L258,76" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="91.81" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="124.7" cy="84.17" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="80.67" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="116.06" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="116.06" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="140.06" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">64.25</text></g>
+<circle cx="258" cy="76" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="258" cy="76" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="61" fill="#104596" font-size="15.7" font-weight="700" text-anchor="end">67.34</text></g>
+</g>
+<g transform="translate(384,0)"><title>Robot · 10k updates, 1B 59.01, 3B 63.63, 7B 63.86, 14B 64.76 / 50k updates, 1B 65.41, 3B 66.10, 7B 66.34, 14B 65.86</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">Robot</text>
+<path d="M46 197.07H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="202.07" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">58</text>
+<path d="M46 158.19H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="163.19" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">61</text>
+<path d="M46 119.3H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="124.3" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">64</text>
+<path d="M46 80.41H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="85.41" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">67</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,183.98 L124.7,124.09 L191.3,121.11 L258,109.44 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,183.98 L124.7,124.09 L191.3,121.11 L258,109.44" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="183.98" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="124.09" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="121.11" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,101.02 L124.7,92.07 L191.3,88.96 L258,95.19 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,101.02 L124.7,92.07 L191.3,88.96 L258,95.19" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="101.02" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="124.7" cy="92.07" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="95.19" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="109.44" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="109.44" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="133.44" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">64.76</text></g>
+<circle cx="191.3" cy="88.96" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="191.3" cy="88.96" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="191.3" y="73.96" fill="#104596" font-size="15.7" font-weight="700" text-anchor="middle">66.34</text></g>
+</g>
+<g transform="translate(768,0)"><title>Mean Top-1 (%) · 10k updates, 1B 58.44, 3B 62.95, 7B 63.51, 14B 64.50 / 50k updates, 1B 65.77, 3B 66.40, 7B 66.66, 14B 66.60</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">Mean Top-1 (%) ↑</text>
+<path d="M46 197.07H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="202.07" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">58</text>
+<path d="M46 158.19H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="163.19" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">61</text>
+<path d="M46 119.3H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="124.3" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">64</text>
+<path d="M46 80.41H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="85.41" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">67</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,191.37 L124.7,132.91 L191.3,125.65 L258,112.81 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,191.37 L124.7,132.91 L191.3,125.65 L258,112.81" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="191.37" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="132.91" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="125.65" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,96.35 L124.7,88.19 L191.3,84.81 L258,85.59 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,96.35 L124.7,88.19 L191.3,84.81 L258,85.59" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="96.35" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="124.7" cy="88.19" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="85.59" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="112.81" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="112.81" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="136.81" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">64.50</text></g>
+<circle cx="191.3" cy="84.81" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="191.3" cy="84.81" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="191.3" y="69.81" fill="#104596" font-size="15.7" font-weight="700" text-anchor="middle">66.66</text></g>
+</g>
+<g transform="translate(1152,0)"><title>YAM success (%) · 10k updates, 1B 47.50, 3B 50.00, 7B 51.25, 14B 53.75 / 50k updates, 1B 67.50, 3B 62.50, 7B 63.75, 14B 78.75</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">YAM success (%) ↑</text>
+<path d="M46 205.5H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="210.5" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">45</text>
+<path d="M46 170.5H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="175.5" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">55</text>
+<path d="M46 135.5H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="140.5" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">65</text>
+<path d="M46 100.5H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="105.5" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">75</text>
+<path d="M46 65.5H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="70.5" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">85</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,196.75 L124.7,188 L191.3,183.62 L258,174.88 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,196.75 L124.7,188 L191.3,183.62 L258,174.88" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="196.75" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="188" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="183.62" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,126.75 L124.7,144.25 L191.3,139.88 L258,87.38 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,126.75 L124.7,144.25 L191.3,139.88 L258,87.38" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="126.75" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="124.7" cy="144.25" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="139.88" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="174.88" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="174.88" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="159.88" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">53.75%</text></g>
+<circle cx="258" cy="87.38" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="258" cy="87.38" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="72.38" fill="#104596" font-size="15.7" font-weight="700" text-anchor="end">78.75%</text></g>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "schema": "train_moments_v1",
+  "label_manifest_sha256": "a420b61834508a4c3759dbeee48a3c2d82cf9f4d3987ce7bc678b6ac020b6174",
+  "cameras": [
+    "observation.images.image",
+    "observation.images.wrist_image"
+  ],
+  "episodes": 1693,
+  "transitions": [
+    271772,
+    271772
+  ],
+  "camera_mean": [
+    0.00021374934163872147,
+    -7.458180331155239e-05
+  ],
+  "camera_std": [
+    0.0233626331783851,
+    0.04135349429890268
+  ],
+  "near_constant_dims": [
+    0,
+    0
+  ],
+  "mode": "per_camera",
+  "mean": [
+    0.00021374934163872147,
+    -7.458180331155239e-05
+  ],
+  "std": [
+    0.0233626331783851,
+    0.04135349429890268
+  ],
+  "alignment_sha256": "b570bf4fd5e0edfc16f1ec4d18f0cee2f849611512443746130a78a21631006f",
+  "sha256": "7a8ddf012ffdc6637a987b09915a53aa45b20820c5f1490e0dff7bec98862ef5"
+}

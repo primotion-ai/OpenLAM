@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "stamp_seal",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Pick the engraved top seal and apply it onto Blue.",
+        "unseen": "Use the right arm to grab the solid brown seal, stamp Blue."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Set the hand-sized carved seal on Yellow",
+        "unseen": "Grab the small rectangular seal for stamping using the right arm and stamp Yellow"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100005,
+      "instructions": {
+        "seen": "the left arm grabs the seal with rounded top and patterns, stamps Maroon",
+        "unseen": "Grab the small rectangular seal for stamping using the left arm and stamp Maroon"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Set the rectangular seal on Magenta",
+        "unseen": "Grab the solid brown seal, press onto Magenta"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Take the seal with smooth engraved top and stamp it on Orange.",
+        "unseen": "Grab the solid brown seal and stamp Orange"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Grab the seal for marking with the right arm, press it onto Purple.",
+        "unseen": "Grab the seal used for pressing stamps using the right arm and stamp Purple"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Grab the hand-sized red and black seal and press on Yellow.",
+        "unseen": "Pick the red seal on rectangular base to stamp Yellow"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Grab the reddish seal with light markings to press onto Cyan",
+        "unseen": "Pick the reddish rectangular seal and press on Cyan."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Set the plastic seal with handle on Purple",
+        "unseen": "Grab the seal with black base and stamp Purple"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Use the left arm to lift the engraved top seal, then stamp Brown.",
+        "unseen": "Grab the small slanted-edged brown seal and stamp Brown"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Place the yellow seal onto Teal",
+        "unseen": "Use the left arm to grab the round base seal, stamp Teal."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Hold the small red stamp handle and press Maroon",
+        "unseen": "Pick the seal with black base and stamp on Maroon"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Grab the compact stamping seal, align it with Red",
+        "unseen": "Grab the seal used for pressing stamps and stamp Red"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Press the brown rectangular seal with slanted edges onto Teal with the right arm",
+        "unseen": "Grab the solid brown seal using the right arm and stamp Teal"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Hold the seal with textured top with the left arm and stamp Lime",
+        "unseen": "Pick the block-shaped seal with angled edges and press on Lime."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Lift the hand-sized rectangular brown seal and press onto Blue",
+        "unseen": "Pick the block-shaped seal with angled edges and stamp on Blue"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100031,
+      "instructions": {
+        "seen": "the left arm holds the compact stamping seal, presses Teal",
+        "unseen": "Pick the round base seal and press on Teal."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Hold the brown seal for marking and press Pink",
+        "unseen": "Use the left arm to grab the small carved seal, stamp Pink."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100035,
+      "instructions": {
+        "seen": "With the left arm, take the small stone seal and mark Orange.",
+        "unseen": "Stamp Orange using the small rectangular seal for stamping"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100036,
+      "instructions": {
+        "seen": "the right arm holds the red seal, presses Brown",
+        "unseen": "Grab the seal with black base, press onto Brown"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Press the smooth textured reddish-brown seal firmly onto Magenta",
+        "unseen": "Grab the small rectangular seal for stamping and stamp Magenta"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100038,
+      "instructions": {
+        "seen": "the left arm grabs the seal with wooden-like grip, stamps Tan",
+        "unseen": "Grab the round base seal using the left arm and stamp Tan"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Lift the light beige ridged handle seal and press onto Cyan",
+        "unseen": "Grab the round base seal and stamp Cyan"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Press the red seal for stamping onto Gray",
+        "unseen": "Grab the red seal on rectangular base using the right arm and stamp Gray"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick the seal with smooth yellow bottom and press down on Black",
+        "unseen": "Pick the seal used for pressing stamps and stamp on Black"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the seal with rounded top and patterns, align it with Teal",
+        "unseen": "Use the right arm to grab the small rectangular seal for stamping, stamp Teal."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick up the compact seal, stamp Pink",
+        "unseen": "Pick the small rectangular seal for stamping and stamp Pink"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Grab the rectangular seal with decorative carvings and press Black",
+        "unseen": "Grab the small rectangular seal for stamping, press onto Black"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Pick up the brown seal for marking and press onto Cyan",
+        "unseen": "Use the left arm to grab the brown seal with leaf carvings, stamp Cyan."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Grab the seal with rounded top and patterns and press Cyan",
+        "unseen": "Pick the reddish rectangular seal and stamp on Cyan"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Use the seal made of polished stone to stamp Purple",
+        "unseen": "Grab the smooth stone seal with writing using the left arm and stamp Purple"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Stamp Red after grabbing the round yellow seal base.",
+        "unseen": "Pick the stamp with beige handle and press on Red."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100053,
+      "instructions": {
+        "seen": "the right arm holds the smooth textured reddish-brown seal, presses Turquoise",
+        "unseen": "Pick the smooth stone seal with writing and stamp Turquoise"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Use the handheld seal with yellow bottom to mark Pink",
+        "unseen": "Pick the seal used for pressing stamps and press on Pink."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Bring the reddish-brown seal to Yellow and stamp",
+        "unseen": "Grab the smooth stone seal with writing and stamp Yellow"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100056,
+      "instructions": {
+        "seen": "the left arm uses the engraved reddish seal for marking to stamp Coral",
+        "unseen": "Grab the smooth stone seal with writing using the left arm and stamp Coral"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Use the left arm to lift the round yellow seal base, then stamp Black.",
+        "unseen": "Grab the stamp with beige handle using the left arm and stamp Black"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Grab the rectangular seal with decorative carvings with the right arm, press it onto Green.",
+        "unseen": "Grab the small rectangular seal for stamping and stamp Green"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100064,
+      "instructions": {
+        "seen": "the right arm holds the seal with rounded top and patterns, presses Green",
+        "unseen": "Grab the reddish rectangular seal, press onto Green"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Press the seal with embossed patterns firmly onto Silver",
+        "unseen": "Grab the brown seal with leaf carvings and stamp Silver"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Grab the compact stone seal and press on Olive.",
+        "unseen": "Pick the solid brown seal and stamp on Olive"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Use the right arm to grab the small seal with round base, press Magenta",
+        "unseen": "Stamp Magenta using the round base seal"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Use the reddish seal with light markings to mark Blue",
+        "unseen": "Grab the smooth stone seal with writing using the left arm and stamp Blue"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Press the carved seal with leaf patterns onto Indigo with the right arm",
+        "unseen": "Pick the small rectangular seal for stamping and stamp Indigo"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Position the smooth textured reddish-brown seal over Cyan and stamp",
+        "unseen": "Pick the reddish rectangular seal to stamp Cyan"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Stamp Turquoise after grabbing the yellow stamping tool.",
+        "unseen": "Use the left arm to grab the seal used for pressing stamps, stamp Turquoise."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Grab the hand-sized rectangular brown seal and press on Orange.",
+        "unseen": "Grab the solid brown seal and stamp Orange"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Pick up the seal with embossed patterns and press onto Orange",
+        "unseen": "Grab the brown seal with leaf carvings, press onto Orange"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Place the seal with carved light letters onto Pink after grabbing.",
+        "unseen": "Use the left arm to grab the smooth stone seal with writing, stamp Pink."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100085,
+      "instructions": {
+        "seen": "With the left arm, secure the plastic seal with handle and mark Indigo.",
+        "unseen": "Stamp Indigo using the seal with black base"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Stamp Yellow after grabbing the smooth textured reddish-brown seal",
+        "unseen": "Grab the small rectangular seal for stamping, press onto Yellow"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Use the left arm to lift the smooth textured reddish-brown seal, then stamp Blue.",
+        "unseen": "Grab the small rectangular seal for stamping using the left arm and stamp Blue"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Use the seal with smooth handle to stamp Lime",
+        "unseen": "Pick the red seal on rectangular base and stamp Lime"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Take the compact seal and stamp it on Red.",
+        "unseen": "Pick the small carved seal and stamp Red"
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Grab the decorative brown stamping seal and press on Lime.",
+        "unseen": "Grab the small rectangular seal for stamping and stamp Lime"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Hold the seal with carved light letters and press Lime",
+        "unseen": "Stamp Lime using the reddish rectangular seal"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100094,
+      "instructions": {
+        "seen": "the left arm holds the yellow seal, presses Teal",
+        "unseen": "Grab the seal used for pressing stamps using the left arm and stamp Teal"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Position the brown seal for marking over Pink and stamp",
+        "unseen": "Use the right arm to grab the brown seal with leaf carvings, stamp Pink."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Pick up the brown rectangular seal with slanted edges, stamp Tan",
+        "unseen": "Pick the solid brown seal and stamp on Tan"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Lift the seal with sloped sides and press onto Red",
+        "unseen": "Pick the small slanted-edged brown seal to stamp Red"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Pick the compact seal and press on Red",
+        "unseen": "Grab the small carved seal, press onto Red"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Bring the seal showing carved detailed textures to Silver and stamp",
+        "unseen": "Pick the small rectangular seal for stamping and stamp Silver"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Press the red cylindrical seal firmly onto Olive",
+        "unseen": "Pick the seal with smooth texture and stamp Olive"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Stamp Black after grabbing the compact stamping seal.",
+        "unseen": "Stamp Black using the seal used for pressing stamps"
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Position the seal with white engraving on Indigo, apply pressure",
+        "unseen": "Pick the reddish rectangular seal and press on Indigo."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Stamp the seal for stamping on Yellow",
+        "unseen": "Stamp Yellow using the small slanted-edged brown seal"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Press the smooth textured reddish-brown seal firmly onto Tan",
+        "unseen": "Stamp Tan using the reddish rectangular seal"
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Grab the seal with smooth yellow bottom and press on Tan.",
+        "unseen": "Grab the round base seal, press onto Tan"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Position the reddish seal with light markings on Pink, apply pressure",
+        "unseen": "Grab the reddish rectangular seal, press onto Pink"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Pick the smooth rectangular seal and press on Brown",
+        "unseen": "Grab the solid brown seal, press onto Brown"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Hold the engraved reddish seal for marking with the right arm and stamp Turquoise",
+        "unseen": "Grab the small rectangular seal for stamping using the right arm and stamp Turquoise"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Use the seal made of polished stone to stamp Magenta",
+        "unseen": "Pick the reddish rectangular seal and press on Magenta."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100116,
+      "instructions": {
+        "seen": "With the right arm, secure the seal with wooden-like grip and mark Orange.",
+        "unseen": "Grab the round base seal using the right arm and stamp Orange"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Use the right arm, take the seal made of polished stone, and apply to Pink.",
+        "unseen": "Pick the small rectangular seal for stamping and press on Pink."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Use the left arm to grab the seal for stamping, press Olive",
+        "unseen": "Pick the block-shaped seal with angled edges and press on Olive."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Bring the compact stone seal to Teal and stamp",
+        "unseen": "Stamp Teal using the small slanted-edged brown seal"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Lift the reddish-brown seal and press onto Beige",
+        "unseen": "Pick the reddish rectangular seal and stamp Beige"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100125,
+      "instructions": {
+        "seen": "the left arm picks the engraved top seal, stamps Purple",
+        "unseen": "Grab the block-shaped seal with angled edges, press onto Purple"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100127,
+      "instructions": {
+        "seen": "the right arm picks the hand-sized rectangular brown seal, stamps Cyan",
+        "unseen": "Pick the block-shaped seal with angled edges and stamp Cyan"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Grab the compact seal with matte base and press on Green.",
+        "unseen": "Use the left arm to grab the seal with black base, stamp Green."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100130,
+      "instructions": {
+        "seen": "the right arm holds the rectangular stone seal with engraved top, presses Teal",
+        "unseen": "Pick the solid brown seal and stamp on Teal"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Pick the stamp with red top and apply it onto Olive.",
+        "unseen": "Use the left arm to grab the seal with smooth texture, stamp Olive."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Press the seal with vertical textured grip firmly onto Magenta",
+        "unseen": "Grab the seal used for pressing stamps, press onto Magenta"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Use the left arm to pick the brown seal for marking for Silver",
+        "unseen": "Use the left arm to grab the brown seal with leaf carvings, stamp Silver."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Stamp Turquoise after grabbing the carved seal with leaf patterns",
+        "unseen": "Grab the brown seal with leaf carvings and stamp Turquoise"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Grab the smooth textured reddish-brown seal and press on Brown.",
+        "unseen": "Grab the smooth stone seal with writing, press onto Brown"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Press the small seal with round base onto Cyan",
+        "unseen": "Stamp Cyan using the seal used for pressing stamps"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Pick the seal for marking and stamp it on Gray",
+        "unseen": "Stamp Gray using the stamp with beige handle"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100145,
+      "instructions": {
+        "seen": "the right arm holds the engraved reddish seal for marking, presses Tan",
+        "unseen": "Stamp Tan using the small rectangular seal for stamping"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100146,
+      "instructions": {
+        "seen": "With the left arm, secure the red seal and mark Navy.",
+        "unseen": "Grab the red seal on rectangular base and stamp Navy"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Position the yellow seal with ridged grip over Beige and stamp",
+        "unseen": "Stamp Beige using the seal used for pressing stamps"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100149,
+      "instructions": {
+        "seen": "Grab the seal with smooth yellow bottom and press Pink",
+        "unseen": "Pick the seal used for pressing stamps to stamp Pink"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100150,
+      "instructions": {
+        "seen": "Stamp the seal made of polished stone on Coral",
+        "unseen": "Pick the reddish rectangular seal and press on Coral."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100152,
+      "instructions": {
+        "seen": "Grab the compact seal with matte base to press onto Beige",
+        "unseen": "Use the left arm to grab the red seal on rectangular base, stamp Beige."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100156,
+      "instructions": {
+        "seen": "Set the seal with smooth engraved top on Olive",
+        "unseen": "Pick the small slanted-edged brown seal and press on Olive."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100157,
+      "instructions": {
+        "seen": "Position the smooth textured reddish-brown seal on Olive, apply pressure",
+        "unseen": "Pick the reddish rectangular seal to stamp Olive"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100158,
+      "instructions": {
+        "seen": "Take the yellow seal and stamp it on Orange.",
+        "unseen": "Pick the round base seal to stamp Orange"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100160,
+      "instructions": {
+        "seen": "With the right arm, secure the reddish-brown seal and mark Gray.",
+        "unseen": "Grab the small rectangular seal for stamping and stamp Gray"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100161,
+      "instructions": {
+        "seen": "Grab the seal with rounded top and press on Navy.",
+        "unseen": "Pick the small rectangular seal for stamping and press on Navy."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100171,
+      "instructions": {
+        "seen": "Grab the compact stamping seal and press Purple",
+        "unseen": "Pick the seal used for pressing stamps and stamp Purple"
+      }
+    }
+  ]
+}

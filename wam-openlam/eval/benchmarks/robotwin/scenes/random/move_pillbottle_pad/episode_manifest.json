@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "move_pillbottle_pad",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Move the white body bottle with textured cap with one arm to the pad",
+        "unseen": "Grab the orange capped bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Place the white body bottle with textured cap on the pad after lifting it up.",
+        "unseen": "Pick the orange capped bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Pick the white cap on orange bottle with the right arm and place it down",
+        "unseen": "Use the right arm to grab the orange bottle and place it"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Set the white-capped cylindrical bottle down on the pad after picking it.",
+        "unseen": "Pick the bottle capped with textured white lid and put it onto the pad"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Use the right arm to take the flat base orange bottle and move it",
+        "unseen": "Pick the orange bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Pick the orange bottle with blue stripe label up and drop it onto the pad",
+        "unseen": "Pick the orange bottle and put it onto the pad"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Use the left arm to place the white body bottle with textured cap on the pad",
+        "unseen": "Pick the hand-sized orange capped bottle and set it onto the pad."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Place the teal and white plastic bottle onto the pad after picking it.",
+        "unseen": "Pick the rounded white bottle with teal base and set it on the pad"
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Control the left arm to pick the plastic bottle with orange screw lid and set it down",
+        "unseen": "Use the left arm to move the hand-sized orange capped bottle onto the pad"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Lift the palm-sized bottle with orange cover and carefully place it on pad",
+        "unseen": "Pick the orange capped bottle and set it onto the pad."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Pick the white cap on orange bottle with the left arm and drop it onto the pad.",
+        "unseen": "Grab the bottle with printed white label and set it on the pad"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Pick the white bottle and place it on the pad",
+        "unseen": "Pick the white bottle with teal ends and set it on the pad"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Move the white and orange storage bottle and drop it on the pad",
+        "unseen": "Use the right arm to grab the orange capped bottle and place it"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Lift the round bottle with orange screw-top and set it on the pad",
+        "unseen": "Pick the orange capped bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Pick the bottle with teal top and bottom up and drop it onto the pad",
+        "unseen": "Use the left arm to grab the rounded white bottle with teal base and place it"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Lift the smooth plastic bottle using the right arm and position it on the pad.",
+        "unseen": "Pick the white cylindrical bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Grab the rounded small bottle carefully and drop it on pad",
+        "unseen": "Use the left arm to pick the bottle with white screw-on cap and place it."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Pick the bottle featuring blue horizontal stripe and place it on the pad",
+        "unseen": "Grab the orange bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Use the left arm to grab the orange bottle for pills or liquid and place it",
+        "unseen": "Pick the plastic orange bottle with white lid and set it on the pad"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Use the right arm to set the medium orange bottle with flat bottom onto the pad",
+        "unseen": "Use the right arm to grab the plastic orange bottle with white lid and place it"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Control the left arm to pick the bottle with teal top and bottom and set it down",
+        "unseen": "Pick the white bottle with teal ends and set it on the pad"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Lift the medium-sized white cylindrical container and set it on the pad",
+        "unseen": "Pick the medium-sized bottle and put it onto the pad"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Move the plastic bottle with brown body onto the pad using the left arm",
+        "unseen": "Pick the bottle with white screw-on cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Pick the smooth plastic bottle and place it on the pad",
+        "unseen": "Use the right arm to grab the orange capped bottle and place it"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Place the teal-bottom bottle with cylindrical body on pad after lifting with the right arm",
+        "unseen": "Grab the white bottle with teal ends and set it on the pad"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Lift the smooth plastic bottle with teal accents and set it on the pad",
+        "unseen": "Pick the hand-sized bottle with screw cap and put it onto the pad"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Place the plastic bottle with labeled surface onto the pad after picking it.",
+        "unseen": "Use the right arm to pick the cylindrical bottle with ribbed cap and place it."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Set the rounded small bottle on pad after lifting it with the right arm",
+        "unseen": "Pick the bottle capped with textured white lid and put it onto the pad"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Use the left arm to move the plastic bottle with brown body to the pad",
+        "unseen": "Use the left arm to pick the bottle with smooth brown texture and place it."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Grab the plastic bottle with labeled surface carefully and drop it on pad",
+        "unseen": "Pick the medium-sized bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Use the left arm to pick the bottle with white screw cap, then place it on pad",
+        "unseen": "Grab the white bottle for storing items and set it on the pad"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Grab the palm-sized bottle with orange cover and drop it on the pad",
+        "unseen": "Use the right arm to grab the hand-sized orange capped bottle and place it"
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Move the rounded bottle with small white cap and position it on the pad",
+        "unseen": "Pick the hand-sized bottle with screw cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Pick the small brown bottle with the left arm and drop it onto the pad.",
+        "unseen": "Pick the bottle with smooth brown texture and set it on the pad"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Place the bottle with smooth body and ridged cap onto the pad after picking it.",
+        "unseen": "Use the right arm to pick the white bottle for storing items and place it."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Pick the compact bottle with teal and white design up and drop it onto the pad",
+        "unseen": "Grab the rounded white bottle with teal base and set it on the pad"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Place the hand-held cylindrical white bottle on the pad after lifting it up.",
+        "unseen": "Pick the white bottle for storing items and set it on the pad"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Control the right arm to pick the bottle with teal top and bottom and set it down",
+        "unseen": "Use the right arm to pick the white bottle with teal ends and place it."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Lift the smooth plastic bottle with teal accents and gently lower onto the pad",
+        "unseen": "Use the left arm to grab the hand-sized bottle with screw cap and place it"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Use the left arm to lift the rounded bottle with small white cap and position it",
+        "unseen": "Use the left arm to grab the hand-sized bottle with screw cap and place it"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Use the right arm to pick the medium-sized white cylindrical container, then place it on pad",
+        "unseen": "Pick the cylindrical bottle with ribbed cap and set it onto the pad."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Pick the bottle with teal top and bottom and place it on the pad",
+        "unseen": "Pick the hand-sized bottle with screw cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Move the plastic bottle with labeled surface with one arm to the pad",
+        "unseen": "Pick the medium-sized bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Use the right arm to move the smooth plastic orange bottle to the pad",
+        "unseen": "Pick the orange bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Use the right arm to grab the orange cylindrical bottle with label and place it",
+        "unseen": "Pick the plastic orange bottle with white lid and set it on the pad"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Direct the left arm to grab the white bottle for pills or liquids and drop it there",
+        "unseen": "Pick the white bottle for storing items and set it on the pad"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Hold the white bottle with ridged orange lid and position it on the pad",
+        "unseen": "Pick the white cylindrical bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Move the brown bottle with wide white label and position it on the pad",
+        "unseen": "Pick the bottle capped with textured white lid and set it on the pad"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Pick the bottle with smooth body and ridged cap with the right arm and drop it onto the pad.",
+        "unseen": "Grab the medium-sized bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Use the left arm to grab the smooth cylindrical bottle with teal ends and put it on the pad.",
+        "unseen": "Pick the white bottle with teal ends and set it on the pad"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Grab the medium orange bottle with flat bottom and place it on the pad",
+        "unseen": "Use the right arm to pick the orange bottle and place it."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Pick the bottle featuring blue horizontal stripe up and set it onto the pad",
+        "unseen": "Use the left arm to grab the bottle with printed white label and place it"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Place the bottle with white label and cap on the pad after lifting it up.",
+        "unseen": "Pick the bottle with smooth brown texture and set it on the pad"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Lift the white bottle with ridged orange lid and set it on the pad",
+        "unseen": "Pick the white cylindrical bottle and set it onto the pad."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Lift the white bottle with orange label using the right arm and position it on the pad.",
+        "unseen": "Use the right arm to move the orange capped bottle onto the pad"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Use the right arm to move the white-capped cylindrical bottle to the pad",
+        "unseen": "Pick the bottle with white screw-on cap and set it onto the pad."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Use the right arm to move the palm-sized bottle with orange cover to the pad",
+        "unseen": "Use the right arm to pick the orange capped bottle and place it."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Grab and transfer the palm-sized bottle with orange cover with the left arm to pad",
+        "unseen": "Pick the orange capped bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Move the bottle with smooth body and ridged cap to the pad and release it there.",
+        "unseen": "Pick the cylindrical bottle with ribbed cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Use the left arm to pick and place the bottle with smooth body and ridged cap onto the pad.",
+        "unseen": "Pick the cylindrical bottle with ribbed cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Grab the small bottle with ridged orange cap and carefully set it onto the pad.",
+        "unseen": "Pick the hand-sized orange capped bottle and set it onto the pad."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Use the right arm to grab the rounded small bottle and place it",
+        "unseen": "Pick the bottle with white screw-on cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Move the small plastic bottle and drop it on the pad",
+        "unseen": "Pick the medium-sized bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use the left arm to pick the cylindrical bottle with brown surface, then place it on pad",
+        "unseen": "Use the left arm to move the bottle capped with textured white lid onto the pad"
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Use the right arm to move the plastic bottle with ridged cap to the pad",
+        "unseen": "Use the right arm to grab the medium-sized bottle and place it"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Move the white bottle and drop it on the pad",
+        "unseen": "Pick the rounded white bottle with teal base and set it on the pad"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Set the plastic bottle with brown body down on the pad after picking it.",
+        "unseen": "Use the right arm to pick the bottle with smooth brown texture and place it."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Pick the white bottle with orange label using the right arm and set it on pad",
+        "unseen": "Use the right arm to pick the hand-sized orange capped bottle and place it."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Use the right arm to grab the compact bottle with teal and white design and place it",
+        "unseen": "Use the right arm to grab the white bottle with teal ends and place it"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Hold the small brown bottle with white accents and position it on the pad",
+        "unseen": "Pick the bottle capped with textured white lid and set it on the pad"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Hold the bottle with teal top and bottom and position it on the pad",
+        "unseen": "Use the right arm to move the rounded white bottle with teal base onto the pad"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Use the right arm to pick the medium-sized pharmacy bottle, then place it on pad",
+        "unseen": "Pick the bottle with printed white label and set it on the pad"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Lift the bottle with smooth body and ridged cap with the left arm and set it down",
+        "unseen": "Pick the medium-sized bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Use the left arm to place the smooth cylindrical bottle with teal ends on the pad",
+        "unseen": "Use the left arm to move the white bottle with teal ends onto the pad"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Use the left arm to move the orange cylindrical bottle with label to the pad",
+        "unseen": "Pick the orange bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Grab and transfer the hand-held cylindrical white bottle with the right arm to pad",
+        "unseen": "Pick the cylindrical bottle with ribbed cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Use the right arm to lift the bottle with white screw cap and place it",
+        "unseen": "Pick the medium-sized bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Take the white bottle with teal rounded edges and put it onto the pad",
+        "unseen": "Use the right arm to move the white bottle with teal ends onto the pad"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Move the small brown bottle to the pad and leave it there",
+        "unseen": "Pick the bottle capped with textured white lid and set it on the pad"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Grab and transfer the smooth plastic orange bottle with the left arm to pad",
+        "unseen": "Use the left arm to grab the bottle with printed white label and place it"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Set the smooth white bottle down on the pad after picking it.",
+        "unseen": "Use the right arm to pick the medium-sized bottle and place it."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Lift the medium orange bottle with flat bottom and set it on the pad",
+        "unseen": "Use the right arm to grab the plastic orange bottle with white lid and place it"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Use the left arm to lift the lightweight plastic bottle and position it",
+        "unseen": "Pick the bottle with smooth brown texture and set it on the pad"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Set the white bottle with ridged orange lid on pad after lifting it with the left arm",
+        "unseen": "Pick the orange capped bottle and put it onto the pad"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Lift the orange cylindrical bottle for medicine using the right arm and position it on the pad.",
+        "unseen": "Use the right arm to grab the orange bottle and place it"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Grab and transfer the bottle with bright orange top with the left arm to pad",
+        "unseen": "Pick the white cylindrical bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Use the right arm to take the palm-sized bottle with orange cover and move it",
+        "unseen": "Grab the hand-sized orange capped bottle and set it on the pad"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Move the cylindrical bottle with ridged white lid to the pad and leave it there",
+        "unseen": "Pick the rounded white bottle with teal base and set it onto the pad."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Grab the compact bottle with teal and white design carefully and drop it on pad",
+        "unseen": "Use the left arm to pick the rounded white bottle with teal base and place it."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Use the left arm to lift the plastic bottle with brown body and position it",
+        "unseen": "Use the left arm to pick the bottle with smooth brown texture and place it."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Move the brown bottle with wide white label with one arm to the pad",
+        "unseen": "Pick the bottle with smooth brown texture and set it on the pad"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Set the small brown bottle on pad after lifting it with the right arm",
+        "unseen": "Use the right arm to move the bottle with white screw-on cap onto the pad"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Direct the left arm to grab the bottle with smooth body and ridged cap and drop it there",
+        "unseen": "Pick the white bottle for storing items and put it onto the pad"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Lift the plastic bottle with ridged white cap and set it on the pad",
+        "unseen": "Pick the rounded white bottle with teal base and set it on the pad"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100144,
+      "instructions": {
+        "seen": "Use the right arm to grab the plastic bottle with ridged white cap and put it on the pad.",
+        "unseen": "Grab the hand-sized bottle with screw cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Grab the hand-held cylindrical white bottle and drop it on the pad",
+        "unseen": "Pick the cylindrical bottle with ribbed cap and set it on the pad"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Move the smooth plastic bottle onto the pad using the left arm",
+        "unseen": "Use the left arm to grab the hand-sized orange capped bottle and place it"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100150,
+      "instructions": {
+        "seen": "Lift the bottle with white screw cap and gently lower onto the pad",
+        "unseen": "Use the left arm to grab the medium-sized bottle and place it"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100151,
+      "instructions": {
+        "seen": "Use the right arm to lift the bottle with white label and cap and place it",
+        "unseen": "Use the right arm to grab the bottle with white screw-on cap and place it"
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100152,
+      "instructions": {
+        "seen": "Use the left arm to set the white bottle with ridged orange lid onto the pad",
+        "unseen": "Pick the hand-sized orange capped bottle and set it on the pad"
+      }
+    }
+  ]
+}

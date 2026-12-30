@@ -1,0 +1,22 @@
+# Selected versions observed in the Python 3.12 CPU check. External source trees are separate.
+-r core-cpu.txt
+jax==0.5.3
+jaxlib==0.5.3
+flax==0.10.2
+orbax-checkpoint==0.11.13
+optax==0.2.4
+chex==0.1.90
+jaxtyping==0.2.36
+beartype==0.19.0
+augmax==0.3.4
+equinox==0.11.12
+ml-collections==1.0.0
+sentencepiece==0.2.3
+etils==1.15.0
+fsspec==2026.9.0
+transformers==4.53.2
+torchvision==0.24.1
+tensorstore==0.1.87
+pillow==13.0.0
+tyro==1.0.17
+filelock==4.7.0

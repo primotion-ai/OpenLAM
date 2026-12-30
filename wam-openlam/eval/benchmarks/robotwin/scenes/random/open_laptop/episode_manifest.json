@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "open_laptop",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Pull open the blue screen foldable laptop",
+        "unseen": "Lift the compact laptop with orange exterior's lid gently."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Raise the black laptop with Saturn image on screen lid with the left arm.",
+        "unseen": "Grab the thin rectangular laptop and open it."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Lift the laptop with black hinge area's lid using the left arm.",
+        "unseen": "Open the flat orange laptop using the left arm."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Gently raise the medium-sized black portable laptop using the right arm.",
+        "unseen": "Lift the hinged laptop with keyboard and screen using the right arm."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Pull up the lid of the portable slim laptop",
+        "unseen": "Lift the silver laptop's lid gently."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Gently lift the hinged laptop with display using the left arm",
+        "unseen": "Lift the sleek laptop using the left arm."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Raise the laptop with black textured screen to expose the screen",
+        "unseen": "Lift the laptop with glossy black display using the right arm."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Raise the laptop with black textured screen using the right arm firmly.",
+        "unseen": "Open the laptop with glossy black display with one motion."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Gently open the rectangular laptop with screen upward.",
+        "unseen": "Open the folding laptop with black keyboard with care"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Open the sleek black Toshiba computing laptop lifting with the right arm",
+        "unseen": "Open the black laptop fitting laptop bags carefully using the right arm."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Raise the sleek black Toshiba computing laptop using the left arm.",
+        "unseen": "Open the black laptop fitting laptop bags with one motion."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Gently open the portable laptop upward.",
+        "unseen": "Grab the smooth black plastic laptop and open it."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Hold the compact black laptop steady, lift lid.",
+        "unseen": "Grab the smooth black plastic laptop and open it."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Hold the black metallic laptop steady, lift lid.",
+        "unseen": "Open the laptop with patterned keyboard surface with care"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Use the right arm to open the portable laptop.",
+        "unseen": "Lift the black laptop using the right arm"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Pull up the lid of the laptop with blue screen",
+        "unseen": "Lift the medium-sized black laptop's lid fully."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Raise the lid of the medium-sized silver laptop.",
+        "unseen": "Lift the silver laptop's lid fully."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Open the black laptop with smooth body entirely.",
+        "unseen": "Open the laptop with black cover and bottom with care"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Carefully open the black and silver portable laptop using the left arm",
+        "unseen": "Open the medium laptop with black case using the left arm."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Lift and open the laptop featuring smooth metal finish.",
+        "unseen": "Open the compact silver laptop carefully using the left arm."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Use the right arm to open the clamshell laptop with flat screen.",
+        "unseen": "Lift the laptop with smooth edges and flat case using the right arm"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Raise the black laptop using the right arm.",
+        "unseen": "Open the laptop with black cover and bottom using the right arm."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Use the right arm to raise the black laptop.",
+        "unseen": "Open the medium laptop with black case with one motion."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Push the silver keyboard laptop's lid upward using the right arm.",
+        "unseen": "Pull up the laptop computer's lid."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Use the right arm to open the laptop with wood panel background.",
+        "unseen": "Grab the foldable laptop and open it."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Gently open the laptop for computing upward.",
+        "unseen": "Open the sleek laptop using the left arm."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Pull the smooth laptop with Windows logo underneath open with the right arm.",
+        "unseen": "Lift the thin rectangular laptop using the right arm"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Carefully open the folding laptop with screen and keyboard using the left arm",
+        "unseen": "Lift the black laptop fitting laptop bags using the left arm."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Pull open the black laptop with red accents",
+        "unseen": "Lift the portable laptop using the right arm"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Lift the clamshell laptop with flat screen open with the right arm.",
+        "unseen": "Lift the medium laptop with black case's lid fully."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Pull the black laptop with smooth matte surface upward lightly.",
+        "unseen": "Grab the black laptop fitting laptop bags and open it."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Carefully open the laptop featuring built-in keyboard using the right arm",
+        "unseen": "Lift the laptop with black cover and bottom using the right arm."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Open the wood surrounded laptop lifting with the left arm",
+        "unseen": "Lift the laptop with glossy black display's lid gently."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Lift the metal laptop with black keys's lid upwards.",
+        "unseen": "Open the folding laptop with black keyboard using the right arm."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Use the right arm to raise the silver laptop with foldable parts.",
+        "unseen": "Pull up the laptop with glossy black display's lid."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Raise and open the foldable laptop.",
+        "unseen": "Lift the compact laptop with orange exterior using the left arm."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Lift the smooth textured laptop lid completely.",
+        "unseen": "Pull up the medium laptop with silver body's lid."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Push the black-and-blue laptop with keyboard's lid upward using the right arm.",
+        "unseen": "Open the black laptop using the right arm."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Use the right arm to raise the black metallic laptop.",
+        "unseen": "Grab the rectangular laptop with smooth finish and open it."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Use the right arm to raise the portable silver laptop.",
+        "unseen": "Lift the silver laptop using the right arm"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Hold the orange laptop steady, lift lid.",
+        "unseen": "Open the laptop with smooth surfaces using the left arm."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Gently lift the folding laptop with screen and keyboard using the right arm",
+        "unseen": "Grab the computer with black screen and open it."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Raise the blue-black laptop's top section.",
+        "unseen": "Grab the smooth black plastic laptop and open it."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Lift the hinged laptop with display's lid using the left arm.",
+        "unseen": "Open the silver laptop using the left arm."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Raise the blue base black lid laptop to expose the screen",
+        "unseen": "Lift the laptop with display and keyboard using the left arm"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Raise the laptop with smooth surface lid using the right arm.",
+        "unseen": "Pull up the foldable laptop's lid."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Gently open the lightweight silver laptop upward.",
+        "unseen": "Pull up the silver laptop's lid."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Pull the laptop with metallic finish's lid upward.",
+        "unseen": "Lift the foldable laptop's lid fully."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Use the right arm to raise the laptop featuring black base and hinged screen.",
+        "unseen": "Open the hinged laptop with keyboard and screen with one motion."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Use the right arm to open the laptop for computing.",
+        "unseen": "Open the silver laptop using the right arm."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Lift the laptop with metallic finish to open.",
+        "unseen": "Open the foldable laptop carefully using the right arm."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Lift the laptop with blue screen lid completely.",
+        "unseen": "Lift the flat orange laptop's lid gently."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Raise the top of the Toshiba laptop with folding design",
+        "unseen": "Lift the computer with black screen's lid gently."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Raise the medium-sized laptop for work using the right arm firmly.",
+        "unseen": "Open the smooth black plastic laptop with one motion."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Pull the screen of the laptop with screen and keyboard.",
+        "unseen": "Open the rectangular laptop with smooth finish using the right arm."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Slide the folding laptop with black exterior open with the right arm.",
+        "unseen": "Lift the black laptop with shiny hinges using the right arm"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Hold the sleek black laptop with blue monitor steady, lift lid.",
+        "unseen": "Grab the medium-sized black laptop and open it."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Lift the thin portable laptop slightly.",
+        "unseen": "Open the compact laptop with orange exterior carefully using the left arm."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Open the black laptop with red text underneath by lifting its lid.",
+        "unseen": "Lift the black laptop fitting laptop bags's lid gently."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use the left arm to open the laptop featuring textured exterior",
+        "unseen": "Pull up the portable laptop's lid."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Lift the black plastic laptop with blue display slightly.",
+        "unseen": "Open the black laptop with shiny hinges carefully using the left arm."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Lift the laptop with metallic finish's lid using the right arm.",
+        "unseen": "Open the foldable laptop using the right arm."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Carefully open the black laptop with smooth matte surface using the right arm",
+        "unseen": "Open the medium-sized laptop for portable use with one motion."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Raise the sleek laptop design using the right arm.",
+        "unseen": "Open the portable laptop with care"
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Use the left arm to open the black laptop with hinge mechanism.",
+        "unseen": "Lift the medium-sized laptop for portable use's lid gently."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Lift the laptop with smooth keyboard area lid completely.",
+        "unseen": "Pull up the medium-sized black laptop's lid."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Lift the sleek black Toshiba computing laptop to open.",
+        "unseen": "Open the black laptop fitting laptop bags using the right arm."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Raise the laptop featuring built-in keyboard using the left arm.",
+        "unseen": "Lift the laptop with black cover and bottom's lid gently."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Pull the lid of the medium-sized laptop with black body upward.",
+        "unseen": "Lift the laptop with patterned keyboard surface's lid gently."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100089,
+      "instructions": {
+        "seen": "With the left arm, open the clamshell laptop with flat screen's lid.",
+        "unseen": "Open the laptop with smooth edges and flat case with one motion."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Raise the top of the portable slim laptop",
+        "unseen": "Lift the silver laptop using the right arm"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use the left arm to raise the rectangular laptop with foldable hinge.",
+        "unseen": "Open the laptop with display and keyboard with care"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Lift the laptop with folding lid lid completely.",
+        "unseen": "Lift the flat orange laptop's lid fully."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Raise the lid of the metallic laptop.",
+        "unseen": "Open the compact silver laptop using the left arm."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Gently raise the black laptop with metallic edges using the left arm.",
+        "unseen": "Pull up the laptop with colorful screen's lid."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Use the left arm to raise the folding laptop with screen and keyboard.",
+        "unseen": "Lift the black laptop fitting laptop bags's lid gently."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Open the sleek laptop design lifting with the left arm",
+        "unseen": "Pull up the laptop with patterned keyboard surface's lid."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Lift the blue base black lid laptop lid completely.",
+        "unseen": "Lift the black laptop using the right arm."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Use the right arm to open the Toshiba laptop.",
+        "unseen": "Open the black laptop fitting laptop bags using the right arm."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Raise the top of the laptop with foldable screen design",
+        "unseen": "Open the silver laptop carefully using the left arm."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Pull the screen of the black laptop with smooth body.",
+        "unseen": "Open the laptop with black cover and bottom using the left arm."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Raise the laptop with foldable screen design to expose the screen",
+        "unseen": "Open the silver laptop with one motion."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Slide the hinged screen laptop open with the right arm.",
+        "unseen": "Open the compact laptop with orange exterior with care"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Use the left arm to raise the portable folding laptop.",
+        "unseen": "Open the laptop computer using the left arm."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Use the left arm to raise the portable folding laptop.",
+        "unseen": "Lift the portable Toshiba laptop's lid gently."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Open the silver laptop by lifting its lid.",
+        "unseen": "Open the foldable laptop with care"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Use the right arm to raise the sleek black Toshiba computing laptop.",
+        "unseen": "Lift the black laptop fitting laptop bags's lid fully."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Raise the medium foldable silver laptop's top section.",
+        "unseen": "Open the foldable laptop using the right arm."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Lift the blue-screen laptop with flat keys to open.",
+        "unseen": "Lift the black laptop with compact design's lid gently."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Open the laptop with silver keyboard carefully with the left arm.",
+        "unseen": "Open the laptop computer using the left arm."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Raise the portable folding Toshiba laptop using the right arm firmly.",
+        "unseen": "Lift the black laptop slightly rounded at edges using the right arm"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Raise the metallic laptop to expose the screen",
+        "unseen": "Open the compact silver laptop using the left arm."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Lift the portable folding Toshiba laptop to open.",
+        "unseen": "Lift the medium-sized laptop for portable use's lid fully."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Gently raise the blue-screen laptop using the right arm.",
+        "unseen": "Pull up the sleek laptop's lid."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Hold the laptop featuring black base and hinged screen steady, lift lid.",
+        "unseen": "Lift the hinged laptop with keyboard and screen using the left arm"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Raise the clamshell laptop with flat screen using the left arm.",
+        "unseen": "Open the laptop with black cover and bottom with one motion."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Open the compact silver laptop completely.",
+        "unseen": "Lift the folding laptop with black keyboard using the right arm."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Lift the smooth textured laptop open with the left arm.",
+        "unseen": "Lift the laptop with glossy black display's lid fully."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Carefully open the laptop with smooth texture using the left arm",
+        "unseen": "Open the compact silver laptop carefully using the left arm."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Lift the black and silver laptop to open it up",
+        "unseen": "Lift the portable Toshiba laptop using the right arm"
+      }
+    }
+  ]
+}

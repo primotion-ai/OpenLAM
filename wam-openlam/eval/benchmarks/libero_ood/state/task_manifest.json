@@ -1,0 +1,188 @@
+{
+  "libero_spatial_ood": [
+    {
+      "suite": "libero_spatial_ood",
+      "task": 0,
+      "language": "put the butter on the plate",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_butter_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 1,
+      "language": "put the chocolate pudding on the plate",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_chocolate_pudding_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 2,
+      "language": "put the milk on the plate",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_milk_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 3,
+      "language": "put the orange juice on the plate",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_orange_juice_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 4,
+      "language": "put the bowl on cookie box on the stove",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_bowl_on_cookie_box_on_the_stove.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 5,
+      "language": "put the bowl on cookie box on the cabinet",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_bowl_on_cookie_box_on_the_cabinet.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 6,
+      "language": "put the bowl next to the plate on the cabinet",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_bowl_next_to_the_plate_on_the_cabinet.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 7,
+      "language": "put the bowl next to the plate on the stove",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_bowl_next_to_the_plate_on_the_stove.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 8,
+      "language": "put the bowl at table center on the cabinet",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_bowl_at_table_center_on_the_cabinet.bddl"
+    },
+    {
+      "suite": "libero_spatial_ood",
+      "task": 9,
+      "language": "put the bowl at table center on the stove",
+      "bddl": "libero/libero/bddl_files/libero_spatial_ood/put_the_bowl_at_table_center_on_the_stove.bddl"
+    }
+  ],
+  "libero_object_ood": [
+    {
+      "suite": "libero_object_ood",
+      "task": 0,
+      "language": "pick up the alphabet soup and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 1,
+      "language": "pick up the cream cheese and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 2,
+      "language": "pick up the salad dressing and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 3,
+      "language": "pick up the bbq sauce and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 4,
+      "language": "pick up the ketchup and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_ketchup_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 5,
+      "language": "pick up the tomato sauce and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 6,
+      "language": "pick up the butter and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_butter_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 7,
+      "language": "pick up the milk and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_milk_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 8,
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_object_ood",
+      "task": 9,
+      "language": "pick up the orange juice and place it in the basket",
+      "bddl": "libero/libero/bddl_files/libero_object_ood/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl"
+    }
+  ],
+  "libero_goal_ood": [
+    {
+      "suite": "libero_goal_ood",
+      "task": 0,
+      "language": "put the cream cheese in the basket",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_cream_cheese_in_the_basket.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 1,
+      "language": "put the orange juice on the stove",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_orange_juice_on_the_stove.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 2,
+      "language": "put the bbq source on the plate",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_bbq_source_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 3,
+      "language": "put the tomato sauce on top of the cabinet",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_tomato_sauce_on_top_of_the_cabinet.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 4,
+      "language": "put the wine bottle on the stove",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_wine_bottle_on_the_stove.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 5,
+      "language": "put the wine bottle on the plate",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_wine_bottle_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 6,
+      "language": "put the wine bottle in the bowl",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_wine_bottle_in_the_bowl.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 7,
+      "language": "put the cream cheese on the plate",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_cream_cheese_on_the_plate.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 8,
+      "language": "put the cream cheese on the stove",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_cream_cheese_on_the_stove.bddl"
+    },
+    {
+      "suite": "libero_goal_ood",
+      "task": 9,
+      "language": "put the cream cheese on top of the cabinet",
+      "bddl": "libero/libero/bddl_files/libero_goal_ood/put_the_cream_cheese_on_top_of_the_cabinet.bddl"
+    }
+  ]
+}

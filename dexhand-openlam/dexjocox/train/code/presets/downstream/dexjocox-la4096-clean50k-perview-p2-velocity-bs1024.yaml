@@ -1,0 +1,8 @@
+defaults:
+- dexjocox-la4096-clean50k-perview-p2-x0-bs1024
+- _self_
+la:
+  prediction_type: velocity
+project:
+  wandb:
+    run_name: dexjocox-faas82-clean14b50k-la4096-perview-p2-velocity-32gpu-bs1024

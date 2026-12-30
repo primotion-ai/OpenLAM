@@ -1,0 +1,17 @@
+# Optional patch over the selected experiment. CLI flags take precedence.
+downstream:
+  nodes: 1
+  gpus: 8  # GPU workers per node
+training:
+  batch_size: 16  # samples per worker per forward pass
+  gradient_accumulation_steps: 4
+  max_steps: 20000  # optimizer updates
+  learning_rate: 5.0e-5
+  warmup_ratio: 0.05
+  save_steps: 1000
+  lambda_video: 1.0
+  lambda_action: 1.0
+la:
+  hidden_dim: 4096
+  attention_mode: modality_causal
+  loss_weight: 0.2

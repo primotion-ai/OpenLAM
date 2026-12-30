@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "shake_bottle_horizontally",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Hold the smooth yellow plastic bottle with the right arm and shake horizontally.",
+        "unseen": "Shake the bottle with rounded edges horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Pick the smooth plastic bottle using the left arm and move it horizontally.",
+        "unseen": "Grab the bottle with ridged neck with the left arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Using the right arm, shake the bottle with green cap horizontally.",
+        "unseen": "Grab the plastic Starbucks bottle, shake it horizontally."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Use the left arm to grab the bottle with blue cap and move it horizontally.",
+        "unseen": "Shake the bottle with curved neck design horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Hold the medium plastic bottle with cap and shake it side to side.",
+        "unseen": "Grab the yellow bottle with white cap and shake it horizontally."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Take hold of the green-capped bottle using the right arm and move horizontally.",
+        "unseen": "Shake the plastic Starbucks bottle horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Lift the rounded bottle with printed details using the left arm and shake horizontally.",
+        "unseen": "Use the left arm to pick the brown cylindrical bottle with label and shake it."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Grab the hand-sized bottle with screw cap and move it side-to-side repeatedly.",
+        "unseen": "Use the left arm to pick the light gray bottle and shake it."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Shake the bottle with green cap from side to side.",
+        "unseen": "Grab the bottle with green label and white lid with the right arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Take hold of the plastic bottle using the left arm and move horizontally.",
+        "unseen": "Shake the bottle with ridged neck side-to-side after picking it up."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Pick the medium-sized bottle, then shake it horizontally.",
+        "unseen": "Use the left arm to hold the bottle with glossy surface and shake sideways."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Shake the medium bottle with glossy surface smoothly without using the left arm reference.",
+        "unseen": "Grab the liquid container dark brown plastic with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Shake the white-capped brown cylindrical bottle side-to-side after grabbing it.",
+        "unseen": "Grab the brown cylindrical bottle with label, shake it horizontally."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Pick the smooth brown bottle up and shake it horizontally.",
+        "unseen": "Grab the lightweight plastic brown bottle with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Shake the plastic bottle side-to-side after grabbing it.",
+        "unseen": "Grab the liquid container dark brown plastic and shake it horizontally."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Use the left arm to hold the rectangular bottle with cylindrical neck and shake it sideways.",
+        "unseen": "Grab the yellow rectangular bottle with the left arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Grab the yellow bottle with a green design using the left arm and move it side-to-side.",
+        "unseen": "Shake the yellow bottle for liquid storage horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Secure the light gray colored container bottle with the right arm, shake in horizontal motion.",
+        "unseen": "Grip the light gray bottle and shake it horizontally."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Shake the brown bottle with rounded rectangular shape smoothly without using the right arm reference.",
+        "unseen": "Shake the liquid container dark brown plastic horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Shake the smooth brown bottle side-to-side after grabbing it.",
+        "unseen": "Grab the brown cylindrical bottle with label, shake it horizontally."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Lift the plastic bottle with ghost print and move it side-to-side.",
+        "unseen": "Shake the light gray bottle side-to-side after picking it up."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Use the left arm to grab the blue bottle with label and shake horizontally.",
+        "unseen": "Grab the bottle with ridged neck with the left arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Shake the white and orange plastic bottle smoothly without using the left arm reference.",
+        "unseen": "Shake the bottle with yellow sticker label horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grab and shake the liquid container with orange body horizontally without mentioning the left arm.",
+        "unseen": "Shake the plastic orange bottle with rounded base horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Hold the bottle with ribbed orange bottom and move it side to side.",
+        "unseen": "Grab the curvy orange bottle with white section with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the rectangular brown body with white top with the left arm and shake horizontally.",
+        "unseen": "Grab the medium-sized plastic bottle with capped top and shake it horizontally."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Using the right arm, grab the plastic bottle and shake it sideways.",
+        "unseen": "Shake the orange bottle with smooth texture horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Pick the cylindrical orange and white bottle up and shake it horizontally.",
+        "unseen": "Grip the curvy orange bottle with white section and shake it horizontally."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Grab the medium rectangular yellow bottle and shake in a horizontal motion.",
+        "unseen": "Grab the hand-sized yellow plastic bottle and shake it horizontally."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Shake the medium plastic bottle with cap side-to-side after grabbing it.",
+        "unseen": "Grab the curvy yellow plastic bottle with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Take the smooth bottle with rounded edges in the right arm and shake it back and forth.",
+        "unseen": "Grab the hand-sized yellow plastic bottle with the right arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Hold the orange cylindrical bottle steady and shake it horizontally.",
+        "unseen": "Grab the orange bottle with smooth texture, shake it horizontally."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Use the left arm to pick the smooth bottle with rounded edges and shake it horizontally.",
+        "unseen": "Grip the hand-sized yellow plastic bottle and shake it horizontally."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Grab the plastic bottle with curved sides with the right arm and shake horizontally.",
+        "unseen": "Grab the smooth bottle with blue text and shake it horizontally."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Hold the bottle with orange screw cap using the left arm and shake it horizontally.",
+        "unseen": "Grab the bottle with glossy surface with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Use the right arm to hold the medium orange bottle firmly and shake horizontally.",
+        "unseen": "Grip the curvy orange bottle with white section and shake it horizontally."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Hold the light and medium-sized bottle with the right arm and move it left and right.",
+        "unseen": "Grab the bottle with ridged orange grip and shake it horizontally."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Using the right arm, pick up the medium cylinder-shaped bottle and shake sideways.",
+        "unseen": "Grab the light gray bottle and shake it horizontally."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Pick up the cylindrical bottle with white label and shake it from side to side.",
+        "unseen": "Shake the bottle with coffee-colored body side-to-side after picking it up."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Utilize the right arm to grab the smooth plastic bottle and shake sideways.",
+        "unseen": "Shake the bottle with yellow sticker label side-to-side after picking it up."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Take the medium green bottle with capped neck in the left arm and shake it back and forth.",
+        "unseen": "Use the left arm to pick the green plastic bottle with ridged bottom and shake it."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Use the right arm to hold the curved orange soda bottle and shake it sideways.",
+        "unseen": "Grab the bottle with ridged orange grip with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Hold the cylindrical bottle with white label and shake it side to side.",
+        "unseen": "Grab the bottle with coffee-colored body, shake it horizontally."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Grab the gray bottle with slight shine and shake in a horizontal motion.",
+        "unseen": "Shake the light gray bottle horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Grab the hand-sized bottle with screw cap using the right arm and move it side-to-side.",
+        "unseen": "Shake the gray bottle for holding drinks horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Lift the medium bottle with glossy surface using the right arm and shake horizontally.",
+        "unseen": "Use the right arm to pick the bottle with green label and white lid and shake it."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Pick up the smooth yellow plastic bottle using the right arm, shake it horizontally.",
+        "unseen": "Grab the bottle with printed label with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Hold the yellow-capped plastic bottle and move it side to side.",
+        "unseen": "Grip the label-covered orange bottle and shake it horizontally."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Shake the bottle with brown body and white top from side to side.",
+        "unseen": "Grab the brown bottle with the left arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Move the red-capped bottle side-to-side after grabbing it.",
+        "unseen": "Grab the bottle with red screw cap, shake it horizontally."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Move the bottle with white neck and red top side-to-side after grabbing it.",
+        "unseen": "Grab the plastic soda bottle, shake it horizontally."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Hold the white and orange plastic bottle using the right arm and shake it horizontally.",
+        "unseen": "Grab the bottle with yellow sticker label with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Pick the medium plastic bottle up and shake it horizontally.",
+        "unseen": "Use the right arm to hold the brown bottle and shake sideways."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Shake the bottle with printed label horizontally after lifting with the left arm.",
+        "unseen": "Use the left arm to pick the handheld orange bottle and shake it."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Using the left arm, shake the bottle for liquids horizontally.",
+        "unseen": "Shake the bottle with printed label horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Grab the orange drink bottle with label and shake in a horizontal motion.",
+        "unseen": "Grab the bottle with white cap and shake it horizontally."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Grab the smooth yellow plastic bottle and move it side-to-side repeatedly.",
+        "unseen": "Shake the bottle with printed label horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Lift the bottle with ridges on bottom using the left arm and shake it sideways.",
+        "unseen": "Shake the bottle with red screw cap horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100088,
+      "instructions": {
+        "seen": "With the right arm, grab the yellow plastic bottle with white top and shake it horizontally.",
+        "unseen": "Shake the yellow bottle for liquid storage horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Lift the yellow bottle with a green design and move it back and forth.",
+        "unseen": "Use the right arm to pick the yellow bottle for liquid storage and shake it."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Use the right arm to grab the smooth plastic bottle and move it horizontally.",
+        "unseen": "Grab the smooth bottle with blue text and shake it horizontally."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Grab the white bottle with blue accents with the left arm and shake horizontally.",
+        "unseen": "Shake the bottle with ridged neck horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Hold the smooth green bottle with the right arm and move it left and right.",
+        "unseen": "Grab the green bottle with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Grab and shake the red-capped bottle horizontally without mentioning the left arm.",
+        "unseen": "Grab the bottle with red screw cap and shake it horizontally."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Grab the smooth black bottle with ridges and shake in a horizontal motion.",
+        "unseen": "Shake the bottle with ridges near base horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Using the left arm, shake the plastic bottle horizontally.",
+        "unseen": "Grab the bottle with ridged neck with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Grab the yellow bottle for liquid storage using the left arm and move it side-to-side.",
+        "unseen": "Grab the curvy yellow plastic bottle, shake it horizontally."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Pick up the medium-sized bottle using the right arm, shake it horizontally.",
+        "unseen": "Grab the bottle with glossy surface with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Hold the smooth plastic bottle and move it side to side.",
+        "unseen": "Use the left arm to hold the orange bottle with smooth texture and shake sideways."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Grab the curved orange soda bottle with the right arm and shake horizontally.",
+        "unseen": "Grab the bottle with white cap with the right arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Take the rectangular bottle in the right arm and shake it back and forth.",
+        "unseen": "Shake the bottle with printed label horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Pick the bottle with brown and white patterns, then shake it horizontally.",
+        "unseen": "Shake the glossy brown bottle horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Shake the smooth green plastic bottle horizontally after lifting with the left arm.",
+        "unseen": "Grab the green bottle with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Pick up the bottle with narrow top using the left arm and shake sideways.",
+        "unseen": "Grab the green bottle with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Lift the medium dark brown bottle with the left arm, then shake it side to side.",
+        "unseen": "Use the left arm to hold the brown bottle and shake sideways."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Use the left arm to hold the smooth cylindrical bottle firmly and shake horizontally.",
+        "unseen": "Shake the bottle with rounded cap top horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Use the left arm to hold the black bottle firmly and shake horizontally.",
+        "unseen": "Grab the hand-sized bottle with ridged bottom with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Grab the handheld green bottle and shake in a horizontal motion.",
+        "unseen": "Shake the green plastic bottle with ridged bottom side-to-side after picking it up."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Use the right arm to grab the plastic bottle and move it horizontally.",
+        "unseen": "Grab the bottle with curved body and shake it horizontally."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Shake the bottle with white neck and red top from side to side.",
+        "unseen": "Grip the bottle with red screw cap and shake it horizontally."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Pick the yellow bottle with a green design up and shake it horizontally.",
+        "unseen": "Use the left arm to pick the hand-sized yellow plastic bottle and shake it."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Lift the yellow-capped cylindrical bottle and move it side-to-side.",
+        "unseen": "Shake the hand-sized bottle with ridged bottom side-to-side after picking it up."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Utilize the right arm to grab the medium-sized plastic bottle and shake sideways.",
+        "unseen": "Grip the bottle with rounded cap top and shake it horizontally."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Pick the black cylindrical bottle with ridges up and shake it horizontally.",
+        "unseen": "Grab the bottle with ridges near base, shake it horizontally."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Take hold of the smooth green plastic bottle using the left arm and move horizontally.",
+        "unseen": "Grab the green plastic bottle with ridged bottom with the left arm, shake horizontally."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Pick the yellow container with rounded edges using the left arm and move it horizontally.",
+        "unseen": "Shake the hand-sized yellow plastic bottle horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Lift the medium orange bottle and move it back and forth.",
+        "unseen": "Grip the bottle with curved body and shake it horizontally."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Using the left arm, grab the black bottle and shake it sideways.",
+        "unseen": "Use the left arm to hold the bottle with ridges near base and shake sideways."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Shake the medium green bottle horizontally after lifting with the left arm.",
+        "unseen": "Shake the green bottle with white label horizontally after grabbing it."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Use the right arm to grab the medium plastic bottle with cap and move it horizontally.",
+        "unseen": "Grab the smooth bottle with blue text and shake it horizontally."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Lift the grooved orange drink bottle using the right arm and shake it sideways.",
+        "unseen": "Grip the bottle with white cap and shake it horizontally."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Hold the small bottle with bright yellow lid steady and shake it horizontally.",
+        "unseen": "Grip the plastic orange bottle with rounded base and shake it horizontally."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Shake the smooth brown bottle with green label smoothly without using the left arm reference.",
+        "unseen": "Grab the medium-sized plastic bottle with capped top with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100148,
+      "instructions": {
+        "seen": "Utilize the left arm to grab the cylindrical orange bottle with smooth surface and shake sideways.",
+        "unseen": "Shake the plastic orange bottle with rounded base horizontally after grabbing."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100150,
+      "instructions": {
+        "seen": "Pick up the bottle for holding drinks and shake it from side to side.",
+        "unseen": "Grab the bottle with white cap, shake it horizontally."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100151,
+      "instructions": {
+        "seen": "Pick up the white and orange plastic bottle using the left arm and shake sideways.",
+        "unseen": "Grab the bottle with curved body, shake it horizontally."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100154,
+      "instructions": {
+        "seen": "Pick the bottle with cute ghost drawing up and shake it horizontally.",
+        "unseen": "Grab the gray bottle for holding drinks, shake it horizontally."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100156,
+      "instructions": {
+        "seen": "Using the right arm, grab the dark brown bottle with a squared body and shake it sideways.",
+        "unseen": "Grip the bottle with green label and white lid and shake it horizontally."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100157,
+      "instructions": {
+        "seen": "Hold the yellow plastic bottle with white top with the left arm and move it left and right.",
+        "unseen": "Grab the yellow rectangular bottle with the left arm and shake horizontally."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100158,
+      "instructions": {
+        "seen": "Use the left arm to grab the orange bottle and shake horizontally.",
+        "unseen": "Use the left arm to pick the handheld orange bottle and shake it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 15 604 604" role="img" aria-label="OpenLAM">
+  <defs>
+    <linearGradient id="azure" x1="0" y1="1" x2=".92" y2=".08">
+      <stop stop-color="#1a44ad"/><stop offset="1" stop-color="#3f79ed"/>
+    </linearGradient>
+    <linearGradient id="deep" x1="0" x2=".7" y2="1">
+      <stop stop-color="#3873e7"/><stop offset="1" stop-color="#1643b7"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="1" x2=".25" y2="0">
+      <stop stop-color="#497dea"/><stop offset="1" stop-color="#6da0fa"/>
+    </linearGradient>
+    <clipPath id="orbit">
+      <path d="M218 46C210 45 181 60 155 78C83 128 40 216 40 306C37 449 145 587 313 600C475 613 628 483 628 315C628 203 551 100 464 83C446 79 431 83 431 94C430 104 454 137 467 162C518 197 546 253 546 314C546 428 447 521 331 521C208 521 105 423 99 289C96 211 139 112 209 55Q221 46 218 46Z"/>
+      <path d="M330 31C215 52 115 166 115 286C115 399 206 496 322 502C439 508 517 408 518 330C519 309 512 283 507 282C505 282 505 290 502 302C487 371 417 435 343 435C263 435 195 366 195 285C195 201 257 138 342 116Q375 107 410 92C443 78 384 36 330 31Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#orbit)">
+    <path fill="url(#deep)" d="M36 28H632V608H36Z"/>
+    <path fill="#1749cb" opacity=".7" d="m81 40 306-30 27 57-118 86L92 46Z"/>
+    <path fill="url(#ice)" d="m36 346 144-109 95 36-32 53-96 28-70 180-49-81Z"/>
+    <path fill="url(#azure)" d="m99 355 204-46L232 612H84Z"/>
+    <path fill="url(#azure)" d="m240 516 62-141 72-18 82 119 179-111 11 246H321Z"/>
+    <path fill="#1b44ac" opacity=".65" d="m409 74 166 38-80 102-51-37Z"/>
+    <path fill="url(#ice)" d="m500 192 86-62 52 37 9 218-179 116-53-84 37-25Z"/>
+    <path fill="#2155ce" opacity=".58" d="m175 88-38-19 70-35 37 5Z"/>
+  </g>
+</svg>

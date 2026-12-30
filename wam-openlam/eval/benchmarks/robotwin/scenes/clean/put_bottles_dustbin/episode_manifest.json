@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "put_bottles_dustbin",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Use the arms to transfer the medium plastic bottle with tapered neck, the bottle with narrow neck, and the black and red bottle into the black garbage bin step by step.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Grab the bottle made of smooth plastic, drop it in the dustbin with white inner bag, do the same for the water bottle with textured body and the red and black beverage bottle.",
+        "unseen": "Grab the plastic bottle with two distinct parts and place it in the curved rectangular trash can, then do the same for the plastic bottle and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Transfer the bottle with small ridged green cap, the smooth transparent plastic bottle, and the black bottle with red label into the black and white trash holder using your arms, one by one.",
+        "unseen": "Pick up the yellow plastic bottle, drop it into the curved rectangular trash can, then repeat for the bottle with ridges and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Move the cylindrical yellow bottle for holding liquids to the trash bin, then the bottle with ribbed design, and finally the hand-sized drinking bottle.",
+        "unseen": "Pick up the yellow plastic bottle, the bottle with ridges, and the medium black bottle one by one and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Use the arms to move the bottle with green cap into the rectangular black trash holder, then repeat for the cylindrical bottle and the plastic bottle with red cap.",
+        "unseen": "Grab the yellow plastic bottle and place it in the curved rectangular trash can, then do the same for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Pick the bottle with small ridged green cap, the bottle with turquoise cap, and the red bottle one at a time and put them into the trash bin.",
+        "unseen": "Grab the plastic bottle with two distinct parts and place it in the smooth surface dustbin, then do the same for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Grab the bottle with small ridged green cap, the clear bottle with blue sections, the red bottle, and drop them into the plastic dustbin to the left of the table.",
+        "unseen": "Take each bottle the plastic bottle with two distinct parts, the bottle with blue highlights, the medium black bottle one by one and place them in the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Start with the bottle made of smooth plastic, grab it and drop it into the dustbin with lid and bag, repeat for the medium-sized water bottle and the black and red bottle.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the curved rectangular trash can; repeat for the plastic bottle and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Use arms to pick the bottle made of smooth plastic, drop it in the black and white trash holder, repeat for the bottle with turquoise cap and the black bottle with red label.",
+        "unseen": "Take each bottle the plastic bottle with two distinct parts, the bottle with ridges, the bottle with red screw cap one by one and place them in the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Lift the medium yellow cylindrical bottle, the bottle with narrow neck, and the drink bottle with slim neck, dropping each into the rectangular black trash holder sequentially.",
+        "unseen": "Pick the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, repeat for the bottle with ridges and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Lift the bottle with small ridged green cap, the blue-accented cylindrical bottle, and the red and black beverage bottle, dropping each into the medium black garbage container sequentially.",
+        "unseen": "Use arms to grab the yellow plastic bottle, the bottle with blue highlights, and the medium black bottle, placing each into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Use the arms to transfer the bottle made of smooth plastic, the cylindrical bottle, and the red bottle into the trash bin one by one.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and drop it into the smooth surface dustbin, do the same for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Move the smooth yellow bottle with ridged cap to the black bin with white liner, then the bottle with narrow neck, and finally the red and black beverage bottle.",
+        "unseen": "Use arms to grab the plastic bottle with two distinct parts, the bottle with blue highlights, and the plastic bottle with ridges near bottom and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Use arms to pick the bottle with small ridged green cap, the hand-sized bottle, the hand-sized drinking bottle, and place them one by one in the medium-sized black plastic dustbin.",
+        "unseen": "Use arms to grab the yellow bottle with elongated cylinder body, the plastic bottle, and the medium black bottle and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100020,
+      "instructions": {
+        "seen": "With arms, place the yellow bottle with smooth texture, the bottle with turquoise cap, and the black bottle with red label into the black and white trash holder step by step.",
+        "unseen": "Use arms to grab the plastic bottle with two distinct parts, the plastic bottle, and the medium black bottle, placing each into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Transfer the cylindrical yellow bottle for holding liquids, the bottle with ribbed design, and the plastic bottle with red cap to the smooth black dustbin located to the table's left.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the smooth surface dustbin, do the same for the plastic bottle and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Place the smooth yellow bottle with ridged cap, the transparent bottle, and the hand-sized drinking bottle into the rectangular black trash holder one after another.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, then repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Grab each of the smooth yellow bottle with ridged cap, the bottle with ribbed design, and the plastic bottle with red cap and drop them into the rectangular black trash holder.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the plastic bottle, and the plastic bottle with ridges near bottom one by one and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Use arms to move the medium plastic bottle with tapered neck, the bottle with narrow neck, and the bottle with curved body shape to the trash bin on the table's left.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the bottle with blue highlights and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Pick the yellow liquid container with green top and move it into the dustbin with white inner bag, repeat for the bottle with ribbed design and the red and black beverage bottle.",
+        "unseen": "Pick up the yellow plastic bottle and drop it into the curved rectangular trash can, do the same for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Transfer the cylindrical yellow bottle for holding liquids, the cylindrical bottle, and the red and black beverage bottle into the dustbin with white inner bag step by step.",
+        "unseen": "Grab the yellow bottle with elongated cylinder body and place it in the simple black garbage bin, then do the same for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Place the green-striped cap on yellow bottle, the cylindrical bottle, and the black soda bottle with white top in the plastic dustbin using the arms.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the smooth surface dustbin, do the same for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Take the medium yellow cylindrical bottle, drop it in the rectangular black trash holder, then move the bottle with ribbed design and the drink bottle with slim neck to the rectangular black trash holder.",
+        "unseen": "Move the plastic bottle with two distinct parts, the plastic bottle, and the medium black bottle into the simple black garbage bin on the left of the table."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Use the arms to transfer the yellow bottle body with tapered neck, the blue-accented cylindrical bottle, and the hand-sized drinking bottle into the black garbage bin one by one.",
+        "unseen": "Move the plastic bottle with two distinct parts, the bottle with ridges, and the bottle with red screw cap into the smooth surface dustbin on the left of the table."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Grab the smooth yellow bottle with ridged cap, the cylindrical bottle, and the hand-sized drinking bottle and put them sequentially into the black garbage bin.",
+        "unseen": "Use arms to grab the yellow plastic bottle, the plastic bottle, and the medium black bottle and drop them into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Grab the yellow bottle with smooth texture, place it in the black and white trash holder, then grab the medium-sized water bottle and the smooth plastic bottle for the black and white trash holder.",
+        "unseen": "Pick the yellow plastic bottle, drop it into the smooth surface dustbin, repeat for the bottle with ridges and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Transfer the yellow liquid container with green top, the bottle with ribbed design, and the black soda bottle with white top into the dustbin with lid and bag step by step.",
+        "unseen": "Grab the yellow bottle with elongated cylinder body and place it in the curved rectangular trash can, then do the same for the bottle with ridges and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grab the bottle with small ridged green cap, the hand-sized bottle, and the rounded bottle with a white neck sequentially, placing each into the smooth black dustbin.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap one by one and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Start with the yellow bottle with smooth texture, grab it and drop it into the medium-sized black plastic dustbin, repeat for the transparent bottle and the hand-sized drinking bottle.",
+        "unseen": "Pick up the yellow plastic bottle, drop it into the smooth surface dustbin, then repeat for the bottle with ridges and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick the smooth yellow bottle with ridged cap, drop it into the black bin with white liner, then move the smooth transparent plastic bottle and the smooth plastic bottle into the black bin with white liner.",
+        "unseen": "Grab the yellow plastic bottle and place it in the curved rectangular trash can, then do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Place the bottle made of smooth plastic, the medium-sized water bottle, and the plastic bottle with red cap, one at a time, into the dustbin with white inner bag.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and drop it into the simple black garbage bin, do the same for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Move the yellow liquid container with green top, the bottle for holding liquids, and the red-labeled soda bottle to the trash bin sequentially using the arms.",
+        "unseen": "Pick up the yellow plastic bottle, drop it into the smooth surface dustbin, then repeat for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Place the bottle with green cap, the bottle with ribbed design, and the bottle with curved body shape into the black and white trash holder one after another.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the smooth surface dustbin; repeat for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Grab the yellow liquid container with green top, the water bottle with textured body, and the black soda bottle with white top sequentially, placing each into the rectangular black trash holder.",
+        "unseen": "Take each bottle the plastic bottle with two distinct parts, the plastic bottle, the bottle with red screw cap one by one and place them in the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Grab the bottle made of smooth plastic, put it in the smooth black dustbin, follow by moving the cylindrical bottle and the red bottle there too.",
+        "unseen": "Pick the plastic bottle with two distinct parts, drop it into the simple black garbage bin, repeat for the plastic bottle and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Using arms, grab the medium plastic bottle with tapered neck and the blue-accented cylindrical bottle, then place them into the black and white trash holder along with the bottle with curved body shape.",
+        "unseen": "Move the plastic bottle with two distinct parts, the plastic bottle, and the bottle with red screw cap into the smooth surface dustbin on the left of the table."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Place the bottle with small ridged green cap, the bottle with narrow neck, and the rounded bottle with a white neck into the black and white trash holder after taking them individually.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the simple black garbage bin, do the same for the bottle with ridges and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Lift the bottle made of smooth plastic, the cylindrical bottle, and the black soda bottle with white top, dropping each into the black garbage bin sequentially.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the plastic bottle and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Use the arms to move the medium yellow cylindrical bottle into the dustbin with white inner bag, then repeat for the smooth transparent plastic bottle and the drink bottle with slim neck.",
+        "unseen": "Pick the yellow plastic bottle, drop it into the smooth surface dustbin, repeat for the bottle with blue highlights and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Use arms to grab the medium plastic bottle with tapered neck, the clear bottle with blue sections, the drink bottle with slim neck, and set them into the smooth black dustbin to the left.",
+        "unseen": "Pick the plastic bottle with two distinct parts, drop it into the smooth surface dustbin, repeat for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Use the arms to transfer the green-striped cap on yellow bottle, the smooth transparent plastic bottle, and the red-labeled soda bottle into the black bin with white liner step by step.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the bottle with ridges and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Pick the bottle with small ridged green cap, the clear bottle with blue sections, and the hand-sized drinking bottle one at a time and put them into the smooth black dustbin.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the smooth surface dustbin, do the same for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Pick the bottle with green cap, the smooth transparent plastic bottle, and the black and red bottle from the table and place them inside the black dustbin.",
+        "unseen": "Use arms to grab the plastic bottle with two distinct parts, the plastic bottle, and the plastic bottle with ridges near bottom and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Put the bottle with green cap into the rectangular black trash holder, followed by the bottle with turquoise cap and the bottle with curved body shape.",
+        "unseen": "Use arms to grab the yellow plastic bottle, the bottle with ridges, and the plastic bottle with ridges near bottom and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Use the arms to transfer the yellow bottle body with tapered neck, the clear bottle with blue sections, and the hand-sized drinking bottle into the medium-sized black plastic dustbin one by one.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Transfer the yellow bottle body with tapered neck, the smooth transparent plastic bottle, and the hand-sized drinking bottle into the medium-sized black plastic dustbin using your arms, one by one.",
+        "unseen": "Move the yellow plastic bottle, the plastic bottle, and the medium black bottle into the curved rectangular trash can on the left of the table."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Use arms to move the green-striped cap on yellow bottle, the bottle with ribbed design, and the red bottle into the medium black garbage container.",
+        "unseen": "Use arms to grab the plastic bottle with two distinct parts, the plastic bottle, and the bottle with red screw cap and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Grab each of the green-striped cap on yellow bottle, the hand-sized bottle, and the plastic bottle with red cap and drop them into the trash bin.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the plastic bottle with ridges near bottom one by one and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Grab the bottle with green cap, the medium-sized water bottle, the black and red bottle, and drop them into the black garbage bin to the left of the table.",
+        "unseen": "Take each bottle the yellow plastic bottle, the bottle with blue highlights, the plastic bottle with ridges near bottom one by one and place them in the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Take the medium plastic bottle with tapered neck, the clear bottle with blue sections, and the drink bottle with slim neck and place them into the smooth black dustbin on the left.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the smooth surface dustbin; repeat for the bottle with ridges and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Place the yellow bottle body with tapered neck, the bottle for holding liquids, and the red bottle into the trash bin after taking them individually.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, the plastic bottle, and the medium black bottle one by one and drop them into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Lift the bottle made of smooth plastic, the bottle with narrow neck, and the hand-sized drinking bottle, dropping each into the medium black garbage container sequentially.",
+        "unseen": "Pick the plastic bottle with two distinct parts, drop it into the smooth surface dustbin, repeat for the plastic bottle and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Take the bottle with green cap with arms, put it in the plastic dustbin, repeat the same for the blue-accented cylindrical bottle and the bottle with curved body shape.",
+        "unseen": "Move the plastic bottle with two distinct parts, the plastic bottle, and the plastic bottle with ridges near bottom into the simple black garbage bin on the left of the table."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Pick up the medium yellow cylindrical bottle, the clear bottle with blue sections, and the red-labeled soda bottle, moving them one by one into the black and white trash holder.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the medium black bottle one by one and drop them into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Move the smooth yellow bottle with ridged cap, the smooth transparent plastic bottle, and the red-labeled soda bottle into the black garbage bin one by one.",
+        "unseen": "Pick up the yellow plastic bottle, drop it into the simple black garbage bin, then repeat for the bottle with blue highlights and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Use the arms to transfer the yellow liquid container with green top, the hand-sized bottle, and the bottle with curved body shape into the black and white trash holder step by step.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Place the medium yellow cylindrical bottle, the bottle for holding liquids, and the drink bottle with slim neck, one at a time, into the black garbage bin.",
+        "unseen": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the plastic bottle with ridges near bottom, placing each into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Use arms to grab the bottle with green cap, the water bottle with textured body, the bottle with curved body shape, and set them into the dustbin with lid and bag to the left.",
+        "unseen": "Take each bottle the plastic bottle with two distinct parts, the bottle with ridges, the medium black bottle one by one and place them in the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Using arms, pick up the green-striped cap on yellow bottle, the bottle with ribbed design, and the black and red bottle, dropping each into the trash bin.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, the plastic bottle, and the bottle with red screw cap one by one and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Transfer the medium yellow cylindrical bottle, the bottle for holding liquids, and the drink bottle with slim neck to the black bin with white liner located to the table's left.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the bottle with ridges, and the plastic bottle with ridges near bottom one by one and drop them into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Move the yellow liquid container with green top, the bottle for holding liquids, and the red bottle to the rectangular black trash holder sequentially using the arms.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, drop it into the simple black garbage bin, then repeat for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Transfer the yellow bottle with smooth texture, the water bottle with textured body, and the drink bottle with slim neck into the rectangular black trash holder using your arms, one by one.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the smooth surface dustbin; repeat for the bottle with ridges and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Use arms to pick the bottle with small ridged green cap, drop it in the black dustbin, repeat for the bottle with turquoise cap and the smooth plastic bottle.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the bottle with ridges, and the medium black bottle one by one and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Move the yellow bottle with smooth texture into the medium-sized black plastic dustbin, then do the same for the cylindrical bottle and the black bottle with red label.",
+        "unseen": "Take each bottle the plastic bottle with two distinct parts, the bottle with blue highlights, the medium black bottle one by one and place them in the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Grab each of the yellow bottle with smooth texture, the bottle for holding liquids, and the black and red bottle and drop them into the plastic dustbin.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the smooth surface dustbin, do the same for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Grab the yellow bottle with smooth texture, put it in the medium black garbage container, follow by moving the bottle with ribbed design and the red bottle there too.",
+        "unseen": "Use arms to grab the yellow bottle with elongated cylinder body, the plastic bottle, and the bottle with red screw cap, placing each into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Use arms to pick the smooth yellow bottle with ridged cap, the clear bottle with blue sections, the plastic bottle with red cap, and place them one by one in the dustbin with lid and bag.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and toss it into the curved rectangular trash can; repeat for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Grab the yellow bottle body with tapered neck, drop it in the black garbage bin, do the same for the bottle with narrow neck and the black bottle with red label.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, then repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Drop the medium yellow cylindrical bottle, the smooth transparent plastic bottle, and the red bottle into the rectangular black trash holder, handling them one at a time.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and toss it into the simple black garbage bin; repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Grab the yellow bottle with smooth texture, the smooth transparent plastic bottle, and the bottle with curved body shape sequentially, placing each into the black garbage bin.",
+        "unseen": "Pick up the yellow plastic bottle, drop it into the simple black garbage bin, then repeat for the bottle with ridges and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Move the yellow bottle with smooth texture, the cylindrical bottle, and the plastic bottle with red cap to the dustbin with white inner bag sequentially using the arms.",
+        "unseen": "Grab the plastic bottle with two distinct parts and place it in the curved rectangular trash can, then do the same for the plastic bottle and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Transfer the bottle with green cap, the smooth transparent plastic bottle, and the black and red bottle to the medium black garbage container located to the table's left.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Grab each of the yellow bottle body with tapered neck, the bottle for holding liquids, and the bottle with curved body shape and drop them into the black dustbin.",
+        "unseen": "Move the yellow bottle with elongated cylinder body, the bottle with ridges, and the bottle with red screw cap into the curved rectangular trash can on the left of the table."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Take the bottle made of smooth plastic, the blue-accented cylindrical bottle, and the black and red bottle and place them into the trash bin on the left.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the plastic bottle and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Pick the yellow bottle, the hand-sized bottle, and the red and black beverage bottle one at a time and put them into the trash bin.",
+        "unseen": "Take each bottle the yellow plastic bottle, the bottle with blue highlights, the medium black bottle one by one and place them in the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Start with the cylindrical yellow bottle for holding liquids, grab it and drop it into the trash bin, repeat for the bottle for holding liquids and the red and black beverage bottle.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and toss it into the curved rectangular trash can; repeat for the bottle with blue highlights and the medium black bottle."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Grab the bottle made of smooth plastic, put it in the trash bin, follow by moving the bottle with turquoise cap and the hand-sized drinking bottle there too.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body, the plastic bottle, and the bottle with red screw cap one by one and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Pick up the medium plastic bottle with tapered neck, the bottle with narrow neck, and the red bottle, moving them one by one into the medium black garbage container.",
+        "unseen": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap, placing each into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Grab the yellow bottle body with tapered neck, the hand-sized bottle, the smooth plastic bottle, and drop them into the smooth black dustbin to the left of the table.",
+        "unseen": "Use arms to grab the yellow plastic bottle, the bottle with ridges, and the medium black bottle, placing each into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Grab the cylindrical yellow bottle for holding liquids, put it in the black bin with white liner, follow by moving the blue-accented cylindrical bottle and the bottle with curved body shape there too.",
+        "unseen": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with ridges, and the plastic bottle with ridges near bottom and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Use arms to grab the yellow bottle body with tapered neck, the bottle for holding liquids, the hand-sized drinking bottle, and set them into the black bin with white liner to the left.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and toss it into the simple black garbage bin; repeat for the bottle with ridges and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Transfer the bottle made of smooth plastic, the bottle with turquoise cap, and the red bottle into the rectangular black trash holder using your arms, one by one.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, the bottle with blue highlights, and the bottle with red screw cap one by one and drop them into the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Using arms, grab the yellow bottle body with tapered neck and put it in the plastic dustbin, repeat for the bottle with narrow neck and the red bottle.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and toss it into the smooth surface dustbin; repeat for the plastic bottle and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Carefully grab the yellow bottle, the cylindrical bottle, and the black bottle with red label and position them in the medium black garbage container.",
+        "unseen": "Use arms to grab the yellow plastic bottle, the plastic bottle, and the bottle with red screw cap, placing each into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Grab the medium plastic bottle with tapered neck, the bottle with narrow neck, the red bottle, and drop them into the medium-sized black plastic dustbin to the left of the table.",
+        "unseen": "Pick up the yellow plastic bottle and drop it into the curved rectangular trash can, do the same for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Pick the bottle with small ridged green cap, the bottle for holding liquids, and the smooth plastic bottle one at a time and put them into the medium black garbage container.",
+        "unseen": "Grab the plastic bottle with two distinct parts and place it in the smooth surface dustbin, then do the same for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Pick the yellow bottle, the water bottle with textured body, and the drink bottle with slim neck one at a time and put them into the dustbin with lid and bag.",
+        "unseen": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Move the smooth yellow bottle with ridged cap, the cylindrical bottle, and the bottle with curved body shape to the plastic dustbin sequentially using the arms.",
+        "unseen": "Use arms to grab the yellow plastic bottle, the bottle with ridges, and the medium black bottle and drop them into the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Transfer the yellow bottle body with tapered neck, the clear bottle with blue sections, and the hand-sized drinking bottle into the smooth black dustbin using your arms, one by one.",
+        "unseen": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap and drop them into the smooth surface dustbin."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Lift the smooth yellow bottle with ridged cap, the smooth transparent plastic bottle, and the drink bottle with slim neck, dropping each into the medium black garbage container sequentially.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the smooth surface dustbin, do the same for the bottle with blue highlights and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Place the bottle made of smooth plastic, the transparent bottle, and the red-labeled soda bottle, one at a time, into the black garbage bin.",
+        "unseen": "Take each bottle the yellow plastic bottle, the bottle with ridges, the plastic bottle with ridges near bottom one by one and place them in the curved rectangular trash can."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Using arms, pick up the medium plastic bottle with tapered neck, the hand-sized bottle, and the smooth plastic bottle, dropping each into the smooth black dustbin.",
+        "unseen": "Grab the plastic bottle with two distinct parts and place it in the curved rectangular trash can, then do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Transfer the smooth yellow bottle with ridged cap, the smooth transparent plastic bottle, and the plastic bottle with red cap into the black garbage bin step by step.",
+        "unseen": "Move the yellow plastic bottle, the bottle with blue highlights, and the plastic bottle with ridges near bottom into the curved rectangular trash can on the left of the table."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Put the cylindrical yellow bottle for holding liquids into the medium-sized black plastic dustbin, followed by the bottle with turquoise cap and the bottle with curved body shape.",
+        "unseen": "Pick up the plastic bottle with two distinct parts and drop it into the curved rectangular trash can, do the same for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Pick the smooth yellow bottle with ridged cap, drop it into the black and white trash holder, then move the transparent bottle and the black soda bottle with white top into the black and white trash holder.",
+        "unseen": "Grab the plastic bottle with two distinct parts and place it in the simple black garbage bin, then do the same for the plastic bottle and the medium black bottle."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Move the yellow bottle body with tapered neck to the plastic dustbin, then the bottle with ribbed design, and finally the drink bottle with slim neck.",
+        "unseen": "Pick the yellow plastic bottle, drop it into the simple black garbage bin, repeat for the bottle with blue highlights and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Pick the yellow bottle, the medium-sized water bottle, and the drink bottle with slim neck one at a time and put them into the medium black garbage container.",
+        "unseen": "Take each bottle the yellow bottle with elongated cylinder body, the bottle with ridges, the bottle with red screw cap one by one and place them in the simple black garbage bin."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Place the smooth yellow bottle with ridged cap, the bottle with narrow neck, and the red bottle into the black garbage bin one after another.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, then repeat for the plastic bottle and the bottle with red screw cap."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Put the yellow bottle body with tapered neck into the medium-sized black plastic dustbin, followed by the bottle with narrow neck and the red-labeled soda bottle.",
+        "unseen": "Pick up the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, then repeat for the bottle with ridges and the medium black bottle."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Move the medium yellow cylindrical bottle into the black dustbin, then do the same for the bottle with turquoise cap and the rounded bottle with a white neck.",
+        "unseen": "Pick up the yellow bottle with elongated cylinder body and drop it into the curved rectangular trash can, do the same for the plastic bottle and the bottle with red screw cap."
+      }
+    }
+  ]
+}

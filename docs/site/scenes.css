@@ -1,0 +1,280 @@
+/* Motion colors always mean the same thing, including in the detailed comparison. */
+:root {
+  --blue: #2f5bd3;
+  --generated: #d4442c;
+  --ink: #11141b;
+  --sub: #596173;
+  --line: #d9dde5;
+  --robot: #087c70;
+  --dex: #7850bc;
+  --scene-paper: #fff;
+  --arc-deep: 24 69 181;
+}
+html { background: var(--scene-paper); }
+.scene-band { position: relative; isolation: isolate; }
+body { background: var(--scene-paper); isolation: isolate; }
+.ambient {
+  /* Original OpenLAM blues with brighter, translucent turquoise edges. */
+  --arc-blue: 64 128 240;
+  --arc-light: 105 155 247;
+  --arc-soft: 99 149 242;
+  position: fixed; inset: 0; z-index: -1; overflow: hidden;
+  pointer-events: none; user-select: none; contain: strict;
+  background:
+    radial-gradient(ellipse 26% 35% at 9% 6%, #ffffffba, transparent 80%),
+    radial-gradient(ellipse 36% 50% at -3% 20%, rgb(var(--arc-blue) / .34), rgb(var(--arc-light) / .14) 57%, transparent),
+    radial-gradient(ellipse 35% 50% at 100% 17%, rgb(var(--arc-light) / .35), rgb(var(--arc-blue) / .09) 64%, transparent),
+    radial-gradient(ellipse 27% 48% at 0% 81%, #69e5dc20, transparent),
+    radial-gradient(ellipse 30% 45% at 100% 86%, #59d7ef1f, transparent),
+    radial-gradient(ellipse 35% 49% at 98% 98%, rgb(var(--arc-blue) / .16), rgb(var(--arc-soft) / .07) 54%, transparent),
+    radial-gradient(ellipse 37% 48% at 3% 95%, rgb(var(--arc-light) / .15), transparent), white;
+}
+.water { display: none; }
+@supports (mask-image: radial-gradient(black, transparent)) {
+  .water {
+    display: block; position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; opacity: .72;
+    /* Maintain the same light across sections, without a scroll fade. */
+    mask-image: linear-gradient(90deg,
+      black 2%, #000d 10%, rgb(0 0 0 / .26) 26% 74%, #000d 90%, black 98%);
+  }
+  @media (min-aspect-ratio: 1/1) { .water { object-fit: fill; } }
+}
+/* The water stays in the viewport. Marks belong to the document, so they
+   follow their own patch of whitespace when the page scrolls. */
+.accents {
+  position: absolute; left: 0; top: 0; width: 100%; height: 0;
+  z-index: -1; pointer-events: none; user-select: none;
+}
+.accents > span {
+  position: absolute; display: block; width: var(--size);
+  top: var(--y); translate: 0 -50%;
+}
+.accents > span[hidden] { display: none; }
+.ambient-echo { left: var(--inset, 10px); }
+.lower-name { right: var(--inset, 10px); }
+
+/* Move each logo with its three wave fronts. Independent axes keep the
+   path curved and limit drift to a few pixels inside the page gutters. */
+.ripple {
+  --size: 8vw; --y: 79%;
+  --period: 18s;
+  opacity: .42;
+  aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle, #ffffffbf 2%, #ffffff58 34%, transparent 68%);
+}
+.ripple, .lower-name {
+  animation: drift-sideways 7.8s ease-in-out -9.45s infinite alternate paused,
+             drift-vertically 6.9s ease-in-out -6.975s infinite alternate paused;
+}
+@keyframes drift-sideways {
+  from { translate: calc(-1 * var(--dx)) -50%; }
+  to { translate: var(--dx) -50%; }
+}
+@keyframes drift-vertically {
+  from { transform: translateY(calc(-1 * var(--dy))) rotate(var(--angle, 0deg)); opacity: var(--low, .28); }
+  to { transform: translateY(var(--dy)) rotate(var(--angle, 0deg)); opacity: var(--high, .56); }
+}
+.ripple::before {
+  content: ""; position: absolute; inset: var(--mark-inset, 29%);
+  background: url("assets/openlam-mark.svg") center / contain no-repeat;
+  opacity: .46;
+  animation: rock 5.7s ease-in-out infinite alternate paused;
+}
+.ambient-echo::before { animation-delay: -4.5s; }
+@keyframes rock {
+  from { transform: rotate(-7deg); }
+  to { transform: rotate(7deg); }
+}
+.ripple i {
+  position: absolute; inset: 0; border-radius: 50%;
+  border: 1px solid rgb(var(--arc-deep) / .62);
+  box-shadow: 0 2px 2px #fffffff2, inset 0 2px 2px white,
+    inset 0 -2px 4px #ffffffcc, 0 -2px 5px #4080f03d, inset 0 4px 7px #4080f051;
+  animation: spread var(--period) linear infinite paused;
+  animation-delay: calc(var(--period) * (var(--offset, -.18) - var(--phase, 0)));
+}
+.ripple i:nth-child(2) { --offset: -.51333; }
+.ripple i:nth-child(3) { --offset: -.84667; }
+.ambient-echo i { --phase: .13; }
+@keyframes spread {
+  0%   { transform: scale(.38); opacity: 0; }
+  16%  { transform: scale(.50); opacity: .95; }
+  50%  { transform: scale(.74); opacity: .69; }
+  76%  { transform: scale(.89); opacity: .46; }
+  100% { transform: scale(1); opacity: 0; }
+}
+
+/* Animate the mark and lettering as a unit so the gap never changes. */
+.ambient-name {
+  --size: 16vw; --y: 30%; aspect-ratio: 730 / 176;
+}
+.lower-name { --y: 80%; --low: .14; --high: .28; }
+.lower-name.vertical { --angle: -90deg; transform: rotate(var(--angle)); }
+.ambient-name::after {
+  content: ""; position: absolute; inset: 0;
+  background: url("assets/openlam.png") no-repeat 95.5% 49.5% / 194.8% auto;
+}
+.ambient-on .ripple.in-view, .ambient-on .ripple.in-view::before,
+.ambient-on .ripple.in-view i, .ambient-on .lower-name.in-view { animation-play-state: running; }
+.accents .scattered {
+  left: var(--inset); aspect-ratio: 100/23;
+  display: flex; align-items: center; justify-content: space-between;
+  opacity: 0;
+}
+.ambient-on .scattered:not([hidden]) {
+  animation: surface-once 7.2s ease-in-out both;
+}
+.scattered.vertical {
+  rotate: -90deg;
+  --start: translateX(-6%);
+  --finish: translateX(6%);
+}
+@keyframes surface-once {
+  0%   { transform: var(--start, translateY(10%) rotate(1deg)); opacity: 0; }
+  22%  { opacity: .28; }
+  64%  { opacity: .23; }
+  100% { transform: var(--finish, translateY(-10%) rotate(-3deg)); opacity: 0; }
+}
+.scattered::before {
+  content: ""; width: 23%; aspect-ratio: 1; opacity: .7;
+  background: url("assets/openlam-mark.svg") no-repeat center / contain;
+}
+.scattered::after { position: static; width: 74%; aspect-ratio: 730 / 176; opacity: .7; }
+@media (max-width: 680px) {
+  .water { opacity: .52; }
+}
+@media (prefers-reduced-motion: reduce), print {
+  .ripple, .ripple::before { animation: none; }
+  .ambient-name { animation: none; opacity: .2; }
+  .ripple i { animation-play-state: paused !important; }
+}
+@media print { .ambient, .accents { display: none; } }
+.institutions .company { mix-blend-mode: multiply; }
+
+/* Local, non-interactive feedback. The native pointer and hit targets stay intact. */
+.pointer-light, .pointer-mark {
+  position: fixed; left: 0; top: 0; z-index: 10; pointer-events: none;
+  user-select: none;
+}
+.pointer-light {
+  width: 136px; height: 136px; margin: -68px; opacity: 0;
+  background: radial-gradient(circle, transparent 9%, #4080f02b 14%, #699bf719 35%, transparent 70%);
+  transition: opacity .42s ease-out;
+}
+.pointer-light::after {
+  content: ""; position: absolute; inset: 55px; border-radius: 50%;
+  border: 1.35px solid #4080f0a8; box-shadow: 0 0 9px #699bf744, inset 0 0 3px white;
+}
+.ambient-on .pointer-light.moving { opacity: 1; transition-duration: .1s; }
+.pointer-light.pressed { transition-duration: 0s; }
+.pointer-mark {
+  aspect-ratio: 1; translate: -50% -50%;
+  background: url("assets/openlam-mark.svg") center / contain no-repeat;
+}
+body:not(.ambient-on) .pointer-mark { visibility: hidden; }
+@media (prefers-reduced-motion: reduce), print {
+  .pointer-light, .pointer-mark { display: none; }
+}
+.resources a { background: var(--ink); box-shadow: none; }
+.resources a:not(:first-child) { color: var(--ink); background: white; box-shadow: inset 0 0 0 1px var(--line); }
+.resources a:first-child:hover { background: var(--blue); }
+.resources a:not(:first-child):hover { color: var(--blue); box-shadow: inset 0 0 0 1px currentColor; }
+
+.scene-band {
+  --scene-gap: clamp(10px, 1.05vw, 17px);
+  width: var(--scene-width, 92%);
+  margin: 28px auto 0;
+  max-width: 100%; container-type: inline-size;
+}
+.scene-strip {
+  --height: clamp(120px, min(13cqw, calc(50svh - 255px)), 206px);
+  cursor: grab; overflow: clip; touch-action: pan-y pinch-zoom; user-select: none;
+  -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+  border-radius: 10px; contain: layout paint;
+}
+.scene-strip.dragging, .scene-strip.dragging .scene-pair { cursor: grabbing; }
+.scene-track { display: flex; gap: var(--scene-gap); }
+.scene-track.running { will-change: transform; }
+.scene-track.robots { margin-top: 16px; }
+.scene-pair {
+  display: block; flex: none; width: calc(var(--height) * 2); text-align: left;
+  outline-offset: -3px; cursor: grab; border-radius: 9px;
+}
+.robots .scene-pair { width: calc(var(--height) * 4 / 3); }
+.scene-views.loop, .scene-film.loop {
+  height: var(--height); border-radius: 9px; pointer-events: none;
+}
+.scene-views::after {
+  content: ""; position: absolute; inset: 0 auto 0 calc(50% - 1px); width: 2px; background: white;
+}
+.scene-caption {
+  display: block;
+  color: var(--text); font-size: clamp(12px, .97vw, 14px);
+  font-weight: 500; line-height: 1.45; padding-top: 7px; text-align: center;
+  white-space: nowrap; transition: color .2s; overflow: hidden; text-overflow: ellipsis;
+}
+.scene-caption i { color: var(--sub); font-style: normal; margin-inline: .28em; }
+.scene-caption span:first-child { color: var(--blue); }
+.scene-caption span:last-child { color: var(--generated); }
+.scene-pair:is(:hover,:focus-visible) .scene-caption { text-decoration: underline; }
+.scene-controls {
+  width: 100%; display: flex; align-items: center;
+  margin: 12px auto 0; gap: 8px; font-size: 14px;
+}
+.scene-key { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); }
+.scene-key + .scene-key { margin-left: 15px; }
+.scene-key.result { color: var(--generated); }
+.scene-key.robot { color: var(--robot); }
+.scene-key.dex { color: var(--dex); }
+.scene-pair.robot { --device: var(--robot); }
+.scene-pair.dex { --device: var(--dex); }
+.scene-pair[data-execution] .scene-caption { color: var(--device); }
+.scene-key::before { content: ""; width: 13px; height: 9px; border: 2px solid currentColor; border-radius: 3px; }
+.scene-controls button {
+  border: 1px solid var(--line); width: 35px; height: 35px; background: #ffffffc7;
+  border-radius: 50%; display: grid; place-items: center; transition: color .2s,border-color .2s;
+}
+.scene-controls button:hover { color: var(--blue); border-color: currentColor; }
+#scene-back { margin-left: auto; }
+
+/* Color accents only. Preserve the footage and the original plots. */
+.wall-head .key span:first-child, #transfer .source + figcaption { color: var(--blue); }
+.wall-head .key span:last-child, #transfer .output-frame figcaption { color: var(--generated); }
+.wall-head .key span:first-child::before { background: linear-gradient(90deg, var(--blue) 48%, white 48% 53%, #d9dde5 53%); }
+.wall-head .key span:last-child::before { background: linear-gradient(90deg, #d9dde5 48%, white 48% 53%, var(--generated) 53%); }
+#transfer .movie.source { box-shadow: inset 0 0 0 2px var(--blue); }
+#transfer .output-frame .movie { box-shadow: inset 0 0 0 2px var(--generated); }
+@container (min-width: 980px) {
+  .scene-strip { --height: clamp(12cqw, min(13cqw, calc(50svh - 255px)), 206px); }
+}
+@media (max-width: 600px) {
+  .scene-band { margin-top: 21px; }
+  .scene-strip { --height: clamp(111px, 34cqw, 145px); }
+  .scene-track.robots { margin-top: 12px; }
+  .scene-caption { font-size: 11px; padding-top: 6px; }
+  .scene-key { gap: 4px; }
+  .scene-key::before { width: 10px; height: 7px; }
+  .scene-key.result { margin-left: 4px; }
+  .scene-controls { gap: 5px; font-size: 12px; margin-top: 10px; }
+  .scene-controls button { height: 31px; width: 31px; flex: none; }
+}
+@container (max-width: 630px) {
+  .scene-controls {
+    display: grid; grid-template-columns: max-content 1fr auto auto; column-gap: 9px; row-gap: 4px;
+    font-size: clamp(10px,3.6cqw,13px);
+  }
+  .scene-key + .scene-key { margin-left: 0; }
+  .scene-key { gap: 4px; }
+  .scene-key::before { width: 9px; height: 7px; }
+  #scene-back { grid-column: 3; grid-row: 1 / span 2; }
+  #scene-forward { grid-column: 4; grid-row: 1 / span 2; }
+  .scene-controls button { width: 29px; height: 29px; }
+}
+@container (max-width: 275px) {
+  .scene-controls { column-gap: 4px; font-size: 9.5px; }
+  .scene-controls button { width: 24px; height: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-band *, .resources a { transition: none; }
+}

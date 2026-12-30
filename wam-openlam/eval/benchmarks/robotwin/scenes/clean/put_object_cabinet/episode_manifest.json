@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "put_object_cabinet",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Pull open the drawer of the wooden cabinet and move the dark soap bar into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the dark bar soap inside with the other arm."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Open the gray and wood cabinet's drawer and transfer the black stapler with rectangular base into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the metal and plastic stapler into it."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Open the drawer of the rectangular slanted cabinet and place the compact matte gray computer mouse into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the hand-sized black-gray mouse into it."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pull open the cabinet with metal reinforcements's drawer and place the yellow and red playingcards box inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the rectangular red playingcards holder into it."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Slide out the drawer of the cabinet with angled sides and stick the rectangular box for card storage inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the gold text on playing cards box into it."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Open the drawer of the cabinet with metal reinforcements and move the brown and gray multimedia phone into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the dark phone with shiny finish into it."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Open the rectangular cabinet's drawer and place the dark brown hand-sized soap inside it.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the skincare soap bar inside with the other arm."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Open the drawer of the gray and wood cabinet and place the small black stapler with metal core into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the palm-sized black stapler into it."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Pull open the drawer of the smooth-surface cabinet and move the cardboard tea box with logo into it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the compact tea box inside with the other arm."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Pull open the light wood cabinet's drawer and place the smooth yellow rectangular soap bar into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the light yellow soap for hygiene into it."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Open the drawer of the cabinet with angled sides before placing the rubikscube with rotating rows and columns inside it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the handheld rubikscube inside with the other arm."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Open the medium-sized cabinet's drawer and transfer the compact tea-box into it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the tea-box with smooth glossy finish inside with the other arm."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Pull open the light wood cabinet's drawer and put the blue stapler with black handle area inside.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the blue stapler with smooth finish into it."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Pull open the light wood top cabinet's drawer and place the tea box with floral designs inside it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the tea box with green leaves into it."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Slide open the smooth-surface cabinet's drawer and drop the black stapler with smooth finish inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the palm-sized black stapler inside with the other arm."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Open the drawer of the smooth-surface cabinet and move the green toycar made from plastic into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the bright green toycar inside with the other arm."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Slide open the drawer of the gray and wood cabinet and set the black phone into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the smartphone with black display inside with the other arm."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Open the rectangular cabinet's drawer and move the rectangular soap with slight groove pattern into it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the hand-sized gray soap inside with the other arm."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Pull open the drawer of the rectangular slanted cabinet and place the blue top toycar inside.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the compact toycar with rotating wheels into it."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Open the light wood cabinet's drawer and place the rubikscube inside it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the rubikscube with yellow top inside with the other arm."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100161,
+      "instructions": {
+        "seen": "Open the rectangular slanted cabinet's drawer and carefully drop the small toycar for kids play into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the compact toycar with shiny black tires inside with the other arm."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100168,
+      "instructions": {
+        "seen": "Set the light brown porous bread into the light wood cabinet's drawer after opening it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the soft bread with golden edges inside with the other arm."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100176,
+      "instructions": {
+        "seen": "Access the smooth-surface cabinet's drawer and set the yellow-blue rubikscube inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the handheld rubikscube inside with the other arm."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100181,
+      "instructions": {
+        "seen": "Pull open the light wood top cabinet's drawer and place the stapler with orange button into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the white stapler into it."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100190,
+      "instructions": {
+        "seen": "Open the drawer of the rectangular cabinet and move the black stapler for joining pages into it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the black stapler inside with the other arm."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100203,
+      "instructions": {
+        "seen": "Open the drawer of the storage cabinet and move the pink toycar into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the tiny pink car with four wheels into it."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100210,
+      "instructions": {
+        "seen": "Pull open the drawer of the smooth-surface cabinet and place the plastic and metal stapler inside.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the compact stapler inside with the other arm."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100243,
+      "instructions": {
+        "seen": "Open the drawer of the wooden cabinet and set the red stapler for binding papers inside.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the stapler with smooth plastic body into it."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100244,
+      "instructions": {
+        "seen": "Open the cabinet with metal reinforcements's drawer and transfer the rubikscube with smooth square tiles into it.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the red, blue, green, yellow rubikscube inside with the other arm."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100246,
+      "instructions": {
+        "seen": "Pull open the drawer of the wooden cabinet and place the toycar with white roof and teal body inside.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the plastic teal car with wheels into it."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100249,
+      "instructions": {
+        "seen": "Pull the rectangular slanted cabinet's drawer open and transfer the black and white phone into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the white-sided phone into it."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100255,
+      "instructions": {
+        "seen": "Open the drawer of the medium-sized cabinet and move the stapler with orange button into it.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the white stapler with metal tray inside with the other arm."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100264,
+      "instructions": {
+        "seen": "Open the storage cabinet's drawer and carefully drop the bright blue smooth soap bar into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the soap bar shaped rectangular into it."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100268,
+      "instructions": {
+        "seen": "Pull open the medium-sized cabinet's drawer and place the phone with smooth back panel inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the modern phone into it."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100269,
+      "instructions": {
+        "seen": "Put the gray soap into the rectangular cabinet's drawer once it is opened.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the soap with smooth grooves into it."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100279,
+      "instructions": {
+        "seen": "Slide open the drawer of the rectangular slanted cabinet before putting the smooth dark gray computer mouse inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the dark gray computer mouse with logo inside with the other arm."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100286,
+      "instructions": {
+        "seen": "Open the light wood top cabinet's drawer and transfer the golden brown bread into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the round braided loaf into it."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100288,
+      "instructions": {
+        "seen": "Place the blue toycar into the drawer of the light wood cabinet after sliding it open.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the gray base toycar into it."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100292,
+      "instructions": {
+        "seen": "Open the drawer of the medium-sized cabinet and place the golden brown bread into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the braided top round bread into it."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100298,
+      "instructions": {
+        "seen": "Open the rectangular slanted cabinet's drawer and place the small black box with cards inside it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the black box with smooth surface into it."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100310,
+      "instructions": {
+        "seen": "Slide open the light wood cabinet's drawer and set the beige tea-box with handle inside.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the tea-box with smooth glossy finish inside with the other arm."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100327,
+      "instructions": {
+        "seen": "Access the light wood top cabinet's drawer and set the hand-sized playingcards container inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the small box for playingcards into it."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100338,
+      "instructions": {
+        "seen": "Unlock the drawer of the medium-sized cabinet and drop the dark brown phone with smooth surface into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the dark phone with shiny finish into it."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100340,
+      "instructions": {
+        "seen": "Open the smooth-surface cabinet's drawer and place the toycar with black wheels inside it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the blue toycar into it."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100345,
+      "instructions": {
+        "seen": "Slide open the drawer of the cabinet with angled sides before putting the green car-shaped toycar inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the bright green toycar inside with the other arm."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100354,
+      "instructions": {
+        "seen": "Unlock the drawer of the rectangular cabinet and drop the green toycar into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the bright green toycar into it."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100360,
+      "instructions": {
+        "seen": "Pull open the cabinet with gray sides's drawer and place the rectangular phone into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the phone with flat rectangular back into it."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100362,
+      "instructions": {
+        "seen": "Open the gray and wood cabinet's drawer and transfer the rectangular phone with rounded corners into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the phone with flat black screen inside with the other arm."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100365,
+      "instructions": {
+        "seen": "Slide out the drawer of the light wood cabinet and stick the gray rectangular soap with angled edges inside.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the soap with smooth grooves into it."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100370,
+      "instructions": {
+        "seen": "Pull open the drawer of the wooden cabinet and place the playing cards box with gold text inside.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the hard black box for card deck inside with the other arm."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100371,
+      "instructions": {
+        "seen": "Slide open the cabinet with angled sides's drawer and drop the wireless dark gray computer mouse inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the dark gray computer mouse with logo into it."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100384,
+      "instructions": {
+        "seen": "Open the cabinet with metal reinforcements's drawer and move the coffee-box with white and orange design into it.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the smooth textured coffee-box inside with the other arm."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100385,
+      "instructions": {
+        "seen": "Unlock the drawer of the medium-sized cabinet and drop the palm-fitting mouse into it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the flat-bottomed mouse inside with the other arm."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100402,
+      "instructions": {
+        "seen": "Set the stapler for stapling paper into the cabinet with gray sides's drawer after opening it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the blue stapler with smooth finish into it."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100429,
+      "instructions": {
+        "seen": "Place the smooth green toycar into the drawer of the cabinet with angled sides after sliding it open.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the bright green toycar into it."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100438,
+      "instructions": {
+        "seen": "Open the cabinet with gray sides's drawer first, then place the soft golden bread inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the round braided loaf into it."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100466,
+      "instructions": {
+        "seen": "Slide open the cabinet with metal reinforcements's drawer and set the bread with warm golden color inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the rounded oval bread inside with the other arm."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100468,
+      "instructions": {
+        "seen": "Slide out the drawer of the gray and wood cabinet and stick the rounded bar of dark soap inside.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the brown soap into it."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100469,
+      "instructions": {
+        "seen": "Place the colorful cube into the drawer of the cabinet with metal reinforcements after sliding it open.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the multi-colored rubikscube into it."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100482,
+      "instructions": {
+        "seen": "Pull open the storage cabinet's drawer and place the rectangular playingcards case into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the small box for playingcards into it."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100484,
+      "instructions": {
+        "seen": "Open the drawer of the light wood top cabinet and drop the blue stapler with white accents inside.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the hand-size bright blue stapler into it."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100489,
+      "instructions": {
+        "seen": "Open the cabinet with metal reinforcements's drawer and place the small pink plastic toycar inside it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the tiny pink car with four wheels inside with the other arm."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100492,
+      "instructions": {
+        "seen": "Put the smooth soap with grainy spots into the wooden cabinet's drawer once it is opened.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the brown soap into it."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100500,
+      "instructions": {
+        "seen": "Open the drawer of the light wood top cabinet and place the blue stapler into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the plastic stapler into it."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100505,
+      "instructions": {
+        "seen": "Slide open the rectangular cabinet's drawer and set the colorful rubikscube inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the handheld rubikscube inside with the other arm."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100509,
+      "instructions": {
+        "seen": "Open the drawer of the cabinet with metal reinforcements and set the yellow and red playingcards box inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the playingcards with red packaging inside with the other arm."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100515,
+      "instructions": {
+        "seen": "Slide open the cabinet with gray sides's drawer and set the curved red stapler inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the shiny red plastic stapler inside with the other arm."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100520,
+      "instructions": {
+        "seen": "Open the cabinet with angled sides's drawer and transfer the small plastic green toycar into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the toycar with rounded edges into it."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100523,
+      "instructions": {
+        "seen": "Open the drawer of the smooth-surface cabinet and set the green toycar made from plastic inside.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the toycar with rounded edges into it."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100524,
+      "instructions": {
+        "seen": "Open the rectangular cabinet's drawer first, then place the mouse with buttons and wheel inside.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the hand-sized dark gray mouse inside with the other arm."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100529,
+      "instructions": {
+        "seen": "Open the drawer of the light wood top cabinet and set the box holding playing cards inside.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the hard black box for card deck into it."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100534,
+      "instructions": {
+        "seen": "Place the golden brown bread into the drawer of the rectangular cabinet after sliding it open.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the square bread with light spots into it."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100536,
+      "instructions": {
+        "seen": "Open the drawer of the cabinet with gray sides and drop the small plastic toycar inside.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the blue toycar with yellow buttons inside with the other arm."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100537,
+      "instructions": {
+        "seen": "Slide open the light wood cabinet's drawer and set the dark brown hand-sized soap inside.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the skincare soap bar into it."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100541,
+      "instructions": {
+        "seen": "Pull open the gray and wood cabinet's drawer and place the toycar with rounded edges into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the playable toycar with rolling wheels into it."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100552,
+      "instructions": {
+        "seen": "Access the cabinet with angled sides's drawer and set the palm-sized black and white phone inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the phone with rounded edges into it."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100589,
+      "instructions": {
+        "seen": "Open the storage cabinet's drawer and place the rubikscube inside it.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the hand-sized rubikscube with colored squares inside with the other arm."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100590,
+      "instructions": {
+        "seen": "Pull open the medium-sized cabinet's drawer and place the toycar with white roof and teal body inside.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the plastic teal car with wheels inside with the other arm."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100596,
+      "instructions": {
+        "seen": "Pull open the gray and wood cabinet's drawer and put the soft golden baked bread inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the small loaf-shaped bread inside with the other arm."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100598,
+      "instructions": {
+        "seen": "Open the light wood cabinet's drawer and move the palm-sized box for playing cards into it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the black box with smooth surface inside with the other arm."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100599,
+      "instructions": {
+        "seen": "Open the drawer of the medium-sized cabinet and move the black and white phone into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the rectangular phone into it."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100601,
+      "instructions": {
+        "seen": "Open the medium-sized cabinet's drawer first, then place the bread with split top inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the rounded oval bread inside with the other arm."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100629,
+      "instructions": {
+        "seen": "Slide open the drawer of the medium-sized cabinet and set the compact black stapler into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the palm-sized black stapler inside with the other arm."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100640,
+      "instructions": {
+        "seen": "Open the cabinet with gray sides's drawer and move the palm-sized rectangular soap into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the light yellow soap for hygiene into it."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100643,
+      "instructions": {
+        "seen": "Pull open the light wood top cabinet's drawer and place the flat phone into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the white-sided phone into it."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100649,
+      "instructions": {
+        "seen": "Open the drawer of the light wood cabinet before placing the rubikscube showing red and white squares inside it.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the hand-sized rubikscube with colored squares inside with the other arm."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100655,
+      "instructions": {
+        "seen": "Open the cabinet with metal reinforcements's drawer first, then place the rubikscube featuring white, green, orange tiles inside.",
+        "unseen": "Open the slanted wooden cabinet's drawer and set the hand-sized rubikscube with colored squares inside with the other arm."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100656,
+      "instructions": {
+        "seen": "Open the drawer of the medium-sized cabinet and move the light brown porous bread into the drawer.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the soft bread with golden edges into it."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100657,
+      "instructions": {
+        "seen": "Open the drawer of the cabinet with angled sides and place the medium-sized handheld phone into it.",
+        "unseen": "Pull out the drawer of the slanted wooden cabinet and set the dark phone with shiny finish into it."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100660,
+      "instructions": {
+        "seen": "Unlock the drawer of the storage cabinet and drop the rounded rectangular blue soap bar into it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the soap bar shaped rectangular into it."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100669,
+      "instructions": {
+        "seen": "Open the cabinet with metal reinforcements's drawer and move the soap with uneven tan grains into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the brown soap into it."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100673,
+      "instructions": {
+        "seen": "Open the cabinet with gray sides's drawer first, then place the toycar with white roof and teal body inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the teal toycar into it."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100684,
+      "instructions": {
+        "seen": "Slide open the gray and wood cabinet's drawer and set the rubikscube with orange sides inside.",
+        "unseen": "Open the cabinet with smooth finish's drawer and set the rubikscube for puzzle solving inside with the other arm."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100698,
+      "instructions": {
+        "seen": "Open the cabinet with metal reinforcements's drawer and move the dark brown phone with smooth surface into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the flat-edged rectangular phone inside with the other arm."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100704,
+      "instructions": {
+        "seen": "Pull open the drawer of the light wood top cabinet and place the box with cards inside inside.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the gold text on playing cards box inside with the other arm."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100718,
+      "instructions": {
+        "seen": "Slide open the cabinet with angled sides's drawer and set the yellow soap bar for cleaning inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the light yellow soap for hygiene into it."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100722,
+      "instructions": {
+        "seen": "Slide open the medium-sized cabinet's drawer and drop the rubikscube showing red and white squares inside.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the hand-sized rubikscube with colored squares into it."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100723,
+      "instructions": {
+        "seen": "Pull the storage cabinet's drawer open and transfer the round-topped loaf of bread into it.",
+        "unseen": "Open the cabinet with light wood panels's drawer and set the rounded loaf bread inside with the other arm."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100726,
+      "instructions": {
+        "seen": "Pull open the drawer of the medium-sized cabinet and move the solid soap in light yellow into it.",
+        "unseen": "Pull out the drawer of the cabinet with light wood panels and set the light yellow cleaning soap into it."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100730,
+      "instructions": {
+        "seen": "Pull open the medium-sized cabinet's drawer and place the rubikscube with six colored faces inside it.",
+        "unseen": "Pull out the drawer of the cabinet with smooth finish and set the multi-colored rubikscube into it."
+      }
+    }
+  ]
+}

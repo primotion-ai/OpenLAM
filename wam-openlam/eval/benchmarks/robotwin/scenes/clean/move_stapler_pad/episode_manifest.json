@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "move_stapler_pad",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Slide the handy blue stapler with metal parts to the Cyan colored mat.",
+        "unseen": "Move the rectangular stapler with curved corners to the Cyan mat"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Set the stapler with orange top lever down on the Magenta mat",
+        "unseen": "Use the right arm to move the white stapler to Magenta mat."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Grab the manual stapler with black base using the left arm and shift it to Black",
+        "unseen": "Move the red plastic stapler to the Black mat."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Transfer the handheld stapler to the Cyan colored mat.",
+        "unseen": "Place the plastic stapler on the Cyan mat"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Pick the stapler with metallic staple slot with the right arm and place it on Magenta mat",
+        "unseen": "Grab the paper stapler with curved handle and set it on Magenta mat"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Pick the compact black stapler with the right arm and place it on Black mat",
+        "unseen": "Move the black stapler to the Black mat"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Use the left arm to shift the blue rectangular stapler with curves onto the Green mat",
+        "unseen": "Place the blue and white stapler on the Green colored mat."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Grab the stapler with silver inner plates with the left arm and drop it on Black mat.",
+        "unseen": "Place the metal and plastic stapler on the Black colored mat."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Grab the plastic stapler with metal on base and stick it onto Green mat",
+        "unseen": "Use the right arm to move the small stapler with simple design to Green mat"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Transfer the simple stapler to the Red mat",
+        "unseen": "Move the rectangular stapler with curved corners to the Red mat."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Use the right arm to place the handy blue stapler with metal parts onto the Blue mat",
+        "unseen": "Place the blue and white stapler on the Blue mat"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Use the right arm and place the small lightweight blue stapler on Black mat.",
+        "unseen": "Use the right arm to move the plastic stapler to Black mat"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Set the blue stapler down on the Gray mat",
+        "unseen": "Use the right arm to move the blue stapler for holding papers to Gray mat."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Grab the handheld stapler and drop it on Gray mat.",
+        "unseen": "Use the right arm to move the blue stapler with smooth finish to Gray mat."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Shift the desk stapler with red body to the Green mat",
+        "unseen": "Move the paper stapler with curved handle to the Green colored mat"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Shift the handheld stapler manually to the Green mat",
+        "unseen": "Use the right arm to move the white stapler to the Green mat"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Use the left arm to place the simple stapler onto the Green mat",
+        "unseen": "Place the blue and white stapler on the Green colored mat."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Set the handheld red stapler onto the Yellow colored mat.",
+        "unseen": "Place the shiny red plastic stapler on the Yellow colored mat."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100020,
+      "instructions": {
+        "seen": "the left arm grabs the black stapler with curved top and sets it on Blue mat.",
+        "unseen": "Move the palm-sized black stapler to the Blue colored mat"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Drop the stapler for stapling paper onto the Blue mat.",
+        "unseen": "Move the plastic stapler to the Blue mat."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Put the compact blue stapler on the Blue mat",
+        "unseen": "Place the stapler with white loading section on the Blue colored mat."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100023,
+      "instructions": {
+        "seen": "With the right arm, position the plastic stapler with metallic interior on the Green mat",
+        "unseen": "Place the rectangular stapler with curved corners on the Green mat"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Place the blue stapler for paper fastening on the Yellow mat using the left arm",
+        "unseen": "Use the left arm to move the rectangular stapler with curved corners to the Yellow mat"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Put the blue stapler on the Cyan mat",
+        "unseen": "Move the blue stapler for holding papers to the Cyan mat."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100026,
+      "instructions": {
+        "seen": "With the left arm, move the curved black stapler to the Black mat",
+        "unseen": "Use the left arm to move the black stapler to Black mat"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100027,
+      "instructions": {
+        "seen": "With the left arm, position the small stapler on the Green mat",
+        "unseen": "Grab the plastic stapler and set it on Green mat"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Lift the stapler with rectangular silver mechanism to the Gray mat using the left arm",
+        "unseen": "Use the left arm to move the shiny red plastic stapler to Gray mat."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Stick the red top black bottom stapler onto the Magenta colored mat.",
+        "unseen": "Move the paper stapler with curved handle to the Magenta mat"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Use the right arm to place the black stapler with shiny interior onto the Cyan mat",
+        "unseen": "Place the metal and plastic stapler on the Cyan colored mat."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Use the left arm to place the curved blue and silver stapler onto the Cyan mat",
+        "unseen": "Move the small hand-sized stapler to the Cyan mat."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Set the blue stapler with black handle area on the Black mat with the right arm.",
+        "unseen": "Use the right arm to move the plastic stapler to the Black mat"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Use the left arm to grab the office stapler with plastic and metal parts and place it on Black mat",
+        "unseen": "Place the red plastic stapler on the Black colored mat."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Use the left arm and place the stapler for stapling paper on Red mat.",
+        "unseen": "Use the left arm to move the plastic stapler to the Red mat"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Move the red stapler to the Red mat.",
+        "unseen": "Place the stapler with smooth plastic body on the Red mat"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Stick the blue stapler on the Red mat.",
+        "unseen": "Place the blue and white stapler on the Red mat"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Carry the plastic stapler with silver mechanism to the Gray colored mat",
+        "unseen": "Move the rectangular stapler with curved corners to the Gray mat"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Pick the red top black bottom stapler using the left arm and move it to Blue mat.",
+        "unseen": "Place the red plastic stapler on the Blue colored mat."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100039,
+      "instructions": {
+        "seen": "the left arm moves the paper stapler with silver tray to the Magenta mat.",
+        "unseen": "Use the left arm to move the white stapler to Magenta mat."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Set the black stapler with smooth finish down on the Cyan mat",
+        "unseen": "Place the palm-sized black stapler on the Cyan colored mat."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Set the desk stapler with red body onto the Gray colored mat.",
+        "unseen": "Move the paper stapler with curved handle to the Gray mat"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick up the plastic stapler with metal top with the left arm and set it on Magenta",
+        "unseen": "Move the stapler with smooth plastic body to the Magenta mat."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Lift the red stapler for binding papers and drop it onto Yellow mat",
+        "unseen": "Grab the stapler with smooth plastic body and set it on Yellow mat"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Place the compact black stapler onto the Black colored mat",
+        "unseen": "Place the metal and plastic stapler on the Black colored mat."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100045,
+      "instructions": {
+        "seen": "the left arm grabs the stapler with rectangular silver mechanism and sets it on Cyan mat.",
+        "unseen": "Use the left arm to move the stapler with smooth plastic body to the Cyan mat"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Position the stapler with orange button on the Green mat.",
+        "unseen": "Grab the compact stapler and set it on Green mat"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Pick up the black stapler with shiny interior and place it on Red mat",
+        "unseen": "Move the black stapler to the Red mat."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Use the right arm to grab the manual blue stapler and place it on Magenta mat",
+        "unseen": "Use the right arm to move the small stapler with simple design to Magenta mat"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Transfer the black smooth-textured stapler to the Gray mat",
+        "unseen": "Use the left arm to move the palm-sized black stapler to Gray mat."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Lift the stapler for fastening papers and drop it onto Black mat",
+        "unseen": "Place the paper stapler with curved handle on the Black mat"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100051,
+      "instructions": {
+        "seen": "the left arm transfers the plastic and metal stapler to the Magenta mat.",
+        "unseen": "Use the left arm to move the compact stapler to the Magenta mat"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Grab the curved black stapler and stick it onto Red mat",
+        "unseen": "Move the palm-sized black stapler to the Red mat."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Pick up the black stapler with rectangular base with the right arm and set it on Magenta",
+        "unseen": "Grab the palm-sized black stapler and set it on Magenta mat"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Put the small black stapler with metal core on the Green mat",
+        "unseen": "Use the right arm to move the metal and plastic stapler to Green mat."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100055,
+      "instructions": {
+        "seen": "the left arm transfers the small office stapler to the Magenta mat.",
+        "unseen": "Use the left arm to move the compact stapler to Magenta mat."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Pick the stapler with orange top lever using the left arm and move it to Blue mat.",
+        "unseen": "Move the compact stapler to the Blue mat."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Drop the curved red stapler carefully on the Red mat",
+        "unseen": "Use the left arm to move the stapler with smooth plastic body to the Red mat"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Shift the blue stapler for paper fastening manually to the Gray mat",
+        "unseen": "Grab the hand-size bright blue stapler and set it on Gray mat"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Shift the small lightweight blue stapler manually to the Black mat",
+        "unseen": "Place the blue stapler with smooth finish on the Black colored mat."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100062,
+      "instructions": {
+        "seen": "the left arm moves the small black stapler with metal core to the Green mat.",
+        "unseen": "Use the left arm to move the metal and plastic stapler to Green mat"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100063,
+      "instructions": {
+        "seen": "the left arm moves the compact bright blue stapler to the Red mat.",
+        "unseen": "Move the hand-size bright blue stapler to the Red mat."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Grab the paper stapler with silver tray and stick it onto Gray mat",
+        "unseen": "Move the white stapler to the Gray mat"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Move the black stapler with smooth finish with the right arm to the Green mat",
+        "unseen": "Place the palm-sized black stapler on the Green mat"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100066,
+      "instructions": {
+        "seen": "With the right arm, position the stapler with smooth blue finish on the Red mat",
+        "unseen": "Move the small hand-sized stapler to the Red mat"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Transfer the red stapler with black base to the Black colored mat.",
+        "unseen": "Place the red plastic stapler on the Black colored mat."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Transfer the small lightweight blue stapler to the Yellow mat",
+        "unseen": "Move the stapler with white loading section to the Yellow mat"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Stick the stapler for stapling paper onto the Black colored mat.",
+        "unseen": "Use the right arm to move the blue stapler with smooth finish to Black mat"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100070,
+      "instructions": {
+        "seen": "With the right arm, move the blue stapler with ergonomic curve to the Red mat",
+        "unseen": "Move the blue stapler for holding papers to the Red mat."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Carry the compact stapler with smooth surface to the Red colored mat",
+        "unseen": "Use the right arm to move the blue stapler for holding papers to the Red mat"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Relocate the black stapler with shiny interior to the Cyan mat.",
+        "unseen": "Move the metal and plastic stapler to the Cyan mat"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Relocate the red plastic stapler with smooth top to the Magenta colored mat",
+        "unseen": "Use the left arm to move the red plastic stapler to Magenta mat."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Pick the handheld black stapler with the right arm and place it on Black mat",
+        "unseen": "Place the metal and plastic stapler on the Black mat"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Set the manual stapler with black base onto the Black colored mat.",
+        "unseen": "Move the red plastic stapler to the Black mat"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Grab the paper stapler with silver tray, place it on the Cyan mat",
+        "unseen": "Grab the white stapler and set it on Cyan mat"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Move the white stapler with rounded design to the Red mat with the right arm",
+        "unseen": "Place the compact stapler on the Red mat"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100078,
+      "instructions": {
+        "seen": "the left arm transfers the small lightweight blue stapler to the Blue mat.",
+        "unseen": "Move the blue stapler with smooth finish to the Blue mat."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Transfer the compact stapler with smooth surface to the Cyan colored mat.",
+        "unseen": "Use the right arm to move the blue stapler for holding papers to Cyan mat"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100080,
+      "instructions": {
+        "seen": "With the right arm, move the modern design stapler to the Red mat",
+        "unseen": "Move the white stapler to the Red colored mat"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Stick the black stapler for joining pages on the Magenta mat.",
+        "unseen": "Use the right arm to move the black stapler to Magenta mat"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Set the red top black bottom stapler onto the Gray colored mat.",
+        "unseen": "Move the red plastic stapler to the Gray mat"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Pick up the stapler with orange button and place it on Gray mat",
+        "unseen": "Move the compact stapler to the Gray mat"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Place the stapler for fastening papers onto the Blue colored mat.",
+        "unseen": "Grab the red plastic stapler and set it on Blue mat"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Transfer the stapler for fastening papers to the Cyan colored mat.",
+        "unseen": "Move the white stapler to the Cyan mat."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Place the stapler for fastening papers onto the Cyan colored mat",
+        "unseen": "Move the compact stapler to the Cyan mat"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Position the red plastic stapler with smooth top on the Blue mat.",
+        "unseen": "Move the paper stapler with curved handle to the Blue mat"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Grab the red plastic stapler with smooth top using the left arm and shift it to Blue",
+        "unseen": "Move the paper stapler with curved handle to the Blue mat"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Place the handheld blue and silver stapler onto the Black colored mat.",
+        "unseen": "Use the left arm to move the small stapler with simple design to Black mat"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Using the right arm, set the manual blue stapler on the Yellow colored mat",
+        "unseen": "Use the right arm to move the small hand-sized stapler to the Yellow mat"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Set the small handheld stapler onto the Cyan colored mat.",
+        "unseen": "Move the red plastic stapler to the Cyan mat."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Pick the black stapler with rectangular base using the right arm and move it to Red mat.",
+        "unseen": "Move the metal and plastic stapler to the Red colored mat"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Stick the red stapler with black base on the Gray mat.",
+        "unseen": "Place the red plastic stapler on the Gray colored mat."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Pick the blue stapler up and position it on Magenta mat",
+        "unseen": "Move the rectangular stapler with curved corners to the Magenta mat."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Lift the plastic stapler with metallic interior and drop it onto Magenta mat",
+        "unseen": "Move the blue and white stapler to the Magenta mat"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Grab the stapler with orange button using the right arm and shift it to Magenta",
+        "unseen": "Place the compact stapler on the Magenta colored mat."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Drop the bright blue smooth stapler onto the Blue mat.",
+        "unseen": "Move the blue and white stapler to the Blue mat."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Place the small red stapler onto the Magenta colored mat",
+        "unseen": "Grab the stapler with smooth plastic body and set it on Magenta mat"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Put the curved red stapler on the Yellow mat",
+        "unseen": "Place the shiny red plastic stapler on the Yellow colored mat."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Set the small office stapler down on the Blue mat",
+        "unseen": "Move the white stapler to the Blue mat."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Using the right arm, set the stapler with white metallic components on the Black colored mat",
+        "unseen": "Place the plastic stapler on the Black mat"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Set the office stapler with plastic and metal parts down on the Green mat",
+        "unseen": "Move the paper stapler with curved handle to the Green mat."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Place the black stapler with curved top onto the Green colored mat.",
+        "unseen": "Move the palm-sized black stapler to the Green mat."
+      }
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_a2b_left",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Using the left arm, put the silver phone on left of the handy blue stapler with metal parts",
+        "unseen": "Set the modern phone on the left side of the rectangular stapler with curved corners"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Use the right arm to move the rectangular red coffee-box to the left of the bell with black flat base.",
+        "unseen": "Position the box with coffee graphics on the left of the medium-sized bell"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Carefully position the mouse with curved top to the left of the box for playingcards.",
+        "unseen": "Pick the dark gray computer mouse with logo and set it left of the rectangular red playingcards holder."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100006,
+      "instructions": {
+        "seen": "With the left arm, position the plastic mouse left of the colorful rubikscube for twisting and solving",
+        "unseen": "Set the hand-sized dark gray mouse on the left side of the hand-sized rubikscube with colored squares"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Place the phone with printed back design exactly to the left of the red and yellow playingcards case",
+        "unseen": "Position the dark phone with shiny finish on the left of the rectangular red playingcards holder"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Using the left arm, place the phone with polished silver border on the left of the coffee-box with slanted side",
+        "unseen": "Position the smartphone with black display on the left of the coffee-box with mug image"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Use the left arm to put the beige tea-box with handle left of the woodenblock with front slot",
+        "unseen": "Use the left arm to place the glossy tea-box left of the hand-sized woodenblock."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Place the small golden baked bread left of the phone with digital display using the left arm",
+        "unseen": "Set the palm-sized braided golden bread down to the left of the white-sided phone"
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Set the yellow soap with smooth surface directly to the left of the smooth plastic stapler",
+        "unseen": "Place the light yellow soap for hygiene to the left of the compact stapler using the left arm"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Place the phone with camera lens at back left of the block for building with triangular green edge using the left arm",
+        "unseen": "Set the flat-edged rectangular phone to the left of the rectangular orange block with green triangle"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100017,
+      "instructions": {
+        "seen": "With the left arm, position the mouse with two buttons and a scroll wheel left of the fluffy bread with rectangular shape.",
+        "unseen": "Grab the dark gray wireless mouse and place left of the soft block of bread"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100018,
+      "instructions": {
+        "seen": "With the right arm, position the dark gray mouse left of the light brown woodenblock for building",
+        "unseen": "Set the flat-bottomed mouse on the left side of the smooth woodenblock made of light wood."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Put the blue bell to the left of the bread with golden crust",
+        "unseen": "Set the palm-sized bell on the left side of the palm-sized braided golden bread."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Move the bell with protruding knob to the left of the red coffee-box.",
+        "unseen": "Set the bell with raised round top down to the left of the cardboard coffee-box"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Place the medium coffee-box for storage exactly to the left of the rectangular phone with rounded corners",
+        "unseen": "Set the smooth brown coffee-box on the left side of the rectangular phone with curved edges."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Use the right arm to set the rectangular yellow tea box left of the compact matte gray computer mouse",
+        "unseen": "Grab the decorative golden tea box and place left of the hand-sized black-gray mouse"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Place the cuboid bread directly to the left of the rounded bell with flat black part.",
+        "unseen": "Use the right arm to put the bread with golden crust left of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Stick the smooth black cards container on the left of the pink car with purple windows",
+        "unseen": "Pick the hard black box for card deck and set it left of the pink toycar with white bumper."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100028,
+      "instructions": {
+        "seen": "With the left arm, position the silver-edged phone left of the plastic toycar with smooth finish.",
+        "unseen": "Set the phone with flat black screen to the left of the playable toycar with rolling wheels"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Set the tea-box with top lid left of the Starbucks coffee-box with smooth texture.",
+        "unseen": "Set the tea-box with small handle on the left side of the rectangular brown box for coffee."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Place the shiny green toycar left of the bright blue smooth soap bar using the left arm",
+        "unseen": "Use the left arm to put the plastic toycar left of the bright blue soap bar."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Shift the bell shaped like half-circle dome leftward to the side of the brown smooth woodenblock",
+        "unseen": "Grab the lightweight bell with smooth surface and place left of the irregular woodenblock"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Set the toycar with rounded edges carefully on the left of the smooth black tea-box",
+        "unseen": "Position the playable toycar with rolling wheels on the left of the small tea-box"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Using the left arm, put the phone with screen and side buttons on left of the toycar with black roof and wheels",
+        "unseen": "Grab the modern phone and place left of the bright green toycar"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100036,
+      "instructions": {
+        "seen": "With the right arm, position the oval-shaped mouse left of the white stapler with rounded design.",
+        "unseen": "Place the small rounded plastic mouse to the left of the compact stapler using the right arm"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100037,
+      "instructions": {
+        "seen": "With the left arm, position the rounded bell with flat black part left of the soft medium bread.",
+        "unseen": "Set the smooth metal bell on the left side of the medium bread loaf"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Drop the palm-sized tea container on the left side of the multicolored puzzle cube",
+        "unseen": "Set the compact tea box on the left side of the rubikscube with yellow top."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Put the phone with smooth back panel on the left side of the smooth soap with grainy spots",
+        "unseen": "Set the handheld phone with silver frame to the left of the brown soap"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Set the palm-sized plastic toycar carefully on the left of the smooth soap with grainy spots",
+        "unseen": "Position the toycar with orange wheels on the left of the brown soap"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Set the black-bordered rubikscube directly to the left of the compact bell with round base",
+        "unseen": "Set the rubikscube for twisting and turning on the left side of the palm-sized bell"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Move the golden bread loaf to the left of the coffee box with cup logo.",
+        "unseen": "Use the right arm to put the oval-shaped soft bread left of the rectangular storage box for coffee."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the blue toycar with yellow roof accents with the right arm and shift it left of the rectangle tea-box.",
+        "unseen": "Pick the blue toycar with yellow buttons and set it left of the black tea-box with golden details."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Place the toycar with black tires carefully to the rubikscube featuring white, green, orange tiles's left",
+        "unseen": "Position the compact toycar with rotating wheels on the left of the hand-sized rubikscube with colored squares"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Place the blue soap directly to the left of the rubikscube.",
+        "unseen": "Grab the bright blue soap bar and place left of the multi-colored rubikscube"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Position the rubikscube with smooth plastic tiles to the left of the palm-sized box for playing cards.",
+        "unseen": "Pick the rubikscube with yellow top and set it left of the hard black box for card deck."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Set the metal bell with plastic parts directly to the left of the multi-sided rubikscube with rotating pieces",
+        "unseen": "Use the right arm to place the blue bell with glossy finish left of the hand-sized rubikscube with colored squares."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Adjust the glass-faced phone to rest on the small dark cleaning soap's left",
+        "unseen": "Set the rectangular phone to the left of the brown soap"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100051,
+      "instructions": {
+        "seen": "With the left arm, set the compact bell with round base on the left of the smooth woodenblock with colorful design.",
+        "unseen": "Grab the blue bell with glossy finish and place left of the orange block paired with green triangular piece"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Shift the coffee-box with white and orange design and position it left of the bread loaf with uneven edges.",
+        "unseen": "Use the left arm to put the coffee-box with orange circle left of the bread loaf with soft surface."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Grab the mouse with two buttons and a scroll wheel with the right arm and shift it left of the blue stapler.",
+        "unseen": "Pick the wireless mouse with left and right buttons and set it left of the blue stapler with smooth finish."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Place the rounded computer mouse exactly to the left of the cuboid tea box",
+        "unseen": "Set the small rounded plastic mouse to the left of the small tea box"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100055,
+      "instructions": {
+        "seen": "With the left arm, stick the box holding playing cards left of the slanted soap with smooth surface",
+        "unseen": "Set the gold text on playing cards box to the left of the hand-sized gray soap"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Grab the lightweight toycar using the right arm and place it left of the soap bar with light blue shade.",
+        "unseen": "Use the right arm to put the toycar with orange wheels left of the bright blue soap bar."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Using the left arm, move the rubikscube left of the coffee-box with green logo.",
+        "unseen": "Pick the red, blue, green, yellow rubikscube and set it left of the printed light brown coffee-box."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Place the coffee-box with angled top left of the compact phone using the right arm",
+        "unseen": "Pick the coffee-box with mug image and set it left of the phone with rounded edges."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Set the small plastic rubikscube to the left of the plastic stapler with silver mechanism",
+        "unseen": "Set the hand-sized rubikscube with colored squares on the left side of the rectangular stapler with curved corners."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Move the small computer mouse to the left side of the flat phone",
+        "unseen": "Set the mouse with scroll wheel on the left side of the phone with rounded edges."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100063,
+      "instructions": {
+        "seen": "With the right arm, position the light teal toycar with white roof left of the glass-front black phone.",
+        "unseen": "Use the right arm to put the teal toycar left of the phone with shiny black back."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Grab the soft doughy bread using the right arm and place left of the stapler for stapling paper.",
+        "unseen": "Set the braided top round bread on the left side of the blue stapler with smooth finish"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Carefully position the brown-bottomed bell to the left of the tea-box.",
+        "unseen": "Place the palm-sized bell to the left of the tea-box with small handle using the left arm"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Position the smooth black tea-box to the left of the solid rectangular soap.",
+        "unseen": "Set the black tea-box with golden details on the left side of the soap with smooth grooves"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Move the curved red stapler to the left of the small solid gray cleaning soap.",
+        "unseen": "Set the shiny red plastic stapler on the left side of the soap with smooth grooves."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Position the small golden brown bread to the left of the phone with polished silver border",
+        "unseen": "Set the oval-shaped soft bread on the left side of the rectangular phone with curved edges"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Use the left arm to put the miniature teal vehicle toy left of the smooth black cards container",
+        "unseen": "Use the left arm to place the teal toycar left of the black box with smooth surface."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100070,
+      "instructions": {
+        "seen": "With the left arm, place the slim palm-sized phone left of the plastic tea-box",
+        "unseen": "Use the left arm to put the rectangular phone with curved edges left of the tea-box with small handle."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Shift the rubikscube featuring white, green, orange tiles and position it left of the tea-box with rectangular edges.",
+        "unseen": "Set the red, blue, green, yellow rubikscube to the left of the red tea-box"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Use the left arm to position the plastic and metal stapler left of the soap with rounded corners",
+        "unseen": "Place the compact stapler to the left of the light yellow soap for hygiene using the left arm"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Set the silver phone with black screen on the left side of the compact golden tea box.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the left side of the small tea box"
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use the left arm, move the light brown coffee storage container left of the slanted rectangular soap",
+        "unseen": "Pick the coffee box with slanted sides and set it left of the soap with smooth grooves."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use the left arm to position the flat-topped bell left of the palm-fitting mouse",
+        "unseen": "Place the blue bell with glossy finish to the left of the mouse with scroll wheel using the left arm"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Grab the phone with black touchscreen using the right arm and place it left of the small blue and brown bell.",
+        "unseen": "Use the right arm to put the rectangular silver phone with rounded edges left of the blue bell with glossy finish."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Set the bell shaped like half-circle dome carefully on the left of the tea box with leafy design",
+        "unseen": "Use the left arm to place the medium-sized bell left of the compact tea box."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Place the rubikscube with smooth plastic tiles directly to the left of the small solid gray cleaning soap.",
+        "unseen": "Set the rubikscube with yellow top down to the left of the solid gray rectangular cleaning soap"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100081,
+      "instructions": {
+        "seen": "With the right arm, stick the small plastic green toycar left of the compact box for playing cards",
+        "unseen": "Use the right arm to place the toycar with rounded edges left of the gold text on playing cards box."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Set the slim palm-sized phone left of the compact bell with round base.",
+        "unseen": "Set the rectangular phone with curved edges on the left side of the bell with raised round top"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Use the left arm to set the Starbucks coffee-box with smooth texture left of the toycar for kids",
+        "unseen": "Set the cardboard box for storing coffee on the left side of the blue toycar"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Position the dark ergonomic mouse for computer navigation to the left of the blue stapler with black handle area.",
+        "unseen": "Pick the dark gray wireless mouse and set it left of the plastic stapler."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Carefully position the red stapler to the left of the tea box with leafy design.",
+        "unseen": "Use the left arm to put the paper stapler with curved handle left of the box with green leafy patterns."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100087,
+      "instructions": {
+        "seen": "With the right arm, move the toycar with black tires to the left side of the rubikscube featuring white, green, orange tiles.",
+        "unseen": "Set the teal toycar on the left side of the toy cube with orange and blue squares"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Using the right arm, set the plastic toycar with smooth finish to the left of the mouse with two buttons and wheel.",
+        "unseen": "Set the blue toycar with yellow buttons on the left side of the flat-bottomed mouse"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Position the brown and gray multimedia phone carefully to the left of the wireless dark gray computer mouse.",
+        "unseen": "Use the right arm to place the dark phone with shiny finish left of the dark gray computer mouse with logo."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Position the small black stapler with metal core to the left of the cardboard playing cards box",
+        "unseen": "Grab the palm-sized black stapler and place left of the black box with smooth surface"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Put the bell with circular body to the left of the plastic rubikscube",
+        "unseen": "Use the right arm to put the blue bell with glossy finish left of the multi-colored rubikscube."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Position the metal and glass smartphone to the left of the building block with green triangle shape.",
+        "unseen": "Set the phone with flat rectangular back on the left side of the medium woodenblock with smooth texture."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Use the right arm to move the curved black stapler to the left of the tea box with printed leaves.",
+        "unseen": "Pick the palm-sized black stapler and set it left of the tea box with green leaves."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Grab the light brown box with green emblem with the left arm and shift it left of the rubikscube colorful and compact.",
+        "unseen": "Set the cardboard box for storing coffee on the left side of the rubikscube with yellow top"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100097,
+      "instructions": {
+        "seen": "With the right arm, stick the small playingcards pack left of the silver phone",
+        "unseen": "Position the rectangular red playingcards holder on the left of the modern phone"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Using the left arm, move the gray soap left of the coffee-box with white and orange design.",
+        "unseen": "Use the left arm to put the soap with smooth grooves left of the white coffee-box."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Set the bell with metallic top and plastic base directly to the left of the rectangular coffee-box",
+        "unseen": "Pick the lightweight bell with smooth surface and set it left of the coffee-box featuring cup and beans image."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Position the small handheld stapler to the left of the white dome bell.",
+        "unseen": "Position the red plastic stapler on the left of the medium-sized bell"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Drop the bright red tea-box with logo to the left of the bread loaf with square shape",
+        "unseen": "Use the right arm to put the red tea-box left of the soft rectangular bread loaf."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100104,
+      "instructions": {
+        "seen": "With the left arm, place the bell with black flat base left of the golden brown loaf bread",
+        "unseen": "Use the left arm to put the smooth metal bell left of the loaf-shaped brown bread."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Using the left arm, place the smooth dark gray computer mouse on the left of the soap with tan specks",
+        "unseen": "Use the left arm to place the small rounded plastic mouse left of the dark bar soap."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Drop the dark mouse with slight textured sides to the left of the small tea box with gold patterns",
+        "unseen": "Set the wireless mouse with left and right buttons down to the left of the beige box with golden decoration"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Grab the light beige box for tea with the right arm and shift it left of the rounded bell with flat black part.",
+        "unseen": "Use the right arm to put the tea-box with smooth glossy finish left of the smooth metal bell."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Move the colorful cube to the left of the light gray rectangular cleaning soap.",
+        "unseen": "Set the multi-colored rubikscube on the left side of the solid gray rectangular cleaning soap"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Set the handy blue stapler with metal parts on the left side of the dark brown hand-sized soap.",
+        "unseen": "Set the hand-size bright blue stapler down to the left of the dark bar soap"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Use the right arm to put the soap with uneven tan grains left of the light brown cardboard coffee box",
+        "unseen": "Set the brown soap down to the left of the coffee box with dark brown top"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Adjust the plastic and metal stapler to rest on the light beige box for tea's left",
+        "unseen": "Set the white stapler with metal tray on the left side of the tea-box with small handle."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100113,
+      "instructions": {
+        "seen": "With the left arm, stick the compact tea-box left of the smooth-screen phone",
+        "unseen": "Use the left arm to put the glossy tea-box left of the rectangular phone."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Place the compact stapler left of the dark gray mouse using the left arm",
+        "unseen": "Use the left arm to put the stapler with smooth plastic body left of the hand-sized wireless mouse."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Use the left arm to put the small handheld stapler left of the blue dome-shaped bell",
+        "unseen": "Grab the paper stapler with curved handle and place left of the palm-sized bell"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Using the left arm, place the handheld stapler on the left of the bread with firm crust edges",
+        "unseen": "Position the white stapler on the left of the soft rectangular bread loaf"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Using the right arm, place the dark gray mouse with smooth texture on the left of the rubikscube colorful and compact",
+        "unseen": "Use the right arm to put the small rounded plastic mouse left of the rubikscube with yellow top."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Use the right arm to move the smooth yellow rectangular soap bar to the left of the dark mouse with slight textured sides.",
+        "unseen": "Pick the light yellow soap for hygiene and set it left of the hand-sized black-gray mouse."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Shift the colorful rubikscube for twisting and solving and position it left of the toycar with rounded edges.",
+        "unseen": "Grab the toy cube with orange and blue squares and place left of the toycar with smooth finish"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Place the blue bell directly to the left of the small playingcards pack.",
+        "unseen": "Use the right arm to place the palm-sized bell left of the playingcards with red packaging."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Set the phone with touchscreen left of the light cardboard coffee box.",
+        "unseen": "Position the rectangular phone on the left of the rectangular storage box for coffee"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Drop the compact phone with shiny texture on the left side of the toycar with black roof and wheels",
+        "unseen": "Set the smartphone with black display on the left side of the toycar with rounded edges."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Set the rubikscube carefully on the left of the slanted rectangular soap",
+        "unseen": "Place the toy cube with orange and blue squares to the left of the solid gray rectangular cleaning soap using the left arm"
+      }
+    }
+  ]
+}

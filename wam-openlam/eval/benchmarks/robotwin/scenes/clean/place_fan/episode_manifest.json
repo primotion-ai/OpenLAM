@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_fan",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Using the left arm, grab the fan with rectangular base, face it towards the robot, and set it on the Tan mat.",
+        "unseen": "Pick up the plastic fan and set it on the Tan mat facing the robot."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Using the right arm, grab the round white fan and put it on the Beige mat facing the robot.",
+        "unseen": "Grab the plastic fan with the right arm and position it on the Beige mat facing the robot."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Pick the fan with grid cover with the left arm, ensure it faces the robot, and put it on the Turquoise mat.",
+        "unseen": "Pick the fan with small round shape, place it on the Turquoise mat, face it toward the robot"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Pick the table fan with white finish, place it on the Brown mat, and ensure it points toward the robot.",
+        "unseen": "Grab the fan with small round shape and set it on the Brown mat facing the robot."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Grab the small handheld fan with the right arm, place it on the Silver mat, ensure it faces the robot.",
+        "unseen": "Pick the beige circular blade fan and set it on the Silver mat facing the robot."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Set the fan with rectangular base onto the Green colored mat, oriented towards the robot.",
+        "unseen": "Pick the plastic fan, place it on the Green mat, face it toward the robot"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Use the left arm to grab the rounded fan with central handle, set it on Orange mat, and make it face the robot.",
+        "unseen": "Pick the off-white fan with beige accents, place it on the Orange mat, face it toward the robot"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Grab the fan with rectangular base using the right arm and position it on the Black mat facing the robot.",
+        "unseen": "Use the right arm to grab the fan with small round shape and place it on the Black mat facing the robot."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100010,
+      "instructions": {
+        "seen": "With the right arm, grab the small fan, align it to face the robot, and put it on the Coral mat.",
+        "unseen": "Pick up the fan with small round shape and set it on the Coral mat facing the robot."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Pick the fan with cylinder-shaped handle base with the right arm and set it on the Coral mat facing the robot.",
+        "unseen": "Place the off-white fan with beige accents onto the Coral colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Pick up the fan with round blades and place it on the Blue mat with it facing the robot.",
+        "unseen": "Grab the plastic fan with the right arm and position it on the Blue mat facing the robot."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100013,
+      "instructions": {
+        "seen": "With the right arm, grab the fan with round blades and position it on the Silver mat facing the robot",
+        "unseen": "Use the right arm to grab the plastic fan and place it on the Silver mat facing the robot."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Pick the white fan with the right arm and set it on the Gray mat facing the robot.",
+        "unseen": "Grab the white desk fan and set it on the Gray mat facing the robot"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Grab the round white fan, position it to face the robot, and place it on the Indigo mat.",
+        "unseen": "Grab the white desk fan and set it on the Indigo mat facing the robot"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Grab the smooth compact fan, position it to face the robot, and place it on the Gray mat.",
+        "unseen": "Place the fan with small round shape onto the Gray colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Grab the off-white fan and position it on the Purple mat, ensuring it faces the robot.",
+        "unseen": "Grab the beige circular blade fan and set it on the Purple mat."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Place the smooth compact fan on the Navy mat and ensure it faces the robot.",
+        "unseen": "Use the right arm to grab the plastic fan, then place it on the Navy mat facing the robot."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Grab the small cooling device fan and carefully place it on the Brown mat facing toward the robot.",
+        "unseen": "Place the portable curved handle fan onto the Brown colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Place the compact plastic fan on the Turquoise mat and position it to face the robot.",
+        "unseen": "Pick up the plastic fan and set it on the Turquoise mat facing the robot."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Lift the lightweight plastic adjustable fan with the right arm, place it on the Yellow mat, and point it at the robot",
+        "unseen": "Grab the fan with small round shape with the right arm and position it on the Yellow mat facing the robot."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Using the left arm, grab the fan with grid cover and put it on the Indigo mat facing the robot.",
+        "unseen": "Grab the fan with small round shape and set it on the Indigo mat."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Pick up the white fan and place it on the Beige mat ensuring it faces the robot.",
+        "unseen": "Pick up the white desk fan and set it on the Beige mat facing the robot."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Put the small fan on the Tan mat and make sure it faces the robot.",
+        "unseen": "Grab the plastic fan and set it on the Tan mat facing the robot."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Pick up the fan with grid cover and ensure it faces the robot on the Tan mat.",
+        "unseen": "Pick the fan with small round shape and set it on the Tan mat facing the robot."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Lift the fan with rounded rectangular body and set it on the Beige mat, ensuring it faces the robot.",
+        "unseen": "Use the right arm to grab the off-white fan with beige accents, then place it on the Beige mat facing the robot."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Pick the portable white fan with the left arm and set it on the Blue mat facing the robot.",
+        "unseen": "Pick up the plastic fan and set it on the Blue mat facing the robot."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Place the handheld fan with circular blade housing on the Teal mat and position it to face the robot.",
+        "unseen": "Pick the beige circular blade fan, place it on the Teal mat, face it toward the robot"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Grab the compact plastic fan with the left arm, making sure it faces the robot on the Beige mat.",
+        "unseen": "Grab the plastic fan and set it on the Beige mat."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Grab the off-white fan and position it on the Blue mat, ensuring it faces the robot.",
+        "unseen": "Grab the beige circular blade fan with the right arm and position it on the Blue mat facing the robot."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Grab the fan with cylinder-shaped handle base and position it on the Magenta mat, ensuring it faces the robot.",
+        "unseen": "Pick the off-white fan with beige accents and set it on the Magenta mat facing the robot."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Set the fan with grid cover on the Black colored mat ensuring it faces the robot.",
+        "unseen": "Use the left arm to grab the plastic fan, then place it on the Black mat facing the robot."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Set the fan with rounded rectangular body on the Pink mat and make sure it faces the robot",
+        "unseen": "Grab the beige circular blade fan and set it on the Pink mat facing the robot"
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Pick up the smooth compact fan and place it on the Indigo mat with it facing the robot.",
+        "unseen": "Pick the fan with small round shape and set it on the Indigo mat facing the robot."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick the rounded fan with central handle, align it toward the robot, and drop it on the Orange mat.",
+        "unseen": "Pick up the off-white fan with beige accents and set it on the Orange mat facing the robot."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100043,
+      "instructions": {
+        "seen": "With the left arm, grab the fan with rounded rectangular body, align it to face the robot, and put it on the Indigo mat.",
+        "unseen": "Grab the off-white fan with beige accents and set it on the Indigo mat facing the robot."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Place the small handheld fan on the Teal mat and confirm it is pointing at the robot",
+        "unseen": "Pick the off-white fan with beige accents, place it on the Teal mat, face it toward the robot"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Pick up the handheld fan with circular blade housing and place it on the Navy mat ensuring it faces the robot.",
+        "unseen": "Grab the off-white fan with beige accents and set it on the Navy mat."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Put the fan with rounded rectangular body on the Navy mat and make sure it faces the robot.",
+        "unseen": "Pick up the beige circular blade fan and set it on the Navy mat facing the robot."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Pick up the small fan and place it on the Green mat with it facing the robot.",
+        "unseen": "Use the right arm to grab the fan with small round shape and place it on the Green mat facing the robot."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Lift the smooth off-white plastic fan and put it on the Indigo mat so it faces the robot",
+        "unseen": "Grab the portable curved handle fan and set it on the Indigo mat facing the robot"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Grab the fan with round blades with the left arm, set it on the Teal mat, and align it to face the robot",
+        "unseen": "Grab the fan with small round shape with the left arm and position it on the Teal mat facing the robot."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Use the left arm to grab the smooth off-white plastic fan, then align it on the Yellow mat facing the robot.",
+        "unseen": "Grab the portable curved handle fan and set it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100053,
+      "instructions": {
+        "seen": "With the right arm, grab the fan with cylinder-shaped handle base, align it to face the robot, and put it on the Magenta mat.",
+        "unseen": "Grab the portable curved handle fan and set it on the Magenta mat facing the robot."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Set the handheld fan with circular blade housing onto the Coral colored mat, oriented towards the robot.",
+        "unseen": "Grab the off-white fan with beige accents and set it on the Coral mat facing the robot"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Grab the small handheld fan using the left arm and place it on the Magenta mat ensuring it faces the robot.",
+        "unseen": "Grab the portable curved handle fan and set it on the Magenta mat facing the robot"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Using the left arm, grab the rounded fan with central handle, face it towards the robot, and set it on the Purple mat.",
+        "unseen": "Pick up the portable curved handle fan and set it on the Purple mat facing the robot."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Use the left arm to grab the small cooling device fan, set it on Red mat, and make it face the robot.",
+        "unseen": "Grab the off-white fan with beige accents and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Use the left arm to pick the fan with grid cover, set it on the Maroon mat, and face it toward the robot.",
+        "unseen": "Grab the white desk fan and set it on the Maroon mat facing the robot."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Pick the small cooling device fan with the right arm and set it on the Maroon mat facing the robot.",
+        "unseen": "Grab the beige circular blade fan and set it on the Maroon mat facing the robot."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Lift the handheld fan with circular blade housing and put it on the Red mat so it faces the robot",
+        "unseen": "Use the right arm to grab the off-white fan with beige accents and place it on the Red mat facing the robot."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Grab the portable white fan and position it on the Navy mat, ensuring it faces the robot.",
+        "unseen": "Pick up the white desk fan and set it on the Navy mat facing the robot."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Place the fan with rounded rectangular body on the Maroon mat after grabbing it with the right arm and align it toward the robot.",
+        "unseen": "Pick the beige circular blade fan and set it on the Maroon mat facing the robot."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Pick the plastic fan with smooth finish, place it on the Black mat, and ensure it points toward the robot.",
+        "unseen": "Grab the portable curved handle fan with the right arm and position it on the Black mat facing the robot."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Lift the smooth compact fan, place it on the Red mat, and ensure it's facing the robot.",
+        "unseen": "Pick the plastic fan and set it on the Red mat facing the robot."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Pick up the plastic fan with smooth finish and ensure it faces the robot on the Green mat.",
+        "unseen": "Pick the off-white fan with beige accents and set it on the Green mat facing the robot."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Grab the compact plastic fan using the right arm and position it on the Silver mat facing the robot.",
+        "unseen": "Use the right arm to grab the white desk fan and place it on the Silver mat facing the robot."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Using the right arm, grab the fan with round blades and set it on the Navy mat facing the robot.",
+        "unseen": "Pick up the white desk fan and set it on the Navy mat facing the robot."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Place the fan with rounded rectangular body on the Red colored mat ensuring it faces the robot.",
+        "unseen": "Grab the portable curved handle fan and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Use the left arm to grab the fan with rounded rectangular body, then align it on the Purple mat facing the robot.",
+        "unseen": "Pick the off-white fan with beige accents and set it on the Purple mat facing the robot."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Grab the fan with cylinder-shaped handle base, position it to face the robot, and place it on the Olive mat.",
+        "unseen": "Grab the beige circular blade fan and set it on the Olive mat facing the robot"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Use the right arm to pick the fan with beige grilles, set it on the Silver mat, and direct it toward the robot",
+        "unseen": "Grab the off-white fan with beige accents with the right arm and position it on the Silver mat facing the robot."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Lift the fan with rectangular base, align it toward the robot, and position it on the Orange mat.",
+        "unseen": "Pick the plastic fan and set it on the Orange mat facing the robot."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use the left arm to pick up the fan with rounded rectangular body and place it on Orange mat.",
+        "unseen": "Grab the beige circular blade fan and set it on the Orange mat facing the robot."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use the right arm to pick the handheld fan with circular blade housing, set it on the Pink mat, and direct it toward the robot",
+        "unseen": "Grab the portable curved handle fan with the right arm and position it on the Pink mat facing the robot."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Using the left arm, grab the plastic fan with smooth finish, face it towards the robot, and set it on the Maroon mat.",
+        "unseen": "Pick up the portable curved handle fan and set it on the Maroon mat facing the robot."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Place the table fan with white finish on the Beige mat and position it to face the robot.",
+        "unseen": "Use the right arm to grab the white desk fan and place it on the Beige mat facing the robot."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Pick up the fan with beige grilles and place it on the Green mat ensuring it faces the robot.",
+        "unseen": "Place the beige circular blade fan onto the Green colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Lift the fan with grid cover and set it on the Black mat, ensuring it faces the robot.",
+        "unseen": "Pick the plastic fan and set it on the Black mat facing the robot."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Using the left arm, grab the compact plastic fan and put it on the Cyan mat facing the robot.",
+        "unseen": "Pick the white desk fan and set it on the Cyan mat facing the robot."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Lift the fan with round blades, place it on the Turquoise mat, and ensure it's facing the robot.",
+        "unseen": "Grab the plastic fan and set it on the Turquoise mat facing the robot."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Pick the plastic fan with smooth finish, place it on the Lime mat, and ensure it points toward the robot.",
+        "unseen": "Pick up the beige circular blade fan and set it on the Lime mat facing the robot."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100086,
+      "instructions": {
+        "seen": "With the right arm, grab the plastic fan with smooth finish and position it on the Turquoise mat facing the robot",
+        "unseen": "Pick the portable curved handle fan and set it on the Turquoise mat facing the robot."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Grab the white fan with adjustable arm using the left arm and set it on the Blue colored mat, facing the robot.",
+        "unseen": "Pick the fan with small round shape and set it on the Blue mat facing the robot."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Pick the white fan with adjustable arm with the left arm, align it to face the robot, and set it on the Yellow mat.",
+        "unseen": "Pick the fan with small round shape and set it on the Yellow mat facing the robot."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Take the fan with grid cover and place it on the Olive mat, making sure it faces the robot.",
+        "unseen": "Use the left arm to grab the fan with small round shape and place it on the Olive mat facing the robot."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Place the round white fan on the Lime mat and ensure it faces the robot.",
+        "unseen": "Pick up the plastic fan and set it on the Lime mat facing the robot."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Lift the fan with cylinder-shaped handle base and put it on the Purple mat so it faces the robot",
+        "unseen": "Place the off-white fan with beige accents onto the Purple colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Lift the compact plastic fan, place it on the Pink mat, and ensure it's facing the robot.",
+        "unseen": "Use the right arm to grab the plastic fan, then place it on the Pink mat facing the robot."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Place the white fan on the Magenta mat and ensure it faces the robot.",
+        "unseen": "Pick up the fan with small round shape and set it on the Magenta mat facing the robot."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Pick the compact plastic fan with the left arm, ensure it faces the robot, and put it on the Beige mat.",
+        "unseen": "Grab the white desk fan and set it on the Beige mat facing the robot."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100096,
+      "instructions": {
+        "seen": "With the left arm, grab the lightweight plastic adjustable fan, align it to face the robot, and put it on the Magenta mat.",
+        "unseen": "Pick the plastic fan and set it on the Magenta mat facing the robot."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Grab the compact fan with beige blades using the right arm and place it on the Magenta mat ensuring it faces the robot.",
+        "unseen": "Pick the portable curved handle fan, place it on the Magenta mat, face it toward the robot"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Use the right arm to pick the round white fan, set it on the Magenta mat, and face it toward the robot.",
+        "unseen": "Pick up the plastic fan and set it on the Magenta mat facing the robot."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Using the left arm, grab the small handheld fan and put it on the Blue mat facing the robot.",
+        "unseen": "Pick up the beige circular blade fan and set it on the Blue mat facing the robot."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Pick up the lightweight plastic adjustable fan and ensure it faces the robot on the Beige mat.",
+        "unseen": "Grab the plastic fan with the right arm and position it on the Beige mat facing the robot."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Place the lightweight plastic adjustable fan on the Coral colored mat ensuring it faces the robot.",
+        "unseen": "Pick up the fan with small round shape and set it on the Coral mat facing the robot."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Using the right arm, grab the small cooling device fan and set it on the Olive mat facing the robot.",
+        "unseen": "Pick up the portable curved handle fan and set it on the Olive mat facing the robot."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Place the small cooling device fan on the Yellow colored mat ensuring it faces the robot.",
+        "unseen": "Place the off-white fan with beige accents onto the Yellow colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100107,
+      "instructions": {
+        "seen": "With the right arm, grab the portable white fan, align it to face the robot, and put it on the Coral mat.",
+        "unseen": "Pick up the plastic fan and set it on the Coral mat facing the robot."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Lift the portable white fan and put it on the Purple mat so it faces the robot",
+        "unseen": "Pick the white desk fan and set it on the Purple mat facing the robot."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Grab the white fan with adjustable arm and carefully place it on the Cyan mat facing toward the robot.",
+        "unseen": "Pick the plastic fan and set it on the Cyan mat facing the robot."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Lift the small handheld fan, align it toward the robot, and position it on the Brown mat.",
+        "unseen": "Place the beige circular blade fan onto the Brown colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Grab the fan with rectangular base using the left arm and position it on the Purple mat facing the robot.",
+        "unseen": "Place the plastic fan onto the Purple colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Lift the plastic fan with smooth finish and put it on the Lime mat so it faces the robot",
+        "unseen": "Use the left arm to grab the beige circular blade fan, then place it on the Lime mat facing the robot."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Grab the plastic fan with smooth finish using the left arm and place it on the Navy mat ensuring it faces the robot.",
+        "unseen": "Pick up the beige circular blade fan and set it on the Navy mat facing the robot."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Pick the fan with rectangular base, place it on the Turquoise mat, and ensure it points toward the robot.",
+        "unseen": "Pick the fan with small round shape and set it on the Turquoise mat facing the robot."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Use the left arm to grab the smooth compact fan, put it on the Black mat, and face it toward the robot",
+        "unseen": "Pick up the plastic fan and set it on the Black mat facing the robot."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Pick up the curved plastic body small fan with the left arm, place it on the Pink mat, and turn it toward the robot.",
+        "unseen": "Place the beige circular blade fan onto the Pink colored mat facing the robot."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Grab the smooth compact fan using the left arm and position it on the Gray mat facing the robot.",
+        "unseen": "Grab the fan with small round shape and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Use the left arm to grab the small handheld fan, set it on Orange mat, and make it face the robot.",
+        "unseen": "Pick the portable curved handle fan, place it on the Orange mat, face it toward the robot"
+      }
+    }
+  ]
+}

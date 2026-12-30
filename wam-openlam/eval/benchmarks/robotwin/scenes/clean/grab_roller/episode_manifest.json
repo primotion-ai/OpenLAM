@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "grab_roller",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Lift the roller with polished surface off the table with arms.",
+        "unseen": "Hold the light brown cylindrical roller with both arms."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Take hold of the smooth light brown roller using your arms.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Bring both arms to grab the roller for smoothing materials.",
+        "unseen": "Grab the smooth wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Grasp the light brown roller on the table.",
+        "unseen": "Grab the smooth wooden roller on the table."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Lift the slim wooden roller off the table with arms.",
+        "unseen": "Use both arms to grab the light brown wooden roller."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Reach out to grab the long slim roller from the table",
+        "unseen": "Hold the wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Secure the smooth light brown roller using your arms.",
+        "unseen": "Use both arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Take hold of the roller for smoothing materials with both arms.",
+        "unseen": "Use both arms to grab the light brown cylindrical roller."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Secure the roller for smoothing materials from the table using arms",
+        "unseen": "Use arms to grab the light brown cylindrical roller."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Hold the long slim roller firmly from the table.",
+        "unseen": "Grab the light brown wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Take hold of the cylindrical roller with tapered ends with both arms.",
+        "unseen": "Reach and grab the light brown cylindrical roller with both arms"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Secure the roller with polished surface on the table using arms.",
+        "unseen": "Grab the smooth wooden roller on the table."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Pick up the narrow tapered roller using both arms equally",
+        "unseen": "Use arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Grasp the wood roller firmly from the table.",
+        "unseen": "Grab the roller with tapered tips on the table with arms."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Lift the palm-sized roller off the table with both arms",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Pick up the cylindrical roller from the table.",
+        "unseen": "Reach and grab the light brown wooden roller with both arms"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Hold the brown roller with both arms to pick it up",
+        "unseen": "Grab the wooden roller on the table using arms"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Secure the long slim roller from the table using arms",
+        "unseen": "Use both arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Grab the medium-sized roller placed on the table.",
+        "unseen": "Use both arms to grab the smooth wooden roller."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Take hold of the palm-length roller using your arms.",
+        "unseen": "Reach and grab the roller with tapered tips with both arms"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Place hands on the roller for rolling and lift.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Use arms to hold the palm-length roller tightly.",
+        "unseen": "Use both arms to grab the light brown cylindrical roller."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Hold the light brown wooden roller firmly from the table.",
+        "unseen": "Grab the light brown cylindrical roller on the table using arms"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Pick up the brown roller using both arms.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Lift the wood roller with your arms.",
+        "unseen": "Use arms to grab the smooth wooden roller."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Take hold of the solid wood roller.",
+        "unseen": "Grab the smooth wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Grab the roller with smooth and shiny texture directly from the table.",
+        "unseen": "Grab the smooth wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Take hold of the light brown wooden roller using your arms.",
+        "unseen": "Hold the light brown cylindrical roller with both arms."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Use arms to firmly grab the medium roller with narrower tips.",
+        "unseen": "Use both arms to grab the light brown cylindrical roller."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Take hold of the light wood roller with arms.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Lift the medium roller with narrower tips from the table carefully.",
+        "unseen": "Grab the smooth wooden roller on the table using arms"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Take hold of the roller shaped like cylinder with arms.",
+        "unseen": "Use both arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Use both arms to grip the roller for rolling tightly.",
+        "unseen": "Grab the wooden roller on the table using arms"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Take hold of the brown roller with both arms.",
+        "unseen": "Grab the light brown wooden roller on the table."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Grab the slim wooden roller directly from the table.",
+        "unseen": "Use both arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Reach for the medium roller with narrower tips and hold it firmly",
+        "unseen": "Grab the smooth wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Pick up the narrow tapered roller using both arms.",
+        "unseen": "Use both arms to grab the roller with tapered ends."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Firmly grab the cylindrical roller using arms.",
+        "unseen": "Hold the light brown wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Grab the smooth light brown roller placed on the table.",
+        "unseen": "Grab the light brown wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Pick up the smooth cylindrical roller using both arms.",
+        "unseen": "Grab the light brown wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick up the solid wood roller from the table.",
+        "unseen": "Use both arms to grab the light brown cylindrical roller."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Reach for the roller with smooth and shiny texture and grab it firmly.",
+        "unseen": "Grab the light brown cylindrical roller on the table using arms"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Pick up the roller for rolling from the table directly.",
+        "unseen": "Grab the roller with tapered ends with both arms."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Take hold of the medium roller with narrower tips using your arms.",
+        "unseen": "Grab the smooth wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Lift the solid wood roller off the table with arms.",
+        "unseen": "Use arms to grab the light brown cylindrical roller."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Reach out to grab the medium-sized roller from the table",
+        "unseen": "Grab the roller with tapered tips on the table with arms."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Both arms should grab the roller with polished surface now.",
+        "unseen": "Grab the light brown cylindrical roller on the table."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Place hands on the medium-sized roller and lift.",
+        "unseen": "Grab the roller with tapered tips on the table using arms"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Take both arms to grasp the brown roller.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Use arms to hold the cylindrical roller with tapered ends tightly.",
+        "unseen": "Grab the roller with tapered tips with both arms."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Pick up the roller shaped like cylinder from the table.",
+        "unseen": "Grab the light brown wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Lift the long slim roller from the table.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Secure the smooth light brown roller using your arms.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Reach for the light wood roller and hold it firmly",
+        "unseen": "Grab the light brown wooden roller on the table using arms"
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Secure the light brown wooden roller with both arms.",
+        "unseen": "Grab the roller with tapered tips with both arms."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Take hold of the light wood roller.",
+        "unseen": "Grab the wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Hold the narrow tapered roller on the table with hands.",
+        "unseen": "Use both arms to grab the roller with tapered ends."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Secure the cylindrical roller on the table using arms.",
+        "unseen": "Use both arms to grab the roller with tapered ends."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Grab the roller shaped like cylinder directly from the table.",
+        "unseen": "Use arms to grab the light brown wooden roller."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Pick up the light wood roller from the table directly.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Grasp the medium roller with narrower tips firmly with arms.",
+        "unseen": "Hold the smooth wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Take hold of the narrow tapered roller with arms.",
+        "unseen": "Grab the roller with tapered ends on the table."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Take hold of the cylindrical roller using your arms.",
+        "unseen": "Hold the wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Grasp the roller for rolling firmly from the table.",
+        "unseen": "Use both arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Reach for the roller with polished surface and hold it firmly",
+        "unseen": "Hold the light brown cylindrical roller with both arms."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Grasp the roller for rolling firmly from the table.",
+        "unseen": "Use arms to grab the roller with tapered ends."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Grasp the narrow tapered roller on the table with arms.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Lift the medium roller with narrower tips off the table with arms.",
+        "unseen": "Grab the roller with tapered tips on the table using arms"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Lift the smooth cylindrical roller off the table with arms.",
+        "unseen": "Hold the light brown wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Secure the roller with smooth texture using your arms.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Use both arms to grip the palm-sized roller tightly.",
+        "unseen": "Grab the light brown wooden roller on the table."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Grasp the medium roller with narrower tips on the table.",
+        "unseen": "Grab the smooth wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Pick up the roller shaped like cylinder using both arms equally",
+        "unseen": "Grab the roller with tapered ends on the table."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Grip the narrow tapered roller firmly with arms.",
+        "unseen": "Grab the roller with tapered ends on the table with arms."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Secure the medium roller with narrower tips on the table using arms.",
+        "unseen": "Use arms to grab the roller with tapered tips."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Pick up the light brown roller using both arms equally",
+        "unseen": "Reach and grab the smooth wooden roller with both arms"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Use arms to firmly grab the light brown wooden roller.",
+        "unseen": "Use arms to grab the smooth wooden roller."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Grasp the slim wooden roller on the table with arms.",
+        "unseen": "Hold the wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Take hold of the wooden rolling tool.",
+        "unseen": "Hold the roller with tapered tips with both arms."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Hold the narrow tapered roller on the table with hands.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Lift the narrow tapered roller from the table.",
+        "unseen": "Hold the roller with tapered ends with both arms."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Pick up the roller with smooth texture from the table directly.",
+        "unseen": "Hold the light brown wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Grasp the roller with smooth texture on the table.",
+        "unseen": "Hold the light brown wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Secure the slim wooden roller using your arms.",
+        "unseen": "Use arms to grab the light brown wooden roller."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Secure the long slim roller from the table using arms",
+        "unseen": "Grab the wooden roller on the table using arms"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Lift the palm-sized roller from the table carefully.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Grasp the cylindrical roller with tapered ends on the table with arms.",
+        "unseen": "Reach and grab the light brown cylindrical roller with both arms"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Take the wooden rolling tool directly from the table.",
+        "unseen": "Use both arms to grab the smooth wooden roller."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Take hold of the brown roller.",
+        "unseen": "Grab the light brown wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Take the wooden rolling tool directly from the table.",
+        "unseen": "Grab the roller with tapered tips with both arms."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Get hold of the roller with smooth and shiny texture using your arms",
+        "unseen": "Hold the smooth wooden roller with both arms."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Reach for the roller for rolling and grab it firmly.",
+        "unseen": "Use both arms to grab the roller with tapered ends."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Grasp the palm-sized roller on the table.",
+        "unseen": "Grab the wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Pick up the light brown roller using both arms.",
+        "unseen": "Grab the light brown cylindrical roller with both arms."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Lift the light wood roller from the table carefully.",
+        "unseen": "Use both arms to grab the wooden roller."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Use both arms to grab the solid wood roller.",
+        "unseen": "Grab the smooth wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Secure the roller with smooth and shiny texture from the table using arms",
+        "unseen": "Grab the smooth wooden roller on the table."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Lift the roller shaped like cylinder with your arms.",
+        "unseen": "Grab the light brown wooden roller on the table with arms."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Secure the palm-length roller using your arms.",
+        "unseen": "Grab the roller with tapered tips on the table with arms."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Lift the roller shaped like cylinder from its place on the table",
+        "unseen": "Use arms to grab the wooden roller."
+      }
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "hanging_mug",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Grab the ceramic mug, rotate it, place it in the middle, and hang it onto the metallic rack with smooth finish.",
+        "unseen": "Lift the white coffee mug from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Pick the black mug with smooth surface from the table, rotate it, place it, and then hang it onto the medium rack with protruding rods.",
+        "unseen": "Pick up the ceramic mug, rotate it, place it on the table, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Use the left arm to grab the light brown mug with handle, rotate it, place it in the middle, then use the right arm to hang it onto the dark gray rack.",
+        "unseen": "Lift the smooth ceramic mug from the table, spin it, set it down, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Use one arm to grab the white ceramic mug with handle, turn it, set it centrally, and use the other to hang it onto the metal rack.",
+        "unseen": "Grab the mug with rounded bottom and handle on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Lift the smooth ceramic mug from the table, turn it, put it down in the middle, then hang it onto the smooth dark gray rack.",
+        "unseen": "Grab the cylindrical mug with handle, turn it, set it on the table, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Pick the hand-sized black mug, turn it, put it in the center, and transfer it to the smooth rack.",
+        "unseen": "Pick the medium black mug with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Pick the medium beige mug from the table using one hand, rotate, and hang it on the angled rack with long and short rods.",
+        "unseen": "Lift the beige mug, rotate it, put it down, then attach it to the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Take the mug with logo design on side from the table, turn it, set it down, and attach it to the angled rack with long and short rods.",
+        "unseen": "Grab the ceramic mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Lift the glossy beige ceramic drinking mug, turn it, place it back, and move it onto the metal rack with the right arm.",
+        "unseen": "Grab the beige mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Pick up the medium beige mug, turn it, place it centrally, then hang the medium beige mug onto the smooth dark gray rack.",
+        "unseen": "Lift the ceramic mug from the table, spin it, set it down, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Grab the brown mug for drinking, rotate it, place it in the middle, and hang it onto the metallic angular rack with rod pair.",
+        "unseen": "Grab the mug with smooth texture, turn it, set it on the table, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Take the drinking mug shiny black exterior, rotate it, place it in the center, then hang it on the dark gray angled rack.",
+        "unseen": "Pick the cylindrical drinking mug black color from the table, rotate it, place it in the middle, and hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100013,
+      "instructions": {
+        "seen": "With the left arm, pick the medium beige mug, rotate it, place it, then hang it onto the dark gray rack.",
+        "unseen": "Lift the beige coffee mug from the table, spin it, set it down, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Take the basic mug in solid white from the table, turn it, set it down, and attach it to the metallic rack with smooth finish.",
+        "unseen": "Pick the medium mug for hot drinks with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Grab the light brown cylindrical mug, turn it around, put it back, then attach it to the medium rack with protruding rods.",
+        "unseen": "Pick up the smooth ceramic mug, rotate it, place it on the table, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100016,
+      "instructions": {
+        "seen": "With the left arm, pick the white mug, rotate it, place it, then hang it onto the metallic angular rack with rod pair.",
+        "unseen": "Lift the medium-sized white mug from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Pick the ceramic mug from the table, rotate it, place it, and then hang it onto the metallic rack with smooth finish.",
+        "unseen": "Grab the beige mug, turn it, set it on the table, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Grab the blue mug, turn it around, put it back, then attach it to the rack with angular body.",
+        "unseen": "Pick the smooth shiny blue mug from the table, rotate it, place it in the middle, and hang it onto the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Take the smooth black ceramic mug with one arm, rotate it, and hang it onto the metal rack.",
+        "unseen": "Grab the matte black mug from the table, rotate it, and set it in the center. Then hang the matte black mug on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Use the left arm to grab the beige mug, rotate it, set it down, then hang the beige mug onto the metal rack.",
+        "unseen": "Grab the printed beige mug on the table, rotate it, set it down in the middle, then hang it onto the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Use the left arm to grab the smooth white mug, rotate it, place it in the middle, then use the right arm to hang it onto the angled rack with long and short rods.",
+        "unseen": "Pick the medium-sized white mug from the table, rotate it, place it in the middle, and hang it onto the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Grab the black ceramic mug from the table, rotate it, place it, and hang it onto the dark gray angled rack.",
+        "unseen": "Lift the rounded mug with glossy shine from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Take the mug with glossy texture with one arm, rotate it, and hang it onto the rack with angular body.",
+        "unseen": "Lift the printed beige mug, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Using your left arm, lift the printed white ceramic mug, rotate it, place it down, then your right arm to hang it onto the metal rack.",
+        "unseen": "Lift the medium-sized white mug, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Pick the brown mug for drinking using your left arm, turn it, set it on the table, and hang it on the dark gray angled rack with the right arm.",
+        "unseen": "Grab the cylindrical mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Pick the medium beige mug up, twist it, place it back, then hang it onto the medium rack with protruding rods.",
+        "unseen": "Pick up the beige mug, rotate it, place it on the table, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Lift the Starbucks branded coffee mug, rotate it, put it down in the table's center, then hang it onto the rack with angular body.",
+        "unseen": "Lift the cylindrical mug with Starbucks logo from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Pick the mug for hot drinks from the table using one hand, rotate, and hang it on the angled rack with long and short rods.",
+        "unseen": "Lift the printed beige mug, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Using your left arm, lift the hand-sized mug with blue artwork, rotate it, place it down, then your right arm to hang it onto the rack with two rods sticking out.",
+        "unseen": "Pick the mug with rounded bottom and handle with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Use one arm to grab the curved handle mug, turn it, set it centrally, and use the other to hang it onto the rack with two rods sticking out.",
+        "unseen": "Lift the cylindrical mug with handle from the table, spin it, set it down, and hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Lift the light beige ceramic drinking mug from the table, turn it, put it down in the middle, then hang it onto the angular rack with slanted support rod.",
+        "unseen": "Lift the beige mug from the table, spin it, set it down, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Pick the mug with glossy beige finish from the table using one hand, rotate, and hang it on the smooth dark gray rack.",
+        "unseen": "Lift the ceramic mug from the table, spin it, set it down, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Use your left arm to grab the mug with side handle, rotate it, place it in the middle, then use the right arm to hang it onto the angular rack with slanted support rod.",
+        "unseen": "Pick the ceramic mug from the table, rotate it, place it in the middle, and hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Use the left arm to grab the light brown cylindrical mug, flip it, set it down, and then attach it to the dark gray rack.",
+        "unseen": "Pick up the smooth ceramic mug, rotate it, place it on the table, and hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Grab the plain glossy mug from the table, rotate it, place it, and hang it onto the rack with angular body.",
+        "unseen": "Pick the white coffee mug with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Pick the mug with rounded handle from the table using one hand, rotate, and hang it on the metallic angular rack with rod pair.",
+        "unseen": "Grab the matte black mug from the table, rotate it, and set it in the center. Then hang the matte black mug on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Take the medium-sized white mug from the table, turn it, set it down, and attach it to the angled rack with long and short rods.",
+        "unseen": "Grab the simple white cylindrical mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Take the plain glossy mug from the table, rotate it, place it in the center, then hang it onto the dark gray angled rack.",
+        "unseen": "Grab the simple white cylindrical mug from the table, rotate it, and set it in the center. Then hang the simple white cylindrical mug on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100044,
+      "instructions": {
+        "seen": "With the left arm, grab the mug with rounded handle from the table, rotate it, place it centrally, and with the right arm, hang it onto the angular rack with slanted support rod.",
+        "unseen": "Lift the medium black mug, rotate it, put it down, then attach it to the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Take the brown mug, rotate it, place it in the center, then hang it on the metal rack.",
+        "unseen": "Grab the cylindrical mug on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Pick the smooth white mug with curved handle using your left arm, turn it, set it on the table, and hang it on the medium rack with protruding rods with the right arm.",
+        "unseen": "Grab the medium mug for hot drinks from the table, rotate it, and set it in the center. Then hang the medium mug for hot drinks on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Lift the colorful cartoon mug from the table, rotate it, place it in the middle, and hang it on the smooth rack.",
+        "unseen": "Grab the beige coffee mug from the table, rotate it, and set it in the center. Then hang the beige coffee mug on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Take the brown medium-sized ceramic mug from the table, spin it, place it in the center, then hang it on the metallic angular rack with rod pair.",
+        "unseen": "Lift the mug with smooth texture from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100049,
+      "instructions": {
+        "seen": "With the left arm, grab the mug with side handle, spin it, place it down, then use the right arm to hang it on the smooth dark gray rack.",
+        "unseen": "Pick the ceramic mug from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Grab the ceramic mug smooth beige surface from the table, rotate it, place it, and hang it onto the angular rack with slanted support rod.",
+        "unseen": "Pick the beige mug from the table, rotate it, place it in the middle, and hang it onto the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Grab the mug with yellow chicken image, rotate it, place it in the middle, and hang it on the metallic angular rack with rod pair.",
+        "unseen": "Grab the cylindrical mug with handle, turn it, set it on the table, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Lift the drinking mug with smooth body, turn it around, set it in the middle, and place it on the metal rack.",
+        "unseen": "Lift the mug with smooth texture, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Use the left arm to grab the mug with rounded base, rotate it, place it down, and hang it onto the dark gray rack with the right arm.",
+        "unseen": "Grab the ceramic mug, turn it, set it on the table, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Grab the mug with side handle, turn it around, put it back, then attach it to the metallic rack with smooth finish.",
+        "unseen": "Lift the beige coffee mug from the table, spin it, set it down, and hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Lift the smooth ceramic mug, rotate it, put it down in the table's center, then hang it onto the metallic angular rack with rod pair.",
+        "unseen": "Grab the printed beige mug, turn it, set it on the table, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Pick the cylindrical coffee mug with handle up, twist it, place it back, then hang it onto the smooth rack.",
+        "unseen": "Lift the ceramic mug from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Take the black mug from the table, spin it, place it in the center, then hang it on the dark gray angled rack.",
+        "unseen": "Pick the rounded mug with glossy shine with the left arm, rotate, place it, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Use the left arm to grab the mug with glossy surface, rotate it, place it down, and hang it onto the smooth rack with the right arm.",
+        "unseen": "Pick the smooth shiny blue mug with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Using the left arm, pick the mug with side handle, turn it, place it down, and hang it on the angled rack with long and short rods.",
+        "unseen": "Grab the beige coffee mug, turn it, set it on the table, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Use the right arm to lift the medium-sized white mug, rotate it, and attach it to the metal rack after setting it down.",
+        "unseen": "Pick up the medium mug for hot drinks, rotate it, place it on the table, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Lift the cylindrical mug made of ceramic, turn it around, set it in the middle, and place it on the smooth rack.",
+        "unseen": "Lift the medium mug for hot drinks from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Pick the smooth black ceramic mug using your left arm, turn it, set it on the table, and hang it on the smooth dark gray rack with the right arm.",
+        "unseen": "Pick the ceramic mug with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Pick the mug with side handle using your left arm, turn it, set it on the table, and hang it on the rack with angular body with the right arm.",
+        "unseen": "Lift the ceramic mug, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Lift the mug with glossy beige finish, turn it around, set it in the middle, and place it on the dark gray angled rack.",
+        "unseen": "Grab the beige coffee mug on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Using your left arm, lift the hand-sized black mug, rotate it, place it down, then your right arm to hang it onto the rack with two rods sticking out.",
+        "unseen": "Lift the ceramic mug, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Take the beige mug used for drinks from the table, turn it, set it down, and attach it to the metallic rack with smooth finish.",
+        "unseen": "Grab the beige coffee mug, turn it, set it on the table, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Use your left arm to pick the medium light mug, rotate it, set it down, and hang it onto the dark gray rack.",
+        "unseen": "Grab the cylindrical mug with handle on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Take the round mug with curved handle from the table, turn it, set it down, and attach it to the dark gray rack.",
+        "unseen": "Grab the smooth shiny blue mug on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Lift the mug with round handle from the table, rotate it, place it in the middle, and hang it on the smooth dark gray rack.",
+        "unseen": "Grab the ceramic mug on the table, rotate it, set it down in the middle, then hang it onto the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Use the right arm to lift the cylindrical coffee mug with handle, rotate it, and attach it to the angled rack with long and short rods after setting it down.",
+        "unseen": "Grab the beige mug, turn it, set it on the table, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Pick up the mug with rounded base, turn it, place it centrally, then hang the mug with rounded base onto the rack with angular body.",
+        "unseen": "Pick the ceramic mug with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Use the left arm to grab the cylindrical beige ceramic mug, rotate it, set it down, then hang the cylindrical beige ceramic mug onto the metallic rack with smooth finish.",
+        "unseen": "Pick the beige coffee mug from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use the left arm to grab the mug with round handle, flip it, set it down, and then attach it to the dark gray angled rack.",
+        "unseen": "Grab the beige coffee mug from the table, rotate it, and set it in the center. Then hang the beige coffee mug on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Using your left arm, lift the glossy mug for beverages, rotate it, place it down, then your right arm to hang it onto the medium rack with protruding rods.",
+        "unseen": "Grab the simple white cylindrical mug, turn it, set it on the table, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Use your left arm to grab the hand-sized mug with blue artwork, rotate it, place it in the middle, then use the right arm to hang it onto the rack with two rods sticking out.",
+        "unseen": "Grab the medium-sized white mug from the table, rotate it, and set it in the center. Then hang the medium-sized white mug on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Pick the glossy black mug medium-sized for drinking from the table, rotate it, place it, and then hang it onto the rack with two rods sticking out.",
+        "unseen": "Grab the mug for liquids black ceramic body from the table, rotate it, and set it in the center. Then hang the mug for liquids black ceramic body on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Take the ceramic mug smooth beige surface, rotate it, set it on the table's center, then hang it onto the metallic rack with smooth finish.",
+        "unseen": "Lift the mug beige smooth cylinder shape, rotate it, put it down, then attach it to the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Grab the black coffee mug, rotate it, place it in the middle, and hang it on the angled rack with long and short rods.",
+        "unseen": "Lift the medium black mug, rotate it, put it down, then attach it to the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Take the white drinking mug with smooth surface with one arm, rotate it, and hang it onto the metallic angular rack with rod pair.",
+        "unseen": "Pick the medium-sized white mug from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Lift the black mug with rounded sturdy handle, turn it, place it back, and move it onto the dark gray rack with the right arm.",
+        "unseen": "Grab the mug for liquids black ceramic body, turn it, set it on the table, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Use your left arm to grab the palm-sized mug glossy black body, rotate it, place it in the middle, then use the right arm to hang it onto the angular rack with slanted support rod.",
+        "unseen": "Pick the rounded mug with glossy shine with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Using your left arm, lift the cylindrical beige ceramic mug, rotate it, place it down, then your right arm to hang it onto the angular rack with slanted support rod.",
+        "unseen": "Pick the ceramic mug with the left arm, rotate, place it, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Use the left arm to lift the medium-sized drinking mug, rotate it, put it down, then hook onto the angled rack with long and short rods.",
+        "unseen": "Grab the smooth shiny blue mug, turn it, set it on the table, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Lift the cylindrical coffee mug with handle from the table, turn it, put it down in the middle, then hang it onto the rack with angular body.",
+        "unseen": "Pick the ceramic mug with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Pick the medium white mug with handle from the table using one hand, rotate, and hang it on the dark gray angled rack.",
+        "unseen": "Grab the simple white cylindrical mug from the table, rotate it, and set it in the center. Then hang the simple white cylindrical mug on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Lift the cylindrical mug made of ceramic, turn it around, set it in the middle, and place it on the smooth rack.",
+        "unseen": "Pick the medium mug for hot drinks from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100093,
+      "instructions": {
+        "seen": "With the left arm, grab the hand-sized black mug from the table, rotate it, place it centrally, and with the right arm, hang it onto the smooth dark gray rack.",
+        "unseen": "Grab the medium black mug on the table, rotate it, set it down in the middle, then hang it onto the medium-sized rack."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Lift the medium beige mug from the table, rotate it, place it in the middle, and hang it on the smooth rack.",
+        "unseen": "Grab the beige mug, turn it, set it on the table, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Take the brown mug from the table, spin it, place it in the center, then hang it on the angled rack with long and short rods.",
+        "unseen": "Grab the smooth ceramic mug, turn it, set it on the table, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Use one arm to grab the white ceramic mug with handle, turn it, set it centrally, and use the other to hang it onto the metallic angular rack with rod pair.",
+        "unseen": "Pick the mug with rounded bottom and handle with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Use the right arm to lift the black coffee mug, rotate it, and attach it to the smooth rack after setting it down.",
+        "unseen": "Grab the medium black mug from the table, rotate it, and set it in the center. Then hang the medium black mug on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Lift the ceramic mug, turn it around, set it in the middle, and place it on the angular rack with slanted support rod.",
+        "unseen": "Pick the medium mug for hot drinks with the left arm, rotate, place it, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Use one arm to grab the black coffee mug, turn it, set it centrally, and use the other to hang it onto the smooth rack.",
+        "unseen": "Pick the ceramic mug with the left arm, rotate, place it, then hang it on the medium-sized rack."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100102,
+      "instructions": {
+        "seen": "With the left arm, pick the mug with glossy beige finish, rotate it, place it, then hang it onto the rack with angular body.",
+        "unseen": "Pick the beige coffee mug from the table, rotate it, place it in the middle, and hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100103,
+      "instructions": {
+        "seen": "With the left arm, pick the smooth black ceramic mug, rotate it, place it, then hang it onto the medium rack with protruding rods.",
+        "unseen": "Pick the ceramic mug with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Use one arm to grab the mug for drinking liquids, turn it, set it centrally, and use the other to hang it onto the rack with angular body.",
+        "unseen": "Lift the mug shaped like a cylinder from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Pick the medium mug fits in hand from the table, rotate it, place it, and then hang it onto the dark gray rack.",
+        "unseen": "Lift the printed beige mug from the table, spin it, set it down, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Grab the white ceramic mug with handle, rotate it, place it in the middle, and hang it on the medium rack with protruding rods.",
+        "unseen": "Grab the mug with rounded bottom and handle on the table, rotate it, set it down in the middle, then hang it onto the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Pick up the medium mug smooth rounded handle, turn it, place it centrally, then hang the medium mug smooth rounded handle onto the metallic angular rack with rod pair.",
+        "unseen": "Grab the cylindrical drinking mug black color from the table, rotate it, and set it in the center. Then hang the cylindrical drinking mug black color on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Use the left arm to grab the mug with prints, rotate it, place it in the middle, then use the right arm to hang it onto the metallic angular rack with rod pair.",
+        "unseen": "Grab the printed beige mug on the table, rotate it, set it down in the middle, then hang it onto the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Use the left arm to lift the medium white mug with handle, rotate it, put it down, then hook onto the rack with two rods sticking out.",
+        "unseen": "Pick up the medium mug for hot drinks, rotate it, place it on the table, and hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Using the left arm, pick the white mug with rounded handle, turn it, place it down, and hang it on the metallic angular rack with rod pair.",
+        "unseen": "Lift the white coffee mug from the table, spin it, set it down, and hang it on the rack with straight and slanted rods."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Pick up the smooth ceramic mug, turn it, place it centrally, then hang the smooth ceramic mug onto the medium rack with protruding rods.",
+        "unseen": "Grab the cylindrical mug with handle, turn it, set it on the table, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Use the left arm to pick the mug with cartoon design, turn it, place it, then hang on the angular rack with slanted support rod.",
+        "unseen": "Pick the beige coffee mug with the left arm, rotate, place it, then hang it on the dark gray rack with flat back."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Take the black coffee mug, rotate it, place it in the center, then hang it on the smooth rack.",
+        "unseen": "Pick the matte black mug with the left arm, rotate, place it, then hang it on the rack with straight and slanted rods."
+      }
+    }
+  ]
+}

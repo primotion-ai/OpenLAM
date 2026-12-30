@@ -1,0 +1,200 @@
+model:
+  video_backbone:
+    encoder:
+      name: wan22_vae
+      model_path: assets/Wan2.2-TI2V-5B
+    name: wan22_ti2v_5b
+    model_path: assets/Wan2.2-TI2V-5B
+    from_scratch: false
+    shift_video: 5.0
+    components:
+    - attr: dit
+      model_class: openwam.model.video_backbone.wan.models.dit.WanModel
+      extra_kwargs:
+        has_image_input: false
+        patch_size:
+        - 1
+        - 2
+        - 2
+        in_dim: 48
+        dim: 3072
+        ffn_dim: 14336
+        freq_dim: 256
+        text_dim: 4096
+        out_dim: 48
+        num_heads: 24
+        num_layers: 30
+        eps: 1.0e-06
+        seperated_timestep: true
+        require_clip_embedding: false
+        require_vae_embedding: false
+        fuse_vae_embedding_in_latents: true
+    - attr: vae
+      model_class: openwam.model.video_backbone.wan.models.vae.WanVideoVAE38
+      extra_kwargs: {}
+    - attr: text_encoder
+      model_class: openwam.model.video_backbone.wan.models.text_encoder.WanTextEncoder
+      extra_kwargs: {}
+    tokenizer:
+      class: openwam.model.video_backbone.wan.models.text_encoder.HuggingfaceTokenizer
+      attr: tokenizer
+      subdir: tokenizer/google/umt5-xxl
+      path_kwarg: name
+      kwargs:
+        seq_len: 512
+        clean: whitespace
+  action_backbone:
+    dim: 1024
+    ffn_dim: 4096
+    shift_action: 5.0
+  freeze:
+  - video_backbone.text_encoder
+  - video_backbone.reason1
+  - video_backbone.vae
+  - video_backbone.image_encoder
+  - video_backbone.video_encoder
+  architecture:
+    framework: dual_system
+    variant: joint_self_attn
+    action_dim: 82
+    use_proprioception: true
+    state_dim: 82
+    bridge_layers: null
+    bridge_interval: 1
+    mot_checkpoint_mixed_attn: true
+    attention_mask_mode: action_sees_video
+    video_attention_mask_mode: first_frame_causal
+    detach_bridge: false
+    idm_video_cond_noise_prob: 0.5
+dataloader:
+  action_mode: eef
+  type: dexjocox_faas82_la4096_clean50k
+  dataset_dir: data/dexjocox
+  num_frames: 33
+  video_stride: 4
+  window_stride: 1
+  height: 384
+  width: 320
+  multiview: true
+  target_camera: front
+  camera_layout:
+  - front
+  - wrist_left
+  - wrist_right
+  normalize_mode: quantile
+  split: train
+  enable_action_supervision: true
+  unify_action: true
+  unify_action_map: null
+  seed: 42
+training:
+  speed_preset: scripts/fast.env
+  debug: false
+  learning_rate: 0.0001
+  adam_betas:
+  - 0.9
+  - 0.95
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  num_epochs: null
+  max_steps: 10000
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  lr_min_ratio: 0.01
+  action_lr: null
+  video_lr: null
+  mixed_precision: bf16
+  zero_stage: 2
+  use_gradient_checkpointing: true
+  gradient_checkpointing_layers: 30
+  use_gradient_checkpointing_offload: false
+  text_encoder_offload: false
+  initialize_model_on_cpu: false
+  offload_optimizer_device: none
+  lambda_video: 1.0
+  lambda_action: 1.0
+  max_timestep_boundary: 1.0
+  min_timestep_boundary: 0.0
+  output_path: outputs/dexjocox/checkpoints
+  save_steps: 2000
+  save_full_states_for_resume: true
+  keep_last_k_ckpts: 6
+  finetune_ckpt_path: assets/foundation
+  resume_ckpt_path: null
+  dataset_num_workers: 2
+  use_seedable_sampler: true
+  save_at_epoch_ends:
+  - 5
+  retain_full_states_on_completion: true
+project:
+  name: openwam
+  output_dir: outputs/dexjocox
+  seed: 42
+  wandb:
+    project: openwam
+    run_name: dexjoco-ablation-2-perview4096-modality_causal-la0.1-32gpu-bs512-10k
+    entity: null
+downstream:
+  benchmark: dexjocox
+  method: dexjocox_per_view_ablation
+  nodes: 4
+  gpus: 8
+  ablation_id: 2
+la:
+  implementation: native14b_per_view4096_linear
+  teacher: clean-uniform-14B-step50000
+  representation: posterior_mean
+  hidden_dim: 4096
+  ffn_dim: 16384
+  projection_type: linear
+  joint_attention_dim: 3072
+  tail_input: repeat_last_transition
+  tokens: 96
+  loss_weight: 0.1
+  independent_timestep: true
+  frame_gap: 1
+  cameras:
+  - front
+  - wrist_left
+  - wrist_right
+  prediction_type: velocity
+  normalization: train_moments_v1
+  token_layout: per_view
+  attention_mode: modality_causal
+  per_view_input_dim: 7168
+  noise_space_dim: 21504
+provenance:
+  la_normalization:
+    schema: train_moments_v1
+    cameras:
+    - front
+    - wrist_left
+    - wrist_right
+    episodes: 2100
+    transitions:
+    - 931765
+    - 499038
+    - 931765
+    camera_mean:
+    - 0.00010266914892364065
+    - -9.710181319412459e-05
+    - -6.99088718054897e-05
+    camera_std:
+    - 0.019718340552685214
+    - 0.03305360183609548
+    - 0.03592330952223057
+    near_constant_dims:
+    - 0
+    - 0
+    - 0
+    mode: per_camera
+    mean:
+    - 0.00010266914892364065
+    - -9.710181319412459e-05
+    - -6.99088718054897e-05
+    std:
+    - 0.019718340552685214
+    - 0.03305360183609548
+    - 0.03592330952223057

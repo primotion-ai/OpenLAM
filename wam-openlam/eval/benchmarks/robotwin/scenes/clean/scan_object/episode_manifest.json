@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "scan_object",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Grab the scanner with ergonomic grip design, pick the tea-box, and perform a scan on the tea-box with the scanner with ergonomic grip design.",
+        "unseen": "Lift the compact black barcode scanner in one hand and grab the small tea-box with the other, then scan it."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Use the left arm to take the scanner for reading barcodes, then grab the cardboard tea box with logo with the right arm, and scan it.",
+        "unseen": "Pick up the black scanner with ergonomic handle, then pick the box with green leafy patterns, and scan the box with green leafy patterns using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Pick up the yellow scanner with buttons in one arm and the tea box with leafy design in the other, then scan the tea box with leafy design.",
+        "unseen": "Grab the yellow and black scanner with one arm, take the rectangular green box for tea with the other, then scan the rectangular green box for tea using the yellow and black scanner"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Pick the light gray scanner with blue button, grab the beige tea-box with handle, and scan it with the light gray scanner with blue button.",
+        "unseen": "Pick the light gray scanner, grab the glossy tea-box, and scan it with the light gray scanner."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Using one arm, grab the scanner with blue scanning area, then grab the green tea box with the other arm, and scan.",
+        "unseen": "Grab the handheld scanner with blue activation trigger, then pick up the compact tea box, and use the handheld scanner with blue activation trigger to scan the compact tea box."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Pick the scanner with pointed bottom tip with the left arm, grab the tea box with printed leaves with the right arm, and scan the tea box with printed leaves.",
+        "unseen": "Lift the scanner with wide top section in one hand and grab the tea box with green leaves with the other, then scan it."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Pick the scanner with gray accents, grab the light beige box for tea, and scan it with the scanner with gray accents.",
+        "unseen": "Lift the barcode scanner in one hand and grab the tea-box with small handle with the other, then scan it."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Hold the scanner with blue scanning area and the plastic tea-box with different arms, then scan the plastic tea-box using the scanner with blue scanning area.",
+        "unseen": "Grab the black scanner with ergonomic handle, then pick up the glossy tea-box, and use the black scanner with ergonomic handle to scan the glossy tea-box."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Hold the scanner with black rubber grip, grab the square-shaped tea-box, then scan the square-shaped tea-box using the scanner with black rubber grip.",
+        "unseen": "Pick up the trigger scanner, hold the tea-box with small handle, and scan it with the trigger scanner"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Use the right arm to take the barcode scanner with yellow body, then grab the light yellow tea box with the left arm, and scan it.",
+        "unseen": "Lift the trigger scanner in one hand and grab the tea box with green leaves with the other, then scan it."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Hold the scanner with curved handle with the right arm and the palm-sized tea container with the left arm, then scan the palm-sized tea container using the scanner with curved handle.",
+        "unseen": "Pick the scanner with wide top section, grab the box with green leafy patterns, and scan the box with green leafy patterns with the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Pick the scanner for reading barcodes, grab the beige tea-box with handle, and scan the beige tea-box with handle with the scanner for reading barcodes.",
+        "unseen": "Grab the handheld scanner with blue activation trigger in one hand and the tea-box with small handle in the other, then scan the tea-box with small handle with the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Grab the lightweight handheld barcode scanner in one hand, pick the beige-edged green tea box in the other hand, then scan the beige-edged green tea box with the lightweight handheld barcode scanner",
+        "unseen": "Pick up the compact black barcode scanner, hold the box with green leafy patterns, and scan it with the compact black barcode scanner"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100046,
+      "instructions": {
+        "seen": "the right arm grabs the black and gray portable scanner, the left arm picks the tea-box with bold white writing, and the black and gray portable scanner scans the tea-box with bold white writing.",
+        "unseen": "Grab the barcode scanner in one hand and the medium tea-box for gatherings in the other, then scan the medium tea-box for gatherings with the barcode scanner."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Use one arm to grab the small black handheld scanner, the other to pick the smooth glossy tea-box, and scan the smooth glossy tea-box with the small black handheld scanner",
+        "unseen": "Grab the compact barcode scanner with one arm, take the medium tea-box for gatherings with the other, then scan the medium tea-box for gatherings using the compact barcode scanner"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Take the scanner handle with slightly curved design, hold the rectangular yellow tea box, and use the scanner handle with slightly curved design to scan it",
+        "unseen": "Pick up the light gray scanner with smooth finish, then pick the small tea box, and scan the small tea box using the light gray scanner with smooth finish."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Hold the black tea-box with turquoise sides with one hand, grab the curved black scanner with trigger with the other, and scan the black tea-box with turquoise sides.",
+        "unseen": "Pick the scanner with wide top section, grab the black tea-box with golden details, and scan the black tea-box with golden details with the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Use one arm to grab the handheld scanner, the other to hold the tea box with beige edges, and scan it.",
+        "unseen": "Grab the small scanner fits in hand with one arm, take the rectangular green box for tea with the other, then scan the rectangular green box for tea using the small scanner fits in hand"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100055,
+      "instructions": {
+        "seen": "First pick the scanner with trigger on handle, then the compact beige box for tea, and use the scanner with trigger on handle to scan the compact beige box for tea.",
+        "unseen": "Grab the barcode scanner with one arm, take the cube tea box with shiny embossed patterns with the other, then scan the cube tea box with shiny embossed patterns using the barcode scanner"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Pick up the handheld scanner in one arm and the small cube-shaped tea container in the other, then scan the small cube-shaped tea container.",
+        "unseen": "Grab the scanner with wide top section in one hand and the light beige cube in the other, then scan the light beige cube with the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Pick the scanner with smooth black body, grab the compact rectangular tea-box, and scan it with the scanner with smooth black body.",
+        "unseen": "Pick the black scanner with ergonomic handle, grab the small tea-box, and scan the small tea-box with the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100064,
+      "instructions": {
+        "seen": "the left arm picks up the black scanner with gray handle, the right arm holds the smooth glossy tea-box, and you scan the smooth glossy tea-box with the black scanner with gray handle.",
+        "unseen": "Lift the handheld scanner in one hand and grab the medium tea-box for gatherings with the other, then scan it."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Hold the scanner with broad top flat area with the right arm and the glossy bright tea-box with the left arm, then scan the glossy bright tea-box using the scanner with broad top flat area.",
+        "unseen": "Grab the scanner for barcode scanning, then pick up the red tea-box, and use the scanner for barcode scanning to scan the red tea-box."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Pick the yellow scanner with buttons with the left arm, grab the small rectangular tea box with the right arm, and scan the small rectangular tea box.",
+        "unseen": "Lift the plastic yellow gun-shaped scanner in one hand and grab the box with green leafy patterns with the other, then scan it."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Grab the compact tea-box, pick the small black handheld scanner, and use the small black handheld scanner to scan the compact tea-box.",
+        "unseen": "Lift the scanner with wide top section in one hand and grab the tea-box with small handle with the other, then scan it."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Pick the scanner for reading barcodes, grab the glossy bright tea-box, and scan it with the scanner for reading barcodes",
+        "unseen": "Pick up the black scanner with ergonomic handle, then pick the red tea-box with golden designs, and scan the red tea-box with golden designs using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use one arm to grab the handheld scanner, the other to pick the light green cardboard tea box, and scan the light green cardboard tea box with the handheld scanner",
+        "unseen": "Grab the compact barcode scanner, take the rectangular green box for tea, and scan the rectangular green box for tea using the compact barcode scanner."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100098,
+      "instructions": {
+        "seen": "the lightweight handheld barcode scanner is picked with the right arm, the golden tea box grabbed with the left arm, scan the golden tea box using the lightweight handheld barcode scanner.",
+        "unseen": "Pick the barcode scanner, grab the decorative golden tea box, and scan the decorative golden tea box with the barcode scanner."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Take the lightweight handheld barcode scanner in one hand, the green box with tea label in the other, and perform the scan.",
+        "unseen": "Pick the handheld scanner, grab the compact tea box, and scan the compact tea box with the handheld scanner."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Pick the beige-edged green tea box, grab the hand scanner with blue lens area, and use the scanner to scan the object.",
+        "unseen": "Grab the black scanner with ergonomic handle, take the rectangular green box for tea, and scan the rectangular green box for tea using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100119,
+      "instructions": {
+        "seen": "First, grab the curved black scanner with trigger, then pick the tea-box with bold white writing, and scan the tea-box with bold white writing using the curved black scanner with trigger.",
+        "unseen": "Pick the scanner for barcode scanning, grab the medium tea-box for gatherings, and scan the medium tea-box for gatherings with the scanner for barcode scanning."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Take the scanner with flat reading surface using the right arm, pick the tea-box with rectangular edges using the left arm, and scan the tea-box with rectangular edges with the scanner with flat reading surface.",
+        "unseen": "Grab the handheld scanner in one hand and the red tea-box with golden designs in the other, then scan the red tea-box with golden designs with the handheld scanner."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Hold the black scanner with gray handle, grab the tea-box, then scan the tea-box using the black scanner with gray handle.",
+        "unseen": "Pick up the compact black barcode scanner, then pick the tea-box with small handle, and scan the tea-box with small handle using the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Use the left arm to take the compact black scanner for easy grip, use the right arm to pick the palm-sized tea container, and scan the palm-sized tea container using the compact black scanner for easy grip.",
+        "unseen": "Pick up the black scanner with ergonomic handle, then pick the compact tea box, and scan the compact tea box using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100135,
+      "instructions": {
+        "seen": "With the right arm, pick the black scanner, then grab the yellow tea box with the left arm, and scan the yellow tea box.",
+        "unseen": "Grab the handheld scanner with blue activation trigger in one hand and the tea box with green leaves in the other, then scan the tea box with green leaves with the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Hold the scanner with curved handle in one arm and the tea-box with top lid in the other, then scan the tea-box with top lid with the scanner with curved handle.",
+        "unseen": "Pick up the scanner for barcode scanning, hold the tea-box with smooth glossy finish, and scan it with the scanner for barcode scanning"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100141,
+      "instructions": {
+        "seen": "First pick the scanner for reading barcodes, then the gold accented tea-box, and use the scanner for reading barcodes to scan the gold accented tea-box.",
+        "unseen": "Pick up the black scanner with ergonomic handle, hold the black tea-box with golden details, and scan it with the black scanner with ergonomic handle"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Pick up the handheld scanner, hold the decorative tea-box, and use the handheld scanner to scan the decorative tea-box.",
+        "unseen": "Pick the black scanner with ergonomic handle, grab the turquoise and black tea-box, and scan it with the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100144,
+      "instructions": {
+        "seen": "Pick the palm-sized tea container, grab the scanner with smooth black body, and use the scanner to scan the object.",
+        "unseen": "Grab the handheld scanner with blue activation trigger with one arm, take the rectangular green box for tea with the other, then scan the rectangular green box for tea using the handheld scanner with blue activation trigger"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Take the scanner with flat reading surface, hold the smooth cube with golden leaf designs, and use the scanner with flat reading surface to scan it",
+        "unseen": "Pick the handheld scanner, grab the light beige cube, and scan it with the handheld scanner."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Take the scanner with smooth black body, then grab the compact tea-box, and scan the compact tea-box with the scanner with smooth black body.",
+        "unseen": "Grab the small scanner fits in hand, then pick up the tea-box with smooth glossy finish, and use the small scanner fits in hand to scan the tea-box with smooth glossy finish."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100148,
+      "instructions": {
+        "seen": "With the right arm, pick the barcode scanner with flat top, then grab the medium-sized red tea-box with the left arm, and scan the medium-sized red tea-box.",
+        "unseen": "Lift the compact black barcode scanner in one hand and grab the medium tea-box for gatherings with the other, then scan it."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100153,
+      "instructions": {
+        "seen": "First, grab the barcode scanner, then pick the light beige tea-box, and scan the light beige tea-box using the barcode scanner.",
+        "unseen": "Pick the black scanner with ergonomic handle, grab the glossy tea-box, and scan the glossy tea-box with the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100154,
+      "instructions": {
+        "seen": "Use the right arm to take the black scanner with gray textured tip, use the left arm to pick the green tea box, and scan the green tea box using the black scanner with gray textured tip.",
+        "unseen": "Pick up the scanner with wide top section, then pick the rectangular green box for tea, and scan the rectangular green box for tea using the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100162,
+      "instructions": {
+        "seen": "First grab the handheld scanner, then the tea box with printed leaves, and use the handheld scanner to scan the tea box with printed leaves.",
+        "unseen": "Pick up the small scanner fits in hand, then pick the decorative golden tea box, and scan the decorative golden tea box using the small scanner fits in hand."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100163,
+      "instructions": {
+        "seen": "Hold the red cuboid-shaped tea-box with one hand, grab the black scanner with the other, and scan the red cuboid-shaped tea-box.",
+        "unseen": "Grab the scanner with wide top section with one arm, take the red tea-box with golden designs with the other, then scan the red tea-box with golden designs using the scanner with wide top section"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100167,
+      "instructions": {
+        "seen": "Hold the black scanner and the green box with tea label with different arms, then scan the green box with tea label using the black scanner.",
+        "unseen": "Pick the handheld scanner with blue activation trigger, grab the rectangular green box for tea, and scan it with the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100168,
+      "instructions": {
+        "seen": "Take the handheld scanner in the left arm, pick the rectangular yellow tea box in the right arm, and scan the rectangular yellow tea box using the handheld scanner.",
+        "unseen": "Pick up the handheld scanner with blue activation trigger, then pick the decorative golden tea box, and scan the decorative golden tea box using the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100170,
+      "instructions": {
+        "seen": "Hold the scanner with curved handle, pick the tea-box, and scan the tea-box using the scanner with curved handle",
+        "unseen": "Lift the scanner for barcode scanning in one hand and grab the black tea-box with golden details with the other, then scan it."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100172,
+      "instructions": {
+        "seen": "Hold the black scanner with gray textured tip, pick the rectangular box for tea, and scan the rectangular box for tea using the black scanner with gray textured tip",
+        "unseen": "Grab the scanner with wide top section, then pick up the red tea-box, and use the scanner with wide top section to scan the red tea-box."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100179,
+      "instructions": {
+        "seen": "Hold the scanner with ergonomic grip design with the right arm and the small rectangular tea-box with the left arm, then scan the small rectangular tea-box using the scanner with ergonomic grip design.",
+        "unseen": "Grab the compact black barcode scanner, take the tea-box with smooth glossy finish, and scan the tea-box with smooth glossy finish using the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100181,
+      "instructions": {
+        "seen": "Use the right arm to take the barcode scanner with gray accents, use the left arm to pick the small rectangular tea box, and scan the small rectangular tea box using the barcode scanner with gray accents.",
+        "unseen": "Grab the scanner with wide top section, then pick up the compact tea box, and use the scanner with wide top section to scan the compact tea box."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100188,
+      "instructions": {
+        "seen": "Using the left arm, pick the scanner for reading barcodes, then use the right arm to grab the green box with tea label and scan it.",
+        "unseen": "Grab the handheld scanner with blue activation trigger, then pick up the compact tea box, and use the handheld scanner with blue activation trigger to scan the compact tea box."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100189,
+      "instructions": {
+        "seen": "Using one arm, grab the scanner with smooth black body, then grab the compact rectangular tea-box with the other arm, and scan.",
+        "unseen": "Pick the handheld scanner with blue activation trigger, grab the black tea-box with golden details, and scan the black tea-box with golden details with the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100190,
+      "instructions": {
+        "seen": "Use one arm to grab the scanner for barcodes, the other to pick the medium-sized red tea-box, and scan the medium-sized red tea-box with the scanner for barcodes",
+        "unseen": "Grab the trigger scanner, take the red tea-box, and scan the red tea-box using the trigger scanner."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100191,
+      "instructions": {
+        "seen": "Handle the scanner with trigger on handle and the small box with golden patterns separately, ensuring the scanner with trigger on handle scans the small box with golden patterns.",
+        "unseen": "Pick the compact black barcode scanner, grab the light beige cube, and scan it with the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100192,
+      "instructions": {
+        "seen": "Pick the scanner with curved handle, grab the smooth tea box with print, and scan the smooth tea box with print with the scanner with curved handle.",
+        "unseen": "Grab the compact barcode scanner in one hand and the box with green leafy patterns in the other, then scan the box with green leafy patterns with the compact barcode scanner."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100196,
+      "instructions": {
+        "seen": "Grab the yellow tea box with smooth surface, pick the scanner with gray and black design, and use the scanner with gray and black design to scan the yellow tea box with smooth surface.",
+        "unseen": "Grab the scanner with wide top section in one hand and the decorative golden tea box in the other, then scan the decorative golden tea box with the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100198,
+      "instructions": {
+        "seen": "Take the handheld scanner, hold the small box with golden patterns, and use the handheld scanner to scan it",
+        "unseen": "Pick up the black scanner with ergonomic handle, hold the light beige cube, and scan it with the black scanner with ergonomic handle"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100200,
+      "instructions": {
+        "seen": "Grab the scanner with trigger on handle in one hand, pick the glossy bright tea-box in the other hand, then scan the glossy bright tea-box with the scanner with trigger on handle",
+        "unseen": "Take the handheld scanner, pick the red tea-box with golden designs, and use the scanner to perform the scan."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100201,
+      "instructions": {
+        "seen": "Take the smooth black scanner with blue stripe, hold the small tea box with gold patterns, and use the smooth black scanner with blue stripe to scan it",
+        "unseen": "Grab the handheld scanner with blue activation trigger in one hand and the cube tea box with shiny embossed patterns in the other, then scan the cube tea box with shiny embossed patterns with the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100202,
+      "instructions": {
+        "seen": "Hold the handheld scanner, pick the black tea-box with gold logo, and scan the black tea-box with gold logo using the handheld scanner",
+        "unseen": "Pick up the black scanner with ergonomic handle, hold the turquoise and black tea-box, and scan it with the black scanner with ergonomic handle"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100203,
+      "instructions": {
+        "seen": "Use the right arm to pick the handheld scanner, use the left arm to grab the tea-box, and scan the tea-box with the handheld scanner.",
+        "unseen": "Grab the scanner for barcode scanning, then pick up the turquoise and black tea-box, and use the scanner for barcode scanning to scan the turquoise and black tea-box."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100205,
+      "instructions": {
+        "seen": "Handle the curved black scanner with trigger and the yellow box for tea separately, ensuring the curved black scanner with trigger scans the yellow box for tea.",
+        "unseen": "Grab the compact barcode scanner, take the decorative golden tea box, and scan the decorative golden tea box using the compact barcode scanner."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100206,
+      "instructions": {
+        "seen": "Use one arm for the scanner with ergonomic grip design and the other for the beige-edged green tea box, then scan the beige-edged green tea box with the scanner with ergonomic grip design",
+        "unseen": "Grab the barcode scanner in one hand and the rectangular green box for tea in the other, then scan the rectangular green box for tea with the barcode scanner."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100208,
+      "instructions": {
+        "seen": "Hold the lightweight handheld barcode scanner, pick the red cardboard tea-box, and scan the red cardboard tea-box using the lightweight handheld barcode scanner",
+        "unseen": "Lift the barcode scanner in one hand and grab the red tea-box with the other, then scan it."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100210,
+      "instructions": {
+        "seen": "Hold the hand scanner with blue lens area, grab the light beige tea-box, then scan the light beige tea-box using the hand scanner with blue lens area.",
+        "unseen": "Grab the small scanner fits in hand, then pick up the tea-box with small handle, and use the small scanner fits in hand to scan the tea-box with small handle."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100214,
+      "instructions": {
+        "seen": "Take the handheld scanner using the left arm, pick the smooth tea-box using the right arm, and scan the smooth tea-box with the handheld scanner.",
+        "unseen": "Grab the compact barcode scanner with one arm, take the tea-box with smooth glossy finish with the other, then scan the tea-box with smooth glossy finish using the compact barcode scanner"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100215,
+      "instructions": {
+        "seen": "Using the left arm, pick the barcode scanner, then use the right arm to grab the palm-sized tea container and scan it.",
+        "unseen": "Grab the handheld scanner with blue activation trigger, then pick up the compact tea box, and use the handheld scanner with blue activation trigger to scan the compact tea box."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100216,
+      "instructions": {
+        "seen": "Grab the black scanner with one arm, the plastic tea-box with the other, and use the black scanner to scan.",
+        "unseen": "Pick the compact black barcode scanner, grab the glossy tea-box, and scan the glossy tea-box with the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100220,
+      "instructions": {
+        "seen": "Hold the smooth plastic barcode scanner and the rectangular box for tea with different arms, then scan the rectangular box for tea using the smooth plastic barcode scanner.",
+        "unseen": "Pick the handheld scanner, grab the red tea-box, and scan the red tea-box with the handheld scanner."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100231,
+      "instructions": {
+        "seen": "Pick the compact beige box for tea, grab the smooth plastic barcode scanner, and use the scanner to scan the object.",
+        "unseen": "Take the barcode scanner, pick the cube tea box with shiny embossed patterns, and use the scanner to perform the scan."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100232,
+      "instructions": {
+        "seen": "Pick the rectangle tea-box, grab the black scanner, and use the scanner to scan the object.",
+        "unseen": "Grab the handheld scanner with blue activation trigger with one arm, take the black tea-box with golden details with the other, then scan the black tea-box with golden details using the handheld scanner with blue activation trigger"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100239,
+      "instructions": {
+        "seen": "the left arm picks the tea box with beige edges, the right arm grabs the scanner with pointed bottom tip, and scans the tea box with beige edges with the scanner with pointed bottom tip.",
+        "unseen": "Take the compact barcode scanner, pick the rectangular green box for tea, and use the scanner to perform the scan."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100240,
+      "instructions": {
+        "seen": "the right arm picks up the scanner with curved handle, the left arm holds the rectangular box for tea, and you scan the rectangular box for tea with the scanner with curved handle.",
+        "unseen": "Pick the compact barcode scanner, grab the medium tea-box for gatherings, and scan it with the compact barcode scanner."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100241,
+      "instructions": {
+        "seen": "Use the right arm to pick the scanner with trigger on handle, the left arm to grab the black tea-box, and scan the black tea-box using the scanner with trigger on handle.",
+        "unseen": "Take the compact black barcode scanner, pick the turquoise and black tea-box, and use the scanner to perform the scan."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100244,
+      "instructions": {
+        "seen": "Pick the black scanner with gray textured tip with the right arm, grab the yellow box for tea with the left arm, and scan the yellow box for tea.",
+        "unseen": "Pick the scanner for barcode scanning, grab the small tea box, and scan the small tea box with the scanner for barcode scanning."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100247,
+      "instructions": {
+        "seen": "Pick the gold accented tea-box, grab the scanner with gray and black design, and use the scanner to scan the object.",
+        "unseen": "Pick up the scanner with wide top section, then pick the turquoise and black tea-box, and scan the turquoise and black tea-box using the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100253,
+      "instructions": {
+        "seen": "Pick the black plastic scanner with blue trim with the left arm, grab the light yellow tea box with the right arm, and scan the light yellow tea box.",
+        "unseen": "Pick up the small scanner fits in hand, hold the decorative golden tea box, and scan it with the small scanner fits in hand"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100256,
+      "instructions": {
+        "seen": "Pick the yellow tea box, grab the smooth plastic barcode scanner, and use the scanner to scan the object.",
+        "unseen": "Lift the compact black barcode scanner in one hand and grab the small tea box with the other, then scan it."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100257,
+      "instructions": {
+        "seen": "Use one arm to grab the scanner with gray and black design, the other to hold the cube tea box with embossed designs, and scan it.",
+        "unseen": "Grab the scanner for barcode scanning in one hand and the light beige cube in the other, then scan the light beige cube with the scanner for barcode scanning."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100258,
+      "instructions": {
+        "seen": "Take the compact black scanner for easy grip in the right arm, pick the small cuboid tea box in the left arm, and scan the small cuboid tea box using the compact black scanner for easy grip.",
+        "unseen": "Pick the handheld scanner with blue activation trigger, grab the small tea box, and scan the small tea box with the handheld scanner with blue activation trigger."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100260,
+      "instructions": {
+        "seen": "Pick the yellow tea box, grab the scanner with flat reading surface, and use the scanner to scan the object.",
+        "unseen": "Pick the barcode scanner, grab the tea box with green leaves, and scan the tea box with green leaves with the barcode scanner."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100261,
+      "instructions": {
+        "seen": "the right arm grabs the barcode scanner with flat top, the left arm picks the black tea-box, and the barcode scanner with flat top scans the black tea-box.",
+        "unseen": "Pick the handheld scanner, grab the small tea-box, and scan the small tea-box with the handheld scanner."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100266,
+      "instructions": {
+        "seen": "Pick the gold accented tea-box, grab the black plastic scanner with blue trim, and use the black plastic scanner with blue trim to scan the object.",
+        "unseen": "Grab the black scanner with ergonomic handle, take the turquoise and black tea-box, and scan the turquoise and black tea-box using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100272,
+      "instructions": {
+        "seen": "Take the curved black scanner with trigger, hold the small box with golden patterns, and use the curved black scanner with trigger to scan it",
+        "unseen": "Pick up the scanner with wide top section, hold the beige box with golden decoration, and scan it with the scanner with wide top section"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100273,
+      "instructions": {
+        "seen": "Take the smooth plastic barcode scanner in one hand, the cube tea box with gold designs in the other, and perform the scan.",
+        "unseen": "Pick up the compact black barcode scanner, then pick the cube tea box with shiny embossed patterns, and scan the cube tea box with shiny embossed patterns using the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100281,
+      "instructions": {
+        "seen": "Take the L-shaped scanner for barcode reading in the right arm, pick the printed tea box with lid in the left arm, and scan the printed tea box with lid using the L-shaped scanner for barcode reading.",
+        "unseen": "Pick the small scanner fits in hand, grab the rectangular green box for tea, and scan it with the small scanner fits in hand."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100283,
+      "instructions": {
+        "seen": "Use one arm to grab the scanner with gray and black design, the other to pick the golden tea box, and scan the golden tea box with the scanner with gray and black design",
+        "unseen": "Grab the compact barcode scanner, then pick up the tea box with green leaves, and use the compact barcode scanner to scan the tea box with green leaves."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100288,
+      "instructions": {
+        "seen": "Pick the scanner with gray accents, grab the tea-box, and scan it with the scanner with gray accents.",
+        "unseen": "Pick the compact black barcode scanner, grab the small tea-box, and scan it with the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100290,
+      "instructions": {
+        "seen": "Take the matte black scanner, grab the tea box, and scan the tea box using the matte black scanner",
+        "unseen": "Pick up the compact barcode scanner, hold the light beige cube, and scan it with the compact barcode scanner"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100293,
+      "instructions": {
+        "seen": "Using one hand for the scanner with flat reading surface and the other for the tea-box with floral design, complete the scan.",
+        "unseen": "Grab the handheld scanner, take the black tea-box with golden details, and scan the black tea-box with golden details using the handheld scanner."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100298,
+      "instructions": {
+        "seen": "With the left arm, pick the scanner with ergonomic grip design, then grab the red cardboard tea-box with the right arm, and scan the red cardboard tea-box.",
+        "unseen": "Grab the handheld scanner with one arm, take the medium tea-box for gatherings with the other, then scan the medium tea-box for gatherings using the handheld scanner"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100303,
+      "instructions": {
+        "seen": "the right arm holds the yellow and black code scanner, the left arm grabs the rectangular tea-box, and scans the rectangular tea-box with the yellow and black code scanner.",
+        "unseen": "Pick up the yellow and black scanner, hold the red tea-box, and scan it with the yellow and black scanner"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100305,
+      "instructions": {
+        "seen": "Pick the handheld scanner, grab the smooth tea-box, and scan the smooth tea-box with the handheld scanner.",
+        "unseen": "Pick up the black scanner with ergonomic handle, then pick the glossy tea-box, and scan the glossy tea-box using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100311,
+      "instructions": {
+        "seen": "Take hold of the scanner for reading barcodes using the left arm, grab the light beige box for tea using the right arm, and scan it.",
+        "unseen": "Pick the compact black barcode scanner, grab the glossy tea-box, and scan it with the compact black barcode scanner."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100312,
+      "instructions": {
+        "seen": "Hold the smooth cube with golden leaf designs with one hand, grab the scanner with pointed bottom tip with the other, and scan the smooth cube with golden leaf designs.",
+        "unseen": "Pick the scanner with wide top section, grab the beige box with golden decoration, and scan it with the scanner with wide top section."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100317,
+      "instructions": {
+        "seen": "Use one arm for the compact black scanner for easy grip and the other for the printed tea-box, then scan the printed tea-box with the compact black scanner for easy grip",
+        "unseen": "Pick up the black scanner with ergonomic handle, then pick the black tea-box with golden details, and scan the black tea-box with golden details using the black scanner with ergonomic handle."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100329,
+      "instructions": {
+        "seen": "Using the right arm, pick the scanner with textured grip, then use the left arm to grab the square-shaped tea-box and scan it.",
+        "unseen": "Pick up the trigger scanner, hold the tea-box with small handle, and scan it with the trigger scanner"
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100330,
+      "instructions": {
+        "seen": "the left arm picks up the hand scanner with blue lens area, the right arm holds the small cuboid tea box, and you scan the small cuboid tea box with the hand scanner with blue lens area.",
+        "unseen": "Pick up the small scanner fits in hand, hold the tea box with green leaves, and scan it with the small scanner fits in hand"
+      }
+    }
+  ]
+}

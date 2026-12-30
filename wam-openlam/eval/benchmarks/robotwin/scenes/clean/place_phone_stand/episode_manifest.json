@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_phone_stand",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Put the phone with smooth back panel atop the angled green phone support.",
+        "unseen": "Set the handheld phone with silver frame on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Move the phone with buttons and screen onto the green plastic holder.",
+        "unseen": "Set the white-sided phone on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Carry the sleek black phone to the phonestand for holding phones.",
+        "unseen": "Set the palm-sized phone with glossy finish on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Carry the palm-sized phone to the phonestand with slot.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Move the glass and metal smartphone onto the compact adjustable phone holder.",
+        "unseen": "Set the smartphone with black display on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Put the thin phone with smooth texture atop the phonestand with smooth texture.",
+        "unseen": "Set the palm-sized phone with glossy finish on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Move the thin metallic phone onto the curved phonestand with phone slot.",
+        "unseen": "Set the palm-sized phone with glossy finish on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Put the sleek black phone atop the phonestand with slot.",
+        "unseen": "Set the phone with shiny black back on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Carry the phone with smooth back panel to the light brown phonestand.",
+        "unseen": "Set the handheld phone with silver frame on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Take the black phone to the compact adjustable phone holder.",
+        "unseen": "Set the phone with flat black screen on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Put the phone with buttons and screen atop the phonestand with smooth texture.",
+        "unseen": "Set the white-sided phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Take the compact rectangular phone to the green phone rack.",
+        "unseen": "Set the phone with shiny black back on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Carry the sleek phone to the compact plastic phonestand.",
+        "unseen": "Set the handheld phone with silver frame on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Put the palm-sized phone atop the angled green phone support.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Carry the phone with smooth back panel to the angled holder for phones.",
+        "unseen": "Set the handheld phone with silver frame on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Lift the phone with smooth glass front onto the curved phonestand with phone slot.",
+        "unseen": "Set the modern phone on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Carry the black phone to the phonestand with smooth texture.",
+        "unseen": "Set the phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Move the metallic phone with glass screen front onto the phonestand with curved edges.",
+        "unseen": "Set the modern phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Carry the black phone to the phonestand with smooth texture.",
+        "unseen": "Set the palm-sized phone with glossy finish on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Carry the compact phone with flat design to the green plastic holder.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Move the metal and glass black phone onto the compact adjustable phone holder.",
+        "unseen": "Set the phone with rounded edges on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Lift the phone with metallic body onto the angled green phone support.",
+        "unseen": "Set the handheld phone with silver frame on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Move the rectangular phone onto the angled green phone support.",
+        "unseen": "Set the modern phone on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Put the glass-front black phone atop the metal adjustable phone clamp.",
+        "unseen": "Set the palm-sized phone with glossy finish on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Move the metallic phone with glass screen front onto the compact plastic phonestand.",
+        "unseen": "Set the handheld phone with silver frame on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Lift the phone with screen and side buttons onto the phonestand with slot.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Put the palm-sized phone atop the phonestand with smooth texture.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Put the silver phone with black screen atop the compact phonestand.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Take the compact phone with flat design to the phonestand with green hooks.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Carry the black phone to the phonestand with green hooks.",
+        "unseen": "Set the phone with shiny black back on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Put the black phone atop the light brown phonestand.",
+        "unseen": "Set the phone with shiny black back on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Take the metallic phone with glass screen front to the small plastic phonestand.",
+        "unseen": "Set the handheld phone with silver frame on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Lift the metal and glass black phone onto the light brown phone holder.",
+        "unseen": "Set the phone with shiny black back on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Lift the glass and metal smartphone onto the phonestand with slot.",
+        "unseen": "Set the rectangular phone with curved edges on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Take the glass-faced phone to the dark green holder with clamp.",
+        "unseen": "Set the white-sided phone on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Carry the rectangular glossy black phone to the phonestand with green hooks.",
+        "unseen": "Set the phone with shiny black back on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Put the smooth-screen phone atop the green plastic holder.",
+        "unseen": "Set the rectangular phone on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Lift the phone with touchscreen onto the metal adjustable phone clamp.",
+        "unseen": "Set the rectangular phone on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Move the thin phone with smooth texture onto the metal adjustable phone clamp.",
+        "unseen": "Set the palm-sized phone with glossy finish on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Put the silver phone atop the green phone rack.",
+        "unseen": "Set the handheld phone with silver frame on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Lift the compact rectangular phone onto the green plastic holder.",
+        "unseen": "Set the palm-sized phone with glossy finish on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Carry the thin phone with smooth texture to the phonestand with smooth texture.",
+        "unseen": "Set the phone with rounded edges on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Move the black and white phone onto the compact adjustable phone holder.",
+        "unseen": "Set the white-sided phone on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Lift the compact rectangular phone onto the small plastic phonestand.",
+        "unseen": "Set the palm-sized phone with glossy finish on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Put the metallic phone with glass screen front atop the phone holder with cutout underneath.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Carry the compact rectangular phone to the flat base phonestand.",
+        "unseen": "Set the phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Take the phone featuring glass and silver frame to the angled green phone support.",
+        "unseen": "Set the phone with flat black screen on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Take the phone featuring glass and silver frame to the phonestand with smooth texture.",
+        "unseen": "Set the phone with flat black screen on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Lift the silver phone onto the smooth brown phone holder.",
+        "unseen": "Set the modern phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Move the phone with smooth back panel onto the smooth brown phone holder.",
+        "unseen": "Set the modern phone on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Take the glass and metal smartphone to the phonestand with curved edges.",
+        "unseen": "Set the rectangular phone with curved edges on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Take the phone featuring glass and silver frame to the dark green holder with clamp.",
+        "unseen": "Set the phone with flat black screen on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Put the rectangular glossy black phone atop the phone holder with cutout underneath.",
+        "unseen": "Set the phone with rounded edges on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Take the black shiny rectangle phone to the small green and silver stand.",
+        "unseen": "Set the phone with shiny black back on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Lift the palm-sized black and white phone onto the angled green phone support.",
+        "unseen": "Set the phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Take the glass-faced phone to the smooth brown phone holder.",
+        "unseen": "Set the rectangular phone on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Move the black front phone with silver sides onto the angled holder for phones.",
+        "unseen": "Set the phone with flat black screen on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Put the rectangular phone atop the metal adjustable phone clamp.",
+        "unseen": "Set the handheld phone with silver frame on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Move the rectangular phone onto the compact phonestand.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Put the black and white phone atop the compact phonestand.",
+        "unseen": "Set the phone with rounded edges on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Put the phone with smooth back panel atop the phonestand with curved edges.",
+        "unseen": "Set the handheld phone with silver frame on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Lift the thin metallic phone onto the smooth brown phone holder.",
+        "unseen": "Set the palm-sized phone with glossy finish on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Lift the compact phone onto the angled holder for phones.",
+        "unseen": "Set the rectangular phone on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Carry the black phone to the small plastic phonestand.",
+        "unseen": "Set the smartphone with black display on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Take the black shiny rectangle phone to the compact phonestand.",
+        "unseen": "Set the phone with shiny black back on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Move the phone with smooth glass front onto the phonestand for holding phones.",
+        "unseen": "Set the handheld phone with silver frame on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Move the glass and metal smartphone onto the angled holder for phones.",
+        "unseen": "Set the rectangular phone with curved edges on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Lift the compact phone with flat design onto the phonestand with curved edges.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Lift the phone with smooth glossy screen onto the light brown phonestand.",
+        "unseen": "Set the rectangular phone with curved edges on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Lift the flat phone onto the curved phonestand with phone slot.",
+        "unseen": "Set the white-sided phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Put the phone with screen and side buttons atop the phonestand with smooth texture.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Put the phone with metallic body atop the phonestand with smooth texture.",
+        "unseen": "Set the modern phone on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Carry the rectangular phone to the phonestand with green hooks.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Move the compact phone with shiny texture onto the angled holder for phones.",
+        "unseen": "Set the smartphone with black display on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Lift the compact rectangular phone onto the phone holder with cutout underneath.",
+        "unseen": "Set the phone with shiny black back on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Lift the rectangular phone with rounded corners onto the green plastic holder.",
+        "unseen": "Set the rectangular phone with curved edges on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Lift the lightweight phone onto the light brown phone holder.",
+        "unseen": "Set the rectangular phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Lift the phone with screen and side buttons onto the phonestand with silver bar.",
+        "unseen": "Set the modern phone on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Take the silver phone to the light brown phone holder.",
+        "unseen": "Set the modern phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Put the thin phone with smooth texture atop the phonestand with slot.",
+        "unseen": "Set the phone with shiny black back on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Carry the phone with screen and side buttons to the phonestand with smooth texture.",
+        "unseen": "Set the modern phone on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Carry the rectangular phone to the phonestand for holding phones.",
+        "unseen": "Set the modern phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Lift the phone with glass front and back onto the phonestand with curved edges.",
+        "unseen": "Set the palm-sized phone with glossy finish on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Carry the silver phone with black screen to the light brown phonestand.",
+        "unseen": "Set the rectangular silver phone with rounded edges on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Lift the smooth black phone onto the metal adjustable phone clamp.",
+        "unseen": "Set the phone with rounded edges on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Take the phone with touchscreen to the light brown phonestand.",
+        "unseen": "Set the white-sided phone on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Lift the sleek rectangular phone onto the green plastic holder.",
+        "unseen": "Set the rectangular phone on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Carry the phone with metallic body to the metal adjustable phone clamp.",
+        "unseen": "Set the handheld phone with silver frame on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Move the phone with digital display onto the phonestand with slot.",
+        "unseen": "Set the phone with rounded edges on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Take the black and white phone to the green phone rack.",
+        "unseen": "Set the white-sided phone on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Put the sleek black phone atop the phonestand with green hooks.",
+        "unseen": "Set the palm-sized phone with glossy finish on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Take the rectangular phone to the phone holder with cutout underneath.",
+        "unseen": "Set the modern phone on the angled brown phonestand."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Carry the compact phone to the phonestand with smooth texture.",
+        "unseen": "Set the white-sided phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Lift the sleek phone onto the phonestand with smooth texture.",
+        "unseen": "Set the modern phone on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Move the black phone onto the small plastic phonestand.",
+        "unseen": "Set the phone with shiny black back on the L-shaped smooth brown phonestand."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Move the sleek phone onto the light brown phonestand.",
+        "unseen": "Set the modern phone on the brown angled plastic phonestand."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Carry the phone with buttons and screen to the metal adjustable phone clamp.",
+        "unseen": "Set the rectangular phone on the silver arm phonestand."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Lift the metallic phone with glass screen front onto the phonestand with smooth texture.",
+        "unseen": "Set the modern phone on the adjustable phone holder."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Carry the compact phone with shiny texture to the green plastic holder.",
+        "unseen": "Set the smartphone with black display on the dark green phonestand."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Carry the compact phone to the compact adjustable phone holder.",
+        "unseen": "Set the phone with rounded edges on the silver arm phonestand."
+      }
+    }
+  ]
+}

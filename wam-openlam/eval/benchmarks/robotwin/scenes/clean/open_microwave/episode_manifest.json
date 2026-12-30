@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "open_microwave",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Pull the microwave with textured top panel's handle to open it.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Open the medium microwave by pulling its handle.",
+        "unseen": "Grab the medium gray microwave with top vents's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Open the dark gray slanted microwave box by pulling its door with the left arm.",
+        "unseen": "Move the left arm and open the medium-sized microwave with angled walls."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Grasp the gray microwave with two control knobs's handle and pull to open.",
+        "unseen": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Use the left arm to pull the microwave with textured top panel open.",
+        "unseen": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Handle the medium microwave with slanted sides and open it with the left arm.",
+        "unseen": "Pull the dark gray microwave open with the left arm."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Use the left arm to grab and open the microwave.",
+        "unseen": "Use the left arm to open the gray and yellow rectangular microwave."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Pull the the microwave with glass top's handle using the left arm.",
+        "unseen": "Move the left arm and open the dark gray microwave."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Access the inside by opening the countertop microwave.",
+        "unseen": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Engage the microwave with knobs using the left arm to open.",
+        "unseen": "Locate the gray and yellow rectangular microwave and open it using the left arm."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Engage the microwave with knobs's handle and open it.",
+        "unseen": "Use the left arm to pull the handle of the medium-sized rectangular microwave with textured top."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Use the left arm to pull the gray and yellow microwave with rounded edges open.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Grab the handle and open the yellow-sided microwave with the left arm.",
+        "unseen": "Open the medium-sized rectangular microwave with textured top using the left arm."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Open the gray microwave using the left arm.",
+        "unseen": "Grab the medium gray microwave with top vents's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Pull the handle to open the gray and yellow microwave with rounded edges.",
+        "unseen": "Open the medium gray microwave with top vents by pulling its door handle."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Pull and open the microwave with patterned top and knobs.",
+        "unseen": "Use the left arm to open the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Open the yellow-panel microwave with smooth sides by pulling its handle.",
+        "unseen": "Open the medium-sized rectangular microwave with textured top by pulling its door handle."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Open the microwave with patterned top and knobs by pulling with the left arm.",
+        "unseen": "Grab the medium gray microwave with top vents's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Use the left arm to grab and open the dark gray kitchen microwave.",
+        "unseen": "Grab the medium-sized microwave with angled walls's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Pull and open the microwave with glossy dark gray finish.",
+        "unseen": "Grab the medium-sized microwave with angled walls's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Open the gray microwave by grasping its handle.",
+        "unseen": "Open the medium-sized rectangular microwave with textured top using the left arm."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Handle the gray and yellow microwave with rounded edges and open it with the left arm.",
+        "unseen": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Use the left arm to engage the microwave with patterned top and knobs's opening mechanism.",
+        "unseen": "Locate the medium gray microwave with top vents and open it using the left arm."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Pull to open the countertop microwave.",
+        "unseen": "Use the left arm to pull the handle of the gray and yellow rectangular microwave."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Grab the handle and open the countertop microwave with the left arm.",
+        "unseen": "Open the gray and yellow rectangular microwave by pulling its door handle."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Open the microwave by grasping its handle.",
+        "unseen": "Move the left arm and open the kitchen microwave with slanted shape."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Use the left arm to grab and open the yellow-panel microwave with smooth sides.",
+        "unseen": "Open the gray and yellow rectangular microwave using the left arm."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Use the left arm to pull open the door of the microwave with glass top.",
+        "unseen": "Pull the kitchen microwave with slanted shape open with the left arm."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Get the yellow-sided microwave open.",
+        "unseen": "Use the left arm to open the gray and yellow rectangular microwave."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Activate the door to open the microwave for heating food.",
+        "unseen": "Use the left arm to open the kitchen microwave with slanted shape."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Open the microwave with patterned top and knobs by pulling its handle.",
+        "unseen": "Open the medium gray microwave with top vents using the left arm."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Pull the door of the medium microwave with slanted sides to open it.",
+        "unseen": "Move the left arm and open the kitchen microwave with slanted shape."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Engage the microwave with smooth surface using the left arm to open.",
+        "unseen": "Open the dark gray microwave using the left arm."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Pull the handle to open the microwave with patterned top and knobs.",
+        "unseen": "Grab the gray and yellow rectangular microwave's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Grasp the gray appliance with transparent glass top's handle and pull to open.",
+        "unseen": "Move the left arm and open the dark gray microwave."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Open the gray and glass microwave for cooking using the left arm.",
+        "unseen": "Use the left arm to pull the handle of the dark gray microwave."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Open the microwave with patterned top and knobs by pulling with the left arm.",
+        "unseen": "Open the medium gray microwave with top vents using the left arm."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Open the rectangular microwave with clear glass panel by pulling on its handle.",
+        "unseen": "Locate the kitchen microwave with slanted shape and open it using the left arm."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Grab the handle and open the microwave with patterned top and knobs with the left arm.",
+        "unseen": "Locate the gray and yellow rectangular microwave and open it using the left arm."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Open the medium microwave using the left arm.",
+        "unseen": "Locate the medium gray microwave with top vents and open it using the left arm."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Open the yellow-sided microwave by pulling with the left arm.",
+        "unseen": "Open the medium gray microwave with top vents using the left arm."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Grab the handle and open the dark gray slanted microwave box.",
+        "unseen": "Open the dark gray microwave using the left arm."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Get the medium microwave with slanted sides open.",
+        "unseen": "Open the dark gray microwave using the left arm."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Pull the the microwave with glass top's handle using the left arm.",
+        "unseen": "Use the left arm to open the dark gray microwave."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use the left arm to engage the yellow-panel microwave with smooth sides's opening mechanism.",
+        "unseen": "Use the left arm to pull the handle of the medium-sized rectangular microwave with textured top."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Pull open the door of the rectangular microwave using the left arm.",
+        "unseen": "Grab the medium gray microwave with top vents's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Open the rectangular microwave by pulling its door with the left arm.",
+        "unseen": "Move the left arm and open the gray and yellow rectangular microwave."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Use the left arm to engage the gray and yellow microwave with rounded edges's opening mechanism.",
+        "unseen": "Use the left arm to open the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Grab the handle and open the microwave for heating food.",
+        "unseen": "Use the left arm to open the dark gray microwave."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Handle the gray and yellow microwave with rounded edges and open it with the left arm.",
+        "unseen": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Pull the handle to open the microwave with knobs.",
+        "unseen": "Pull the gray and yellow rectangular microwave open with the left arm."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Grip the rectangular microwave with clear glass panel's handle and pull it open.",
+        "unseen": "Pull the dark gray microwave open with the left arm."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Grab the handle and open the microwave with knobs.",
+        "unseen": "Move the left arm and open the medium-sized rectangular microwave with textured top."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Pull and open the microwave with knobs.",
+        "unseen": "Locate the gray and yellow rectangular microwave and open it using the left arm."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Utilize the left arm to pull the gray microwave open.",
+        "unseen": "Open the medium gray microwave with top vents by pulling its door handle."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Pull the handle of the gray microwave with two control knobs to open it.",
+        "unseen": "Pull the medium gray microwave with top vents open with the left arm."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Use the left arm to engage the dark gray kitchen microwave's opening mechanism.",
+        "unseen": "Open the dark gray microwave using the left arm."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Grab the handle and open the dark gray slanted microwave box.",
+        "unseen": "Use the left arm to open the dark gray microwave."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Grab the handle and open the dark gray kitchen microwave.",
+        "unseen": "Pull the kitchen microwave with slanted shape open with the left arm."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Grab the handle and open the microwave with glass top.",
+        "unseen": "Use the left arm to pull the handle of the dark gray microwave."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Utilize the left arm to pull the gray and yellow microwave with rounded edges open.",
+        "unseen": "Locate the medium-sized rectangular microwave with textured top and open it using the left arm."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Pull the handle of the dark gray slanted microwave box to open it.",
+        "unseen": "Open the kitchen microwave with slanted shape by pulling its door handle."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Grip the medium microwave's handle and pull it open.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Pull the handle of the rectangular microwave to open it.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Pull the door to open the medium microwave.",
+        "unseen": "Move the left arm and open the gray and yellow rectangular microwave."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Access the inside by opening the yellow-panel microwave with smooth sides.",
+        "unseen": "Open the medium gray microwave with top vents by pulling its door handle."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Use the left arm to engage the medium microwave with slanted sides's opening mechanism.",
+        "unseen": "Grab the medium-sized microwave with angled walls's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Open the microwave with smooth surface by pulling its handle.",
+        "unseen": "Pull the kitchen microwave with slanted shape open with the left arm."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Pull the door to open the microwave with patterned top and knobs.",
+        "unseen": "Locate the gray and yellow rectangular microwave and open it using the left arm."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Engage the microwave with knobs using the left arm to open.",
+        "unseen": "Open the medium gray microwave with top vents using the left arm."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Open the yellow-panel microwave with smooth sides by pulling its handle.",
+        "unseen": "Open the gray and yellow rectangular microwave using the left arm."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Grip the gray microwave's handle and pull it open.",
+        "unseen": "Grab the gray and yellow rectangular microwave's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Use the handle to open the microwave with patterned top and knobs.",
+        "unseen": "Move the left arm and open the gray and yellow rectangular microwave."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Pull the door of the rectangular microwave to open it.",
+        "unseen": "Open the medium gray microwave with top vents using the left arm."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100144,
+      "instructions": {
+        "seen": "Access the inside by opening the rectangular microwave.",
+        "unseen": "Open the gray and yellow rectangular microwave by pulling its door handle."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Use the left arm to pull open the door of the microwave.",
+        "unseen": "Locate the medium-sized rectangular microwave with textured top and open it using the left arm."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Use the left arm to engage the microwave with textured top panel's opening mechanism.",
+        "unseen": "Use the left arm to pull the handle of the medium-sized rectangular microwave with textured top."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100151,
+      "instructions": {
+        "seen": "Pull the handle to open the medium microwave with slanted sides.",
+        "unseen": "Grab the dark gray microwave's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100156,
+      "instructions": {
+        "seen": "Get the gray microwave with two control knobs open.",
+        "unseen": "Pull the gray and yellow rectangular microwave open with the left arm."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100159,
+      "instructions": {
+        "seen": "Pull the handle to open the rectangular gray microwave.",
+        "unseen": "Locate the dark gray microwave and open it using the left arm."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100160,
+      "instructions": {
+        "seen": "Grab and pull the gray microwave using the left arm.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100161,
+      "instructions": {
+        "seen": "Use the left arm to pull open the door of the microwave with knobs.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100162,
+      "instructions": {
+        "seen": "Grab the handle and open the gray and yellow microwave with rounded edges with the left arm.",
+        "unseen": "Open the gray and yellow rectangular microwave using the left arm."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100164,
+      "instructions": {
+        "seen": "Use the left arm to grab and open the rectangular gray microwave.",
+        "unseen": "Use the left arm to open the kitchen microwave with slanted shape."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100165,
+      "instructions": {
+        "seen": "Handle the gray and glass microwave for cooking and open it with the left arm.",
+        "unseen": "Use the left arm to pull the handle of the medium-sized microwave with angled walls."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100166,
+      "instructions": {
+        "seen": "Grab and pull the microwave with glass top using the left arm.",
+        "unseen": "Use the left arm to pull the handle of the medium-sized microwave with angled walls."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100168,
+      "instructions": {
+        "seen": "Use the left arm to grab and pull the gray microwave with two control knobs.",
+        "unseen": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100169,
+      "instructions": {
+        "seen": "Grab the handle and open the gray and yellow microwave with rounded edges with the left arm.",
+        "unseen": "Pull the gray and yellow rectangular microwave open with the left arm."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100170,
+      "instructions": {
+        "seen": "Open the countertop microwave by pulling its handle.",
+        "unseen": "Open the gray and yellow rectangular microwave using the left arm."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100173,
+      "instructions": {
+        "seen": "Open the gray microwave using the left arm.",
+        "unseen": "Open the medium gray microwave with top vents by pulling its door handle."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100180,
+      "instructions": {
+        "seen": "Pull the door of the microwave with patterned top and knobs to open it.",
+        "unseen": "Use the left arm to open the medium-sized rectangular microwave with textured top."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100181,
+      "instructions": {
+        "seen": "Open the rectangular gray microwave by grasping its handle.",
+        "unseen": "Open the medium-sized microwave with angled walls using the left arm."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100182,
+      "instructions": {
+        "seen": "Use the left arm to pull open the door of the countertop microwave.",
+        "unseen": "Move the left arm and open the medium-sized rectangular microwave with textured top."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100183,
+      "instructions": {
+        "seen": "Use the left arm to grab and open the gray and yellow microwave with rounded edges.",
+        "unseen": "Open the medium-sized rectangular microwave with textured top using the left arm."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100184,
+      "instructions": {
+        "seen": "Access the inside by opening the microwave with patterned top and knobs.",
+        "unseen": "Pull the medium-sized rectangular microwave with textured top open with the left arm."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100186,
+      "instructions": {
+        "seen": "Use the left arm to pull the rectangular microwave open.",
+        "unseen": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100187,
+      "instructions": {
+        "seen": "Pull the door of the gray microwave to open it.",
+        "unseen": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100188,
+      "instructions": {
+        "seen": "Pull the door to open the medium microwave.",
+        "unseen": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100189,
+      "instructions": {
+        "seen": "Activate the door to open the microwave for heating food.",
+        "unseen": "Open the dark gray microwave using the left arm."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100190,
+      "instructions": {
+        "seen": "Access the inside by opening the countertop microwave.",
+        "unseen": "Grab the medium gray microwave with top vents's handle and pull to open it."
+      }
+    }
+  ]
+}

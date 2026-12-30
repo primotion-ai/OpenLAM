@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "stack_bowls_three",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Place the first the rounded bowl with light blue color down, then stack the next two above it.",
+        "unseen": "Grab the first the light blue bowl with darkened rim and stack the others on top."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Place the bowls the medium-sized bowl for holding food in a stacking order.",
+        "unseen": "Stack the smooth bowl with glossy finish together one by one."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Align and stack the the medium-sized bowl for holding food step by step using arms.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Sequentially stack the glazed bowl with curved sides using arms to align them.",
+        "unseen": "Start stacking the light blue bowl with darkened rim from the bottom to the top."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Pick each the ceramic bowl and stack them in order one on top of another.",
+        "unseen": "Grab the first the smooth bowl with glossy finish and stack the others on top."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Position the first the medium-sized bowl for holding food, and sequentially add the two above it.",
+        "unseen": "Start stacking the light blue bowl with darkened rim from the bottom to the top."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Lift each the small bowl with brown edge and stack it over the previous one.",
+        "unseen": "Position one the light blue bowl with darkened rim and stack two others on it."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Pick up the blue bowl and stack them from biggest to smallest.",
+        "unseen": "Stack the three the smooth bowl with glossy finish one above the other."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Grab the bowl with brown outer rim, stack from largest at the base to the smallest.",
+        "unseen": "Position one the small smooth brown-rimmed bowl and stack two others on it."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Grab a the bowl with brown outer rim, set it down, and stack the rest on it.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Stack the the blue bowl sequentially using your arms.",
+        "unseen": "Stack the small smooth brown-rimmed bowl by placing smallest on top."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Stack the blue bowl, starting with the largest bowl at the bottom.",
+        "unseen": "Stack the first the smooth bowl with glossy finish, then the second, then the third."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Place the first the ceramic bowl, then align the others on top using the arm.",
+        "unseen": "Grab the smooth bowl with glossy finish, stack them one by one."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Pick up the blue bowl with slightly rounded base and stack them from biggest to smallest.",
+        "unseen": "Stack the smooth bowl with glossy finish together one by one."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Arrange all three the glazed bowl with curved sides into a vertical stack.",
+        "unseen": "Grab the first the light blue bowl with darkened rim and stack the others on top."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Use the arm to stack the the bowl with brown outer rim one by one.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Arrange the ceramic bowl with earthy brown trim one on top of another.",
+        "unseen": "Stack the three the smooth bowl with glossy finish one above the other."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Place the first the curved bowl light blue shade down, then stack the next two above it.",
+        "unseen": "Stack the three the smooth bowl with glossy finish one above the other."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Grab the blue bowl, arrange them vertically.",
+        "unseen": "Pick up the first the light blue bowl with darkened rim and layer the rest above it."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Pick up the dark inside bowl light blue outside and stack them from biggest to smallest.",
+        "unseen": "Grab the first the light blue bowl with darkened rim and stack the others on top."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Pick up each the glazed bowl with curved sides and set them one over another.",
+        "unseen": "Put the smooth bowl with glossy finish in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Lift each the ceramic bowl with earthy brown trim and stack them together neatly.",
+        "unseen": "Stack the smooth bowl with glossy finish together one by one."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Place three the medium-sized bowl for holding food on top of each other.",
+        "unseen": "Stack the light blue bowl with darkened rim by placing smallest on top."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Start with the bottom the ceramic bowl and finish stacking.",
+        "unseen": "Start stacking the light blue bowl with darkened rim from the bottom to the top."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Place one the ceramic bowl down and carefully stack the others above it.",
+        "unseen": "Stack the first the light blue bowl with darkened rim, then the second, then the third."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Carefully stack the small bowl with brown edge piece by piece.",
+        "unseen": "Stack the small smooth brown-rimmed bowl together one by one."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Grab a the blue bowl with slightly rounded base, set it down, and stack the rest on it.",
+        "unseen": "Stack the light blue bowl with darkened rim together one by one."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Align and stack the the medium-sized bowl for holding food step by step using arms.",
+        "unseen": "Stack the small smooth brown-rimmed bowl by placing smallest on top."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Position the first the bowl with brown outer rim, and sequentially add the two above it.",
+        "unseen": "Stack the three the light blue bowl with darkened rim one above the other."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Grab the first the rounded bowl with light blue color, position the second, then add the third.",
+        "unseen": "Put the small smooth brown-rimmed bowl in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Carefully stack the blue bowl with slightly rounded base piece by piece.",
+        "unseen": "Stack the first the light blue bowl with darkened rim, then the second, then the third."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Place the rounded bowl with light blue color in a stack with the largest at the foundation.",
+        "unseen": "Pick up the first the small smooth brown-rimmed bowl and layer the rest above it."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Place three the curved bowl light blue shade on top of each other.",
+        "unseen": "Put the smooth bowl with glossy finish in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Arrange all three the rounded bowl with light blue color into a vertical stack.",
+        "unseen": "Grab the first the light blue bowl with darkened rim and stack the others on top."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Align the second the rounded bowl with light blue color atop the first, then add the third above.",
+        "unseen": "Stack the small smooth brown-rimmed bowl by placing smallest on top."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Stack all the ceramic bowl with earthy brown trim sequentially while handling one at a time.",
+        "unseen": "Stack the three the small smooth brown-rimmed bowl one above the other."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Lift each the dark inside bowl light blue outside and stack it over the previous one.",
+        "unseen": "Stack the smooth bowl with glossy finish together one by one."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Hold the bowl with shiny texture, place them one after another.",
+        "unseen": "Pick up the first the light blue bowl with darkened rim and layer the rest above it."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Take each the medium-sized bowl for holding food and place them one by one on top.",
+        "unseen": "Grab the first the smooth bowl with glossy finish and stack the others on top."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Hold the blue bowl with slightly rounded base, place them one after another.",
+        "unseen": "Pick up the first the small smooth brown-rimmed bowl and layer the rest above it."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Align and stack the the rounded bowl with light blue color step by step using arms.",
+        "unseen": "Stack the small smooth brown-rimmed bowl by placing smallest on top."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Stack all three the glazed bowl with curved sides by placing one on top of another.",
+        "unseen": "Stack the first the smooth bowl with glossy finish, then the second, then the third."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Organize bowls the glazed bowl with curved sides by stacking them in size order.",
+        "unseen": "Grab the first the smooth bowl with glossy finish and stack the others on top."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Align bowls the rounded bowl with light blue color in descending size, forming a stack.",
+        "unseen": "Grab the smooth bowl with glossy finish, stack them one by one."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Take the rounded bowl with light blue color, stack them from bottom to top.",
+        "unseen": "Grab the first the small smooth brown-rimmed bowl and stack the others on top."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Stack the the glazed bowl with curved sides without arms in a vertical sequence.",
+        "unseen": "Stack the first the light blue bowl with darkened rim, then the second, then the third."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Carefully stack the dark inside bowl light blue outside piece by piece.",
+        "unseen": "Position one the light blue bowl with darkened rim and stack two others on it."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Align bowls the curved bowl light blue shade in descending size, forming a stack.",
+        "unseen": "Put the smooth bowl with glossy finish in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Place the first the blue bowl down, then stack the remaining two.",
+        "unseen": "Stack the light blue bowl with darkened rim by placing smallest on top."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Sequentially stack the curved bowl light blue shade using arms to align them.",
+        "unseen": "Grab the small smooth brown-rimmed bowl, stack them one by one."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Use arms to stack each the blue bowl with slightly rounded base carefully.",
+        "unseen": "Grab the first the smooth bowl with glossy finish and stack the others on top."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Stack all three the curved bowl light blue shade by placing one on top of another.",
+        "unseen": "Start stacking the small smooth brown-rimmed bowl from the bottom to the top."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Position the bowl with shiny texture one on top of the other largest to smallest.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Place one the bowl with shiny texture down and carefully stack the others above it.",
+        "unseen": "Grab the light blue bowl with darkened rim, stack them one by one."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Align bowls the bowl with brown outer rim in descending size, forming a stack.",
+        "unseen": "Start stacking the smooth bowl with glossy finish from the bottom to the top."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Arrange all three the blue bowl with slightly rounded base into a vertical stack.",
+        "unseen": "Pick up the first the smooth bowl with glossy finish and layer the rest above it."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Stack all the blue bowl with slightly rounded base sequentially while handling one at a time.",
+        "unseen": "Stack the light blue bowl with darkened rim by placing smallest on top."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Position the first the blue bowl with slightly rounded base, and sequentially add the two above it.",
+        "unseen": "Stack the first the smooth bowl with glossy finish, then the second, then the third."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Use arms to stack each the bowl with brown outer rim carefully.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Carefully stack the bowl with brown outer rim piece by piece.",
+        "unseen": "Grab the first the small smooth brown-rimmed bowl and stack the others on top."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Carefully stack the rounded bowl with light blue color piece by piece.",
+        "unseen": "Put the smooth bowl with glossy finish in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Stack all three the rounded bowl with light blue color by placing one on top of another.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Form a tower with bowls the glazed bowl with curved sides, placing smallest last.",
+        "unseen": "Position one the smooth bowl with glossy finish and stack two others on it."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Start with the first the small bowl with brown edge, adding the next two in sequence.",
+        "unseen": "Stack the three the light blue bowl with darkened rim one above the other."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Position the first the ceramic bowl, and sequentially add the two above it.",
+        "unseen": "Start stacking the small smooth brown-rimmed bowl from the bottom to the top."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Position the first the blue bowl, and sequentially add the two above it.",
+        "unseen": "Stack the light blue bowl with darkened rim by placing smallest on top."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Align bowls the bowl with brown outer rim in descending size, forming a stack.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Place the small bowl with brown edge in a stack with the largest at the foundation.",
+        "unseen": "Put the small smooth brown-rimmed bowl in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Sequentially stack the ceramic bowl using arms to align them.",
+        "unseen": "Grab the smooth bowl with glossy finish, stack them one by one."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Stack the the glazed bowl with curved sides sequentially using your arms.",
+        "unseen": "Stack the first the small smooth brown-rimmed bowl, then the second, then the third."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Pick up each the curved bowl light blue shade and set them one over another.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Start with one the ceramic bowl with earthy brown trim, and stack the other two on top.",
+        "unseen": "Pick up the first the light blue bowl with darkened rim and layer the rest above it."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Arrange the three the bowl with shiny texture by stacking them one over the other.",
+        "unseen": "Stack the three the small smooth brown-rimmed bowl one above the other."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Start with the bottom the ceramic bowl with earthy brown trim and finish stacking.",
+        "unseen": "Start stacking the smooth bowl with glossy finish from the bottom to the top."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Stack the the bowl with brown outer rim without arms in a vertical sequence.",
+        "unseen": "Stack the three the smooth bowl with glossy finish one above the other."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Start with the bottom the blue bowl and finish stacking.",
+        "unseen": "Position one the smooth bowl with glossy finish and stack two others on it."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Align the second the dark inside bowl light blue outside atop the first, then add the third above.",
+        "unseen": "Start stacking the small smooth brown-rimmed bowl from the bottom to the top."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Start with one the curved bowl light blue shade, and stack the other two on top.",
+        "unseen": "Stack the three the light blue bowl with darkened rim one above the other."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Stack the medium-sized bowl for holding food from the base up to the top.",
+        "unseen": "Stack the three the light blue bowl with darkened rim one above the other."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Place the first the blue bowl down, then stack the next two above it.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Start with one the rounded bowl with light blue color, and stack the other two on top.",
+        "unseen": "Stack the light blue bowl with darkened rim by placing smallest on top."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100149,
+      "instructions": {
+        "seen": "Stack the medium-sized bowl for holding food, starting with the largest bowl at the bottom.",
+        "unseen": "Stack the light blue bowl with darkened rim together one by one."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100150,
+      "instructions": {
+        "seen": "Grab the first the small bowl with brown edge, position the second, then add the third.",
+        "unseen": "Pick up the first the smooth bowl with glossy finish and layer the rest above it."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100157,
+      "instructions": {
+        "seen": "Position the dark inside bowl light blue outside one on top of the other largest to smallest.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100161,
+      "instructions": {
+        "seen": "Pick each the bowl with brown outer rim and stack them in order one on top of another.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100164,
+      "instructions": {
+        "seen": "Use arms to stack each the bowl with shiny texture carefully.",
+        "unseen": "Stack the small smooth brown-rimmed bowl by placing smallest on top."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100166,
+      "instructions": {
+        "seen": "Start with the bottom the ceramic bowl and finish stacking.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100167,
+      "instructions": {
+        "seen": "Pick up each the bowl with brown outer rim and set them one over another.",
+        "unseen": "Stack the three the small smooth brown-rimmed bowl one above the other."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100168,
+      "instructions": {
+        "seen": "Align and stack the the medium-sized bowl for holding food step by step using arms.",
+        "unseen": "Pick up the first the smooth bowl with glossy finish and layer the rest above it."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100178,
+      "instructions": {
+        "seen": "Place one the blue bowl with slightly rounded base down and carefully stack the others above it.",
+        "unseen": "Stack the three the smooth bowl with glossy finish one above the other."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100183,
+      "instructions": {
+        "seen": "Hold the blue bowl with slightly rounded base, place them one after another.",
+        "unseen": "Position one the light blue bowl with darkened rim and stack two others on it."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100188,
+      "instructions": {
+        "seen": "Place the bottom the bowl with shiny texture, then add the other two on top.",
+        "unseen": "Put the light blue bowl with darkened rim in a pile, largest to smallest."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100192,
+      "instructions": {
+        "seen": "Use arms to stack each the blue bowl carefully.",
+        "unseen": "Grab the light blue bowl with darkened rim, stack them one by one."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100194,
+      "instructions": {
+        "seen": "Use the arm to stack the the dark inside bowl light blue outside one by one.",
+        "unseen": "Stack the smooth bowl with glossy finish by placing smallest on top."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100195,
+      "instructions": {
+        "seen": "Place three the dark inside bowl light blue outside on top of each other.",
+        "unseen": "Stack the first the small smooth brown-rimmed bowl, then the second, then the third."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100196,
+      "instructions": {
+        "seen": "Stack the bowl with shiny texture, starting with the largest bowl at the bottom.",
+        "unseen": "Grab the smooth bowl with glossy finish, stack them one by one."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100197,
+      "instructions": {
+        "seen": "Sequentially stack the blue bowl with slightly rounded base using arms to align them.",
+        "unseen": "Start stacking the smooth bowl with glossy finish from the bottom to the top."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100198,
+      "instructions": {
+        "seen": "Stack the dark inside bowl light blue outside from the base up to the top.",
+        "unseen": "Start stacking the light blue bowl with darkened rim from the bottom to the top."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100200,
+      "instructions": {
+        "seen": "Start with the bottom the rounded bowl with light blue color and finish stacking.",
+        "unseen": "Stack the first the light blue bowl with darkened rim, then the second, then the third."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100201,
+      "instructions": {
+        "seen": "Stack the dark inside bowl light blue outside from the base up to the top.",
+        "unseen": "Grab the smooth bowl with glossy finish, stack them one by one."
+      }
+    }
+  ]
+}

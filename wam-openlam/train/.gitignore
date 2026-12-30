@@ -1,0 +1,10 @@
+/data/
+/outputs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+wandb/
+*.safetensors
+*.pt
+.env

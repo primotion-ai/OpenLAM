@@ -1,0 +1,1 @@
+"""OpenWAM architectures integration."""

@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_can_basket",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Lift the Coca-Cola soda can, place it in the basket for carrying things, pick up the basket for carrying things afterward.",
+        "unseen": "Pick up the red can, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Place the rounded red Coca-Cola soda container in the medium yellow basket with slots and then lift the medium yellow basket with slots.",
+        "unseen": "Grab the red can and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Take the smooth brown can with rounded edges with the left arm, drop it into the handheld basket, and lift the handheld basket using another arm.",
+        "unseen": "Grab the rounded can with smooth printed surface, put it in the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Pick up the bright red drink container can using the left arm, drop it into the yellow basket, and lift the yellow basket with the other arm.",
+        "unseen": "Use the left arm to grab the can with gold logo design, put it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Use the right arm to grab the compact metal drink can, put it into the basket with black handle, and lift the basket with black handle with another arm.",
+        "unseen": "Use the right arm to pick the can with gold logo design, drop it into the yellow basket with open slots, then lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Pick up the can with red-orange text, place it in the woven basket, and then lift the woven basket.",
+        "unseen": "Grab the lightweight cylindrical metal can, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Use the right arm to hold the brown can, drop the brown can into the smooth ribbed light brown basket, and lift the smooth ribbed light brown basket.",
+        "unseen": "Pick up the light brown cylindrical can, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Grab the red can with decorative label with the left arm, put it into the medium yellow basket with slots, and lift the medium yellow basket with slots with the other arm.",
+        "unseen": "Use the left arm to pick the red can, drop it into the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Lift the white can with 3D RADY label, put it in the smooth ribbed light brown basket, and carry the smooth ribbed light brown basket afterward.",
+        "unseen": "Use the right arm to pick the can with shiny smooth surface, drop it into the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Use the left arm to take the colorful can with lime and orange design, drop it in the yellow basket, and lift the yellow basket.",
+        "unseen": "Use the left arm to pick the cylindrical can with bright colors, place it into the yellow basket with open slots, and lift the basket."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Pick the gold-decorated aluminum can with the right arm, set it in the wooden basket with curved handle, and lift the wooden basket with curved handle using another arm.",
+        "unseen": "Pick the can with gold logo design, put it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Grab the small white can with branding, place it in the light brown oval basket, and raise the light brown oval basket using the other arm.",
+        "unseen": "Use the right arm to grab the lightweight cylindrical metal can, put it in the medium basket with smooth texture, and lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Use the left arm for the red green can, place the red green can in the handheld basket, and lift the handheld basket.",
+        "unseen": "Use the left arm to pick the cylindrical can with smooth surface, place it into the yellow rectangular basket with dual grips, and lift the basket."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Pick the red-orange text on white can with the right arm, set it in the basket with arched black grip, and lift the basket with arched black grip using another arm.",
+        "unseen": "Grab the can with shiny smooth surface and put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Pick the red can, set it in the wooden basket with curved handle, and lift the wooden basket with curved handle upward.",
+        "unseen": "Pick the small aluminum can, put it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Pick the metallic can with rounded edges, set it in the brown basket with woven ridges, then lift the brown basket with woven ridges.",
+        "unseen": "Grab the small aluminum can, drop it into the basket with rounded edges, lift the basket with rounded edges with another arm."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Pick the red can with one arm, place it in the yellow basket, and lift the yellow basket using another arm.",
+        "unseen": "Grab the gold and red soda can, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Grab the can with red green label with the left arm, put it into the rectangular basket with smooth surface, and lift the rectangular basket with smooth surface with the other arm.",
+        "unseen": "Use the left arm to pick up the cylindrical can with bright colors, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Take the smooth light brown can, place it into the brown basket with woven ridges, then lift the brown basket with woven ridges.",
+        "unseen": "Grab the rounded can with smooth printed surface, put it in the basket with rounded edges, lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Use the right arm to grab the drink can with light brown shade and place in the yellow basket, lift the yellow basket with another arm.",
+        "unseen": "Use the right arm to pick the light brown cylindrical can, place it into the yellow rectangular basket with dual grips, and lift the basket."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Lift the drink can with smooth red finish, drop it into the rectangular yellow basket, then carry the rectangular yellow basket.",
+        "unseen": "Pick up the red can with white top, place it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Take the cylindrical white glossy can, set it into the rectangular basket with smooth surface, and raise the rectangular basket with smooth surface.",
+        "unseen": "Use the left arm to pick up the can with shiny smooth surface, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Pick the metal can with pull-tab top with the left arm, set it in the brown basket with woven ridges, and lift the brown basket with woven ridges using another arm.",
+        "unseen": "Grab the cylindrical can with bright colors, put it in the basket with rounded edges, lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Lift the metal can with printed white graphics, place it in the carrying basket with black plastic handle, pick up the carrying basket with black plastic handle afterward.",
+        "unseen": "Grab the light brown cylindrical can, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Pick up the red drink can with white lid, set it inside the basket with black handle, then lift the basket with black handle.",
+        "unseen": "Use the right arm to grab the can with red body, put it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Pick the light brown can with smooth texture, set it in the basket with handle, then lift the basket with handle.",
+        "unseen": "Pick up the rounded can with smooth printed surface, place it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Grab the red can with white Coca-Cola logo using the right arm, drop the red can with white Coca-Cola logo into the yellow basket for carrying stuff and lift the yellow basket for carrying stuff.",
+        "unseen": "Grab the small red soda can and put it in the yellow basket with open slots, then lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Pick the red and gold cylindrical can with one arm, place it in the wooden basket with curved handle, and lift the wooden basket with curved handle using another arm.",
+        "unseen": "Use the right arm to pick the gold and red soda can, drop it into the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grab the green red metallic soda can, place it in the smooth ribbed light brown basket, and raise the smooth ribbed light brown basket using the other arm.",
+        "unseen": "Pick up the cylindrical can with smooth surface, place it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick up the can with red green label, put it in the light brown oval basket, and lift the light brown oval basket.",
+        "unseen": "Grab the cylindrical can with smooth surface, put it in the oval basket with medium storage space, lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Lift the red can with smooth metallic texture with the left arm, set it in the bright yellow basket, and lift with another arm.",
+        "unseen": "Grab the small red soda can, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Grab the white can with 3D RADY label, drop it into the oval-shaped basket with woven body, then use another arm for the oval-shaped basket with woven body.",
+        "unseen": "Use the left arm to pick the lightweight cylindrical metal can, drop it into the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Use the same arm to grab the can with rounded cylindrical shape, place in the medium yellow basket with slots, and then lift the medium yellow basket with slots.",
+        "unseen": "Grab the can with shiny smooth surface, drop it in the yellow basket with open slots, and lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Pick up the medium-sized soda can, place it into the basket with black handle, then lift the basket with black handle.",
+        "unseen": "Grab the can with red body and put it in the yellow basket with open slots, then lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Drop the small soda can with lime graphics into the oval-shaped basket with woven body using the right arm, then lift the oval-shaped basket with woven body with another arm.",
+        "unseen": "Use the right arm to grab the cylindrical can with bright colors, put it in the oval basket with medium storage space, and lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Use the right arm to grab the metallic can with rounded edges and place in the light brown oval basket, lift the light brown oval basket with another arm.",
+        "unseen": "Grab the can with gold logo design, drop it into the oval basket with medium storage space, lift the oval basket with medium storage space with another arm."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Grab the can with sealed gold top with the left arm, put it into the basket with handle, and lift the basket with handle with the other arm.",
+        "unseen": "Grab the can with shiny smooth surface and put it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Use the left arm to pick the can with red green label, place it inside the basket for carrying things, then lift the basket for carrying things.",
+        "unseen": "Grab the cylindrical can with smooth surface and put it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Take the green red metallic soda can with the left arm, drop it into the wooden basket with curved handle, and lift the wooden basket with curved handle using another arm.",
+        "unseen": "Grab the hand-sized can with metallic finish, put it in the basket with rounded edges, lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Pick the gold-decorated aluminum can with the right arm, set it in the woven basket, and lift the woven basket using another arm.",
+        "unseen": "Grab the small aluminum can, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Pick the cylindrical red drink can with logo, set it in the basket with black handle, then lift the basket with black handle.",
+        "unseen": "Grab the red can, put it in the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Pick up the compact metal drink can, place it in the yellow basket, and then lift the yellow basket.",
+        "unseen": "Use the right arm to grab the small aluminum can, put it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Pick up the hand-sized metallic can, put it in the basket with perforated sides, and lift the basket with perforated sides.",
+        "unseen": "Use the right arm to pick up the light brown cylindrical can, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Use the left arm to take the smooth white can with accents, drop it in the basket with perforated sides, and lift the basket with perforated sides.",
+        "unseen": "Use the left arm to pick the metal can fits easily in hand, place it into the yellow rectangular basket with dual grips, and lift the basket."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Use the right arm to grab the can with gold top lid, place it into the basket with handle, and lift the basket with handle using the other arm.",
+        "unseen": "Grab the lightweight cylindrical metal can, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Use the left arm to grab the small aluminum red drink can and place in the basket with black handle, lift the basket with black handle with another arm.",
+        "unseen": "Pick up the small red soda can, place it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Pick the smooth cylindrical can with lime pattern, set it in the smooth ribbed light brown basket, and lift the smooth ribbed light brown basket upward.",
+        "unseen": "Grab the cylindrical can with bright colors and put it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Lift the smooth white can with accents, place it in the basket for carrying things, and raise the basket for carrying things.",
+        "unseen": "Pick up the lightweight cylindrical metal can, place it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Pick the beverage can with red green graphics with one arm, place it in the basket with perforated sides, and lift the basket with perforated sides using another arm.",
+        "unseen": "Use the left arm to pick the cylindrical can with bright colors, place it into the yellow basket with open slots, and lift the basket."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Take the smooth red soda can, set it into the rectangular basket with smooth surface, and raise the rectangular basket with smooth surface.",
+        "unseen": "Pick up the can with gold logo design, place it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Pick up the red can with smooth metallic texture using the left arm, drop it into the handheld basket, and lift the handheld basket with the other arm.",
+        "unseen": "Pick up the palm-sized red metal Coca-Cola can, place it in the yellow basket with open slots, then lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Pick up the Coca-Cola can, place it in the basket with perforated sides, and then lift the basket with perforated sides.",
+        "unseen": "Grab the palm-sized red metal Coca-Cola can, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Grab the can with flat silver bottom, drop it into the oval-shaped basket with woven body, and raise the oval-shaped basket with woven body with the other arm.",
+        "unseen": "Pick up the red can, place it in the medium basket with smooth texture, then lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Pick the red cylindrical can with silver top using the right arm, drop it in the carrying basket with black plastic handle, and lift the carrying basket with black plastic handle with the other arm.",
+        "unseen": "Pick up the small red soda can, place it in the yellow basket with open slots, then lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Grab the light brown can with smooth texture, place it in the rectangular basket with smooth surface, and lift the rectangular basket with smooth surface upwards.",
+        "unseen": "Use the left arm to pick the light brown cylindrical can, place it into the medium-sized basket with perforated texture, and lift the basket."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Lift the red beverage can with curved top, drop it into the basket for holding items, then carry the basket for holding items.",
+        "unseen": "Grab the gold and red soda can, drop it into the medium basket with smooth texture, lift the medium basket with smooth texture with another arm."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Grab the red and gold cylindrical can, place it in the light brown oval basket, and then lift the light brown oval basket.",
+        "unseen": "Grab the can with gold logo design, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Use the same arm to grab the metal can with pull-tab top, place in the basket with black handle, and then lift the basket with black handle.",
+        "unseen": "Use the left arm to pick up the cylindrical can with smooth surface, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Use the right arm to grab the smooth red can, put it into the rectangular basket with smooth surface, and lift the rectangular basket with smooth surface with another arm.",
+        "unseen": "Grab the can with red body, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Lift the red shiny can with green label with the left arm, set it in the wooden basket with curved handle, and lift with another arm.",
+        "unseen": "Pick up the red can with white top, place it in the medium basket with smooth texture, then lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Grab the can with rounded cylindrical shape, place it in the plastic basket, and raise the plastic basket using the other arm.",
+        "unseen": "Grab the lightweight cylindrical metal can, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Pick up the red green beverage can using the right arm, drop it into the oval-shaped basket with woven body, and lift the oval-shaped basket with woven body with the other arm.",
+        "unseen": "Grab the cylindrical can with bright colors, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Lift the gold-decorated aluminum can, drop it into the rectangular yellow basket, then carry the rectangular yellow basket.",
+        "unseen": "Use the right arm to grab the can with gold logo design, put it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Grab the smooth brown can with rounded edges, put it in the medium yellow basket with slots, then raise the medium yellow basket with slots.",
+        "unseen": "Grab the light brown cylindrical can, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Use the left arm to grab the can with sealed gold top, place it into the basket for holding items, and lift the basket for holding items using the other arm.",
+        "unseen": "Grab the can with shiny smooth surface, put it in the oval basket with medium storage space, lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Lift the red can with gold illustrations, put it in the handheld basket, and carry the handheld basket afterward.",
+        "unseen": "Use the right arm to pick the gold and red soda can, place it into the yellow rectangular basket with dual grips, and lift the basket."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Lift the red shiny can with green label with the left arm, set it in the brown basket with woven ridges, and lift with another arm.",
+        "unseen": "Grab the red can with white top, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Pick up the red-orange text on white can, place it into the wooden basket with curved handle, then lift the wooden basket with curved handle.",
+        "unseen": "Pick up the lightweight cylindrical metal can, place it in the medium basket with smooth texture, then lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Grab and drop the cylindrical metal can in the wooden basket with curved handle, lift the wooden basket with curved handle.",
+        "unseen": "Pick up the can with red body, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Use the right arm to take the bright red drink container can, drop it in the wooden basket with curved handle, and lift the wooden basket with curved handle.",
+        "unseen": "Pick the small aluminum can, put it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Use the right arm to pick the metal can with pull-tab top, place it inside the basket with black handle, then lift the basket with black handle.",
+        "unseen": "Grab the cylindrical can with bright colors, put it in the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Place the cylindrical metal can in the yellow basket and then use another arm to lift the yellow basket.",
+        "unseen": "Grab the red can with white top, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Pick up the can with gold top lid with the left arm, place into the woven basket, the other arm raises the woven basket.",
+        "unseen": "Pick the can with shiny smooth surface, put it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Lift the red can, put it in the basket for carrying things, and carry the basket for carrying things afterward.",
+        "unseen": "Use the right arm to pick the small aluminum can, drop it into the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Lift the rounded red Coca-Cola soda container, put it in the yellow basket for carrying stuff, and carry the yellow basket for carrying stuff afterward.",
+        "unseen": "Grab the small red soda can, put it in the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Use the same arm to grab the cylindrical white glossy can, place in the basket with arched black grip, and then lift the basket with arched black grip.",
+        "unseen": "Use the left arm to pick up the lightweight cylindrical metal can, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Pick up the can with sealed gold top, place it in the rectangular basket with smooth surface, and then lift the rectangular basket with smooth surface.",
+        "unseen": "Use the right arm to pick up the can with shiny smooth surface, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Use the right arm to grab the metallic can with rounded edges, put it into the wooden basket with curved handle, and lift the wooden basket with curved handle with another arm.",
+        "unseen": "Grab the can with gold logo design, drop it in the medium basket with smooth texture, and lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Take the smooth red can, place it into the basket with handle, then lift the basket with handle.",
+        "unseen": "Use the left arm to pick the red can, place it into the medium basket with smooth texture, and lift the basket."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Lift the red can with white Coca-Cola logo, set it in the carrying basket with black plastic handle, and elevate the carrying basket with black plastic handle.",
+        "unseen": "Use the left arm to pick up the small red soda can, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Pick the red can with one arm, place it in the basket for holding items, and lift the basket for holding items using another arm.",
+        "unseen": "Use the right arm to grab the gold and red soda can, put it in the oval basket with medium storage space, and lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Grab the smooth light brown can, set it into the brown basket with woven ridges, then raise the brown basket with woven ridges.",
+        "unseen": "Grab the rounded can with smooth printed surface, drop it into the oval basket with medium storage space, lift the oval basket with medium storage space with another arm."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Grab the can with red green label, drop it into the rectangular yellow basket, then use another arm for the rectangular yellow basket.",
+        "unseen": "Use the left arm to pick the cylindrical can with bright colors, drop it into the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Take the can with red green label, place it into the basket for carrying things, then lift the basket for carrying things.",
+        "unseen": "Use the right arm to grab the cylindrical can with bright colors, put it in the medium basket with smooth texture, and lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Use the left arm to hold the cylindrical can with flat surfaces, drop the cylindrical can with flat surfaces into the light brown oval basket, and lift the light brown oval basket.",
+        "unseen": "Grab the red can and put it in the basket with rounded edges, then lift the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Lift the metal can with red base, put it in the smooth ribbed light brown basket, and carry the smooth ribbed light brown basket afterward.",
+        "unseen": "Use the right arm to pick the can with red body, place it into the oval basket with medium storage space, and lift the basket."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Lift the beverage can with printed label, place it inside the woven basket, and elevate the woven basket.",
+        "unseen": "Grab the lightweight cylindrical metal can, drop it in the medium basket with smooth texture, and lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Grab the brown can, set it into the yellow basket, then raise the yellow basket.",
+        "unseen": "Grab the cylindrical brown drink can with white markings, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Grab the small soda can with lime graphics, place it in the light brown oval basket, and lift the light brown oval basket upwards.",
+        "unseen": "Grab the hand-sized can with metallic finish, drop it into the basket with rounded edges, lift the basket with rounded edges with another arm."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Grab the cylindrical metal can, drop it into the rectangular basket with smooth surface, then use another arm for the rectangular basket with smooth surface.",
+        "unseen": "Pick the red can with white top, put it in the yellow basket with open slots, then lift the yellow basket with open slots."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Pick the bright red drink container can with one arm, place it in the basket with handle, and lift the basket with handle using another arm.",
+        "unseen": "Grab the gold and red soda can, drop it into the medium basket with smooth texture, lift the medium basket with smooth texture with another arm."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Use the left arm to pick the red and gold cylindrical can, place it inside the light brown oval basket, then lift the light brown oval basket.",
+        "unseen": "Use the left arm to pick the can with gold logo design, drop it into the medium basket with smooth texture, then lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Use the left arm to grab the red can, put it into the basket with handle, and lift the basket with handle with another arm.",
+        "unseen": "Grab the gold and red soda can, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Grab the cylindrical white glossy can, drop it into the basket with handle, and raise the basket with handle with the other arm.",
+        "unseen": "Grab the can with shiny smooth surface, drop it into the medium basket with smooth texture, lift the medium basket with smooth texture with another arm."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Drop the metallic can with rounded edges into the yellow basket for carrying stuff using the left arm, then lift the yellow basket for carrying stuff with another arm.",
+        "unseen": "Grab the small aluminum can, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Lift the palm-sized drink can, place it in the basket with loop handle, pick up the basket with loop handle afterward.",
+        "unseen": "Use the left arm to pick up the can with gold logo design, put it into the basket with rounded edges, the other arm lifts the basket with rounded edges."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100148,
+      "instructions": {
+        "seen": "Grab the red-orange text on white can, set it into the basket with loop handle, then raise the basket with loop handle.",
+        "unseen": "Pick up the can with shiny smooth surface, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100152,
+      "instructions": {
+        "seen": "Take the metal can with printed white graphics, set it into the basket with handle, and raise the basket with handle.",
+        "unseen": "Pick up the light brown cylindrical can, place it in the medium basket with smooth texture, then lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100153,
+      "instructions": {
+        "seen": "Lift the compact metal drink can, put it in the woven basket, and carry the woven basket afterward.",
+        "unseen": "Grab the small aluminum can, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100154,
+      "instructions": {
+        "seen": "Take the smooth red can, place it into the carrying basket with black plastic handle, then lift the carrying basket with black plastic handle.",
+        "unseen": "Use the left arm to grab the can with red body, put it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture."
+      }
+    }
+  ]
+}

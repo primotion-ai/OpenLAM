@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "move_playingcard_away",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Pick up the compact box for playing cards and move it farther outward.",
+        "unseen": "Pick up the gold text on playing cards box and move it outward."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Move the palm-sized box for playing cards further outward after picking it up.",
+        "unseen": "Grab the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Pick the playingcards pack with blue top and slide it further outward.",
+        "unseen": "Use the left arm to grab the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Grab the box holding playing cards with the right arm and move it outward.",
+        "unseen": "Use the right arm to grab the hard black box for card deck and relocate it."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Shift the blue pack holding playingcards outward after grabbing it.",
+        "unseen": "Pick up the rectangular playingcards case with patterns and shift it outward."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Using the left arm, lift the hand-sized playingcards container and move it outward.",
+        "unseen": "Pick up the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Shift the box for playingcards outward by grabbing it with the right arm.",
+        "unseen": "Pick up the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Grab the palm-sized box for playing cards and take it away from the table.",
+        "unseen": "Pick up the hard black box for card deck and shift it outward."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Grab the palm-sized box for playing cards and shift it farther away from the table.",
+        "unseen": "Pick up the gold text on playing cards box and shift it outward."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Use the left arm to pick the red and yellow playingcards case and move it outward.",
+        "unseen": "Use the left arm to grab the rectangular red playingcards holder and relocate it."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Grab the black playing cards box from the table and shift it outward.",
+        "unseen": "Use the right arm to grab the gold text on playing cards box and move it outward."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Lift the glossy rectangular playingcards box with the right arm and move it outward.",
+        "unseen": "Lift the rectangular red playingcards holder from the table and shift it."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Pick the compact box for playing cards and move it outward from the table.",
+        "unseen": "Use the right arm to grab the hard black box for card deck and relocate it."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Shift the compact box for playing cards off the table to the side.",
+        "unseen": "Use the right arm to grab the hard black box for card deck and relocate it."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Lift the box of playingcards with the right arm and move it outward.",
+        "unseen": "Grab the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Pick up the box holding playing cards and place it further away.",
+        "unseen": "Grab the black box with smooth surface and move it outward."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Pick up the card box with golden designs and place it further away.",
+        "unseen": "Lift the rectangular playingcards case with patterns from the table and shift it."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Lift the red playingcards box and relocate it off the table.",
+        "unseen": "Pick up the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Shift the black playing cards box outward by grabbing it with the left arm.",
+        "unseen": "Grab the hard black box for card deck and move it off the table."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Lift the playingcards storage box and slide it off the table.",
+        "unseen": "Grab the small box for playingcards and move it off the table."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Pick up the smooth playingcards pack with the left arm and place it outward.",
+        "unseen": "Lift the playingcards with red packaging from the table and shift it."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Use the left arm to pick the cardboard playing cards box and shift it outward.",
+        "unseen": "Use the left arm to grab the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Grab the rectangle-shaped cards box and take it away from the table.",
+        "unseen": "Grab the gold text on playing cards box and move it off the table."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Pick up the rectangular box for card storage and move it away.",
+        "unseen": "Use the right arm to grab the gold text on playing cards box and relocate it."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Grab the smooth black cards container with the left arm and move it outward.",
+        "unseen": "Pick up the gold text on playing cards box and move it outward."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Lift the box of playingcards using the left arm and transfer it outward.",
+        "unseen": "Use the left arm to grab the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Pick up the red playingcards box and shift it further outward.",
+        "unseen": "Use the left arm to grab the small box for playingcards and relocate it."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Pick the black playing cards box from the table and shift it outward.",
+        "unseen": "Pick up the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Lift the playingcards box with white accents and relocate it off the table.",
+        "unseen": "Grab the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Move the blue pack holding playingcards farther from the table using the left arm.",
+        "unseen": "Pick up the rectangular playingcards case with patterns and move it outward."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Use the right arm to grab the hand-sized playingcards container and move it aside.",
+        "unseen": "Grab the rectangular red playingcards holder and move it off the table."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Lift the small playingcards container with the right arm and move it outward.",
+        "unseen": "Use the right arm to grab the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Take the hand-sized playingcards container and place it further outward.",
+        "unseen": "Pick up the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Use the right arm to pick the playingcards box with white accents and shift it outward.",
+        "unseen": "Pick up the small box for playingcards and shift it outward."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Pick up the blue carton for playingcards and move it farther outward.",
+        "unseen": "Pick up the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Pick up the box of playingcards and move it away.",
+        "unseen": "Use the left arm to grab the rectangular playingcards case with patterns and relocate it."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Lift the box with cards inside and relocate it off the table.",
+        "unseen": "Use the right arm to grab the hard black box for card deck and relocate it."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Lift the black box with rectangular shape and relocate it off the table.",
+        "unseen": "Pick up the gold text on playing cards box and move it outward."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Take the blue pack holding playingcards and push it further away.",
+        "unseen": "Grab the small packet of playingcards and move it off the table."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Move the playing cards box with gold text outward from the table.",
+        "unseen": "Grab the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Use the right arm to pick the yellow and red playingcards box and shift it outward.",
+        "unseen": "Pick up the playingcards with red packaging and shift it outward."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Pick the card box with golden designs and move it outward from the table.",
+        "unseen": "Pick up the rectangular playingcards case with patterns and move it outward."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Move the red and yellow playingcards case away from its position on the table.",
+        "unseen": "Use the left arm to grab the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the hand-sized playingcards container from the table and shift it outward.",
+        "unseen": "Pick up the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Place the box for playingcards away from the table outward.",
+        "unseen": "Pick up the rectangular red playingcards holder and shift it outward."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Lift the playingcards box with white accents using the left arm and transfer it outward.",
+        "unseen": "Pick up the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100046,
+      "instructions": {
+        "seen": "With the left arm, pick up the rectangular playingcards case and slide it outward.",
+        "unseen": "Pick up the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Pick the hand-sized playingcards container from the table and shift it outward.",
+        "unseen": "Use the right arm to grab the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Pick the blue playingcards box and move it outward from the table.",
+        "unseen": "Use the right arm to grab the rectangular playingcards case with patterns and relocate it."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Grab the playingcards storage box and move it further away.",
+        "unseen": "Grab the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Slide the compact box for playing cards off the table outward.",
+        "unseen": "Use the left arm to grab the gold text on playing cards box and relocate it."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Pick up the card box with golden designs and shift it further outward.",
+        "unseen": "Pick up the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Pick up the red playingcards box and place it further away.",
+        "unseen": "Use the right arm to grab the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Grab the glossy rectangular playingcards box from the table and shift it outward.",
+        "unseen": "Pick up the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Grab the playingcards box with white accents and take it away from the table.",
+        "unseen": "Grab the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Use the left arm to pick up the box for playingcards and push it outward.",
+        "unseen": "Grab the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Pick the red and yellow playingcards case and slide it further outward.",
+        "unseen": "Use the left arm to grab the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Grab the smooth playingcards pack and shift it farther away from the table.",
+        "unseen": "Pick up the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Grab the blue pack holding playingcards and move it further outward.",
+        "unseen": "Pick up the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Lift the smooth playingcards pack with the right arm and move it outward.",
+        "unseen": "Pick up the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Grab the yellow and red playingcards box and set it beyond the table.",
+        "unseen": "Grab the playingcards with red packaging and move it off the table."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Take the playingcards storage box and move it away from the table.",
+        "unseen": "Grab the playingcards with red packaging and move it off the table."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Grab the playingcards box with white accents and move it further away.",
+        "unseen": "Use the left arm to grab the rectangular red playingcards holder and relocate it."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Lift the small playingcards container and relocate it off the table.",
+        "unseen": "Use the right arm to grab the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Move the hand-sized playingcards container further outward after picking it up.",
+        "unseen": "Pick up the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Using the left arm, lift the yellow and red playingcards box and move it outward.",
+        "unseen": "Use the left arm to grab the playingcards with red packaging and relocate it."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100066,
+      "instructions": {
+        "seen": "With the right arm, pick up the playingcards storage box and slide it outward.",
+        "unseen": "Pick up the small box for playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Move the blue carton for playingcards away from its position on the table.",
+        "unseen": "Grab the small packet of playingcards and move it off the table."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Move the compact box for playing cards farther from the table using the right arm.",
+        "unseen": "Pick up the gold text on playing cards box and move it outward."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Use the right arm to pick the cardboard playing cards box and move it outward.",
+        "unseen": "Use the right arm to grab the black box with smooth surface and relocate it."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Grab the yellow and red playingcards box using the right arm and push it outward.",
+        "unseen": "Use the right arm to grab the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Take the rectangular blue playingcards case and place it beyond the table.",
+        "unseen": "Pick up the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Pick up the hand-sized playingcards container and shift it further outward.",
+        "unseen": "Pick up the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Pick up the playingcards box with white symbols and place it further away.",
+        "unseen": "Grab the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Lift the small playingcards pack and shift it outward.",
+        "unseen": "Use the right arm to grab the rectangular red playingcards holder and relocate it."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Use the right arm to pick up the playingcards pack with blue top and move it.",
+        "unseen": "Pick up the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use the left arm to grab the rectangular blue playingcards case and move it away.",
+        "unseen": "Pick up the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Lift the playingcards box with white accents and shift it outward.",
+        "unseen": "Use the right arm to grab the playingcards with red packaging and relocate it."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Pick the compact box for playing cards and slide it further outward.",
+        "unseen": "Use the left arm to grab the black box with smooth surface and move it outward."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Use the right arm to pick the rectangular blue playingcards case and shift it outward.",
+        "unseen": "Use the right arm to grab the rectangular playingcards pack and relocate it."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Lift the box holding playing cards using the right arm and transfer it outward.",
+        "unseen": "Lift the hard black box for card deck from the table and shift it."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Use the left arm to pick up the compact red playingcards pack and push it outward.",
+        "unseen": "Use the left arm to grab the small box for playingcards and relocate it."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Use the left arm to grab the smooth black cards container and move it aside.",
+        "unseen": "Pick up the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Grab the rectangular playingcards case with the left arm and move it outward.",
+        "unseen": "Pick up the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100084,
+      "instructions": {
+        "seen": "With the left arm, pick up the palm-sized playingcards carton and slide it outward.",
+        "unseen": "Pick up the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Using the right arm, lift the compact box for playing cards and move it outward.",
+        "unseen": "Use the right arm to grab the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Shift the yellow and red playingcards box off the table to the side.",
+        "unseen": "Pick up the playingcards with red packaging and move it outward."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Relocate the playingcards box with white symbols farther outward using the left arm.",
+        "unseen": "Pick up the rectangular playingcards case with patterns and move it outward."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Grab the playingcards box with white symbols using the right arm and move it outward.",
+        "unseen": "Pick up the rectangular playingcards case with patterns and move it outward."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Lift the blue pack holding playingcards from the table and move it outward.",
+        "unseen": "Use the left arm to grab the rectangular playingcards case with patterns and relocate it."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Move the blue playingcards box farther from the table using the right arm.",
+        "unseen": "Pick up the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Lift the smooth playingcards holder and slide it off the table.",
+        "unseen": "Use the left arm to grab the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Grab the glossy rectangular playingcards box and move it further away.",
+        "unseen": "Lift the rectangular red playingcards holder from the table and shift it."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100093,
+      "instructions": {
+        "seen": "With the right arm, pick up the blue carton for playingcards and slide it outward.",
+        "unseen": "Grab the small packet of playingcards and move it off the table."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Lift the red playingcards box and slide it off the table.",
+        "unseen": "Use the left arm to grab the rectangular red playingcards holder and move it outward."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Shift the blue carton for playingcards outward after grabbing it.",
+        "unseen": "Pick up the rectangular playingcards pack and move it outward."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Grab the rectangular box for card storage from the table and shift it outward.",
+        "unseen": "Pick up the hard black box for card deck and move it outward."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Use the right arm to pick up the rectangular playingcards case and push it outward.",
+        "unseen": "Pick up the playingcards with red packaging and shift it outward."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Grab the smooth playingcards holder and move it further outward.",
+        "unseen": "Use the right arm to grab the small packet of playingcards and move it outward."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Pick the small playingcards pack and move it outward from the table.",
+        "unseen": "Pick up the rectangular red playingcards holder and move it outward."
+      }
+    }
+  ]
+}

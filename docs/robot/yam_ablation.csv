@@ -1,0 +1,15 @@
+id,task,teacher,projection,la_weight,projected_dim,comparison_update
+B0,tube,none,none,0,,3000
+B1,tube,14B-50k,shared,0.1,2048,3000
+B2,tube,14B-50k,independent,0.1,2048,3000
+B3,tube,14B-50k,shared,0.5,2048,3000
+B4,tube,14B-50k,independent,0.5,2048,3000
+B5,tube,14B-50k,shared,1.0,2048,3000
+B6,tube,14B-50k,independent,1.0,2048,3000
+B0,socket,none,none,0,,3000
+B1,socket,14B-50k,shared,0.1,2048,3000
+B2,socket,14B-50k,independent,0.1,2048,3000
+B3,socket,14B-50k,shared,0.5,2048,3000
+B4,socket,14B-50k,independent,0.5,2048,3000
+B5,socket,14B-50k,shared,1.0,2048,3000
+B6,socket,14B-50k,independent,1.0,2048,3000

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenLAM · LARYBench</title>
+<style>
+:root{color-scheme:light;--ink:#172b48;--blue:#244dba;--muted:#4d6078;--line:#dbe3ef;--soft:#f1f5fc;--wash:#fafbfd;--teal:#0c6a62;--body:#fff;--row:#e7efff;--tab:#edf3ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--body);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+main{max-width:1490px;margin:auto;padding:24px clamp(14px,3vw,44px) 36px}
+nav,.controls,.strip,.choice,.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,.controls,.top{justify-content:space-between}
+nav{padding-bottom:15px;border-bottom:1px solid var(--line);font-size:14px}
+.brand{font-size:20px;letter-spacing:-.7px;font-weight:750;display:flex;gap:8px;align-items:center}
+.brand img{width:30px;height:30px}
+.top{margin:24px 0 16px}
+h1{font-size:clamp(24px,3.2vw,37px);font-weight:720;line-height:1.2;letter-spacing:-.9px;margin:0 0 6px}
+p{margin:0;color:var(--muted)}
+button{font:inherit;cursor:pointer;color:inherit}
+button{border:0;background:none;padding:0}button:focus-visible,.scroll:focus-visible{outline:3px solid #6c90f2;outline-offset:-3px}
+.strip{border-left:4px solid var(--blue);border-radius:3px;background:var(--soft);padding:14px 19px;gap:10px 38px;font-variant-numeric:tabular-nums}
+.strip b{font-size:19px;letter-spacing:-.4px}.stat{display:flex;align-items:baseline;gap:10px}.stat strong{font-size:23px;color:var(--blue)}.stat:last-child strong{color:var(--teal)}.stat span{color:var(--muted);font-size:14px}.stat em{font-style:normal;font-weight:650}
+.controls{margin:18px 0 13px;font-size:14px}
+.choice{gap:3px;background:var(--soft);padding:3px;border-radius:8px}
+.choice button{padding:6px 13px;border-radius:6px;font-weight:560}
+.choice button[aria-pressed="true"]{background:var(--body);color:var(--blue);box-shadow:0 1px 3px #16366f20}
+.scroll{width:100%;overflow:auto;max-height:79vh;border:1px solid var(--line);border-radius:9px}
+table{min-width:1110px;width:100%;border-collapse:separate;border-spacing:0;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{padding:5px 10px;border-bottom:1px solid var(--line)}
+thead tr:first-child th:first-child,tbody th[scope="row"]{min-width:164px;text-align:left;white-space:nowrap;position:sticky;left:0;z-index:1}
+tbody tr{--cell:var(--body)}
+tbody tr:nth-child(even){--cell:var(--wash)}
+tbody tr.ours{--cell:var(--tab)}
+tbody tr.selected{--cell:var(--row);font-weight:700}
+tbody tr:hover{--cell:var(--soft)}
+tbody tr.selected th{box-shadow:inset 3px 0 var(--blue)}
+tbody td,tbody th{background:var(--cell)}
+tbody tr:last-child>*{border-bottom:0}
+thead{position:sticky;top:0;z-index:3}
+thead th{background:var(--soft);font-weight:660;font-size:13px}
+thead tr:first-child th:not(:first-child){text-align:center}
+thead tr:first-child th:nth-child(2){color:var(--blue)}
+thead tr:first-child th:nth-child(3){color:var(--teal)}
+thead tr:first-child th:not(:first-child),tbody tr>:nth-child(2),tbody tr>:nth-child(5),tbody tr>:nth-child(10),thead tr:nth-child(2)>:nth-child(1),thead tr:nth-child(2)>:nth-child(4),thead tr:nth-child(2)>:nth-child(9){border-left:1px solid var(--line)}
+thead button{display:block;width:100%;text-align:right}
+thead button:hover,th[aria-sort=ascending],th[aria-sort=descending]{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+tbody th{font-weight:600;padding-left:13px}
+tbody th small{display:block;line-height:1.25;color:var(--muted);font-size:11px;font-weight:400}
+.ours th,.acc{color:var(--blue)}.mse{color:var(--teal)}
+.mse,.acc{font-weight:650}
+span.r{color:var(--muted);font-size:12px;display:inline-block;min-width:30px;font-weight:500}
+.empty{color:var(--muted);font-weight:400}
+.notes{display:grid;gap:5px;margin-top:16px;font-size:13px;line-height:1.6}
+footer{margin-top:17px;border-top:1px solid var(--line);padding:14px 0;display:flex;gap:12px 20px;flex-wrap:wrap;font-size:13px}
+@media(max-width:740px){main{padding-top:13px}.top{margin:18px 0 14px}.top p{font-size:13px}.strip{gap:2px 16px;padding:9px 12px}.strip b{width:100%;font-size:16px}.stat{gap:5px;flex-wrap:wrap}.stat strong{font-size:18px}.stat span,.stat em{font-size:12px}.controls{font-size:12px}.choice button{padding:6px 8px}.choice{gap:0}.scroll{max-height:72vh}thead tr:first-child th:first-child,tbody th[scope="row"]{min-width:145px}.notes{font-size:12px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--body:#0d1117;--ink:#e6edf3;--muted:#a6b4c7;--line:#303b4b;--soft:#172132;--wash:#101722;--row:#203863;--tab:#162947;--blue:#93b9ff;--teal:#78ddd1}}
+@media print{main{padding:0}nav,.controls{display:none}.scroll{max-height:none;overflow:visible}table{min-width:0;font-size:9px}th,td{padding:3px}thead th,tbody th small,span.r{font-size:9px}span.r{min-width:0;margin-left:3px}.notes,footer{font-size:10px}thead,thead tr:first-child th:first-child,tbody th[scope="row"]{position:static;min-width:0}@page{size:A3 landscape;margin:12mm}}
+</style>
+</head>
+<body>
+<main>
+<nav><a class="brand" href="https://primotion-ai.github.io/OpenLAM/"><img src="assets/favicon.svg" alt="">OpenLAM</a><a href="https://github.com/primotion-ai/OpenLAM#43-larybench-evaluation">GitHub ↗</a></nav>
+<section class="top"><div><h1>LARYBench comparison</h1><p>Select a column to sort the results.</p></div></section>
+<section class="strip" aria-live="polite" id="summary"></section>
+<div class="controls">
+<div class="choice" id="scope" role="group" aria-label="Comparison group">
+<button data-val="main">All 12 baselines</button><button data-val="orig">8 LARYBench baselines</button>
+</div>
+<div class="choice" id="mode" role="group" aria-label="Table display">
+<button data-val="scores">Scores</button><button data-val="ranks">Ranks</button>
+</div>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="LARYBench">
+<table><thead><tr><th rowspan="2" scope="col">Method</th><th colspan="3" scope="colgroup">Composite Top-1 accuracy ↑</th><th colspan="5" scope="colgroup">Action regression MSE ↓</th><th colspan="3" scope="colgroup">Original LARYBench columns</th></tr><tr id="labels"></tr></thead>
+<tbody id="results"></tbody></table>
+</div>
+<div class="notes">
+<p>OpenLAM uses the pinned LARYBench classification loader. Classification uses complete batches of 2,048. Top-1 covers 194,560 of 195,690 indexed Composite Human examples and 159,744 of 161,527 indexed Composite Robot examples.</p>
+<p>The shared Top-1 score averages Composite Human and Composite Robot. The eight selected LARYBench baselines also report Atomic Robot and the three-task average. A dash means no reported value.</p>
+<p>Average MSE covers all four control tasks. We use the published MSE averages for the baselines and unrounded 50k scores for OpenLAM. Scores are rounded to two decimals after ranking. Ties share a rank.</p>
+<p>OpenLAM uses seven 1,024-dimensional vectors and the seen splits for RoboCOIN and AgiBotWorld-Beta. WLA³ Table 3 reports final actions. Feature widths and evaluation splits vary, so these ranks describe the listed scores.</p>
+</div>
+<footer><a href="https://arxiv.org/html/2604.11689v1">LARYBench · Tables 1–2 ↗</a><a href="https://arxiv.org/html/2609.15870v1#S5.T3">WLA³ · Table 3 ↗</a><a href="https://github.com/primotion-ai/OpenLAM/blob/main/docs/RESULTS.md#1-larybench">OpenLAM · 50k ↗</a></footer>
+</main>
+<script id="data" type="application/json">[{"name":"OpenLAM-14B","kind":"Latent actions","src":"ol","params":null,"atomic":null,"avg3":null,"h":"67.34375","r":"65.85912","acc":"66.601435","cal":"0.23665966093540192","vla":"0.08334947377443314","rob":"0.45789650082588196","agi":"0.49648424983024597","mse":"0.3185974713414907475"},{"name":"DiLA","kind":"Latent actions","src":"wla","params":null,"atomic":null,"avg3":null,"h":"65.43","r":"62.50","acc":"63.97","cal":"0.58","vla":"0.37","rob":"0.88","agi":"0.84","mse":"0.67"},{"name":"DreamDojo","kind":"Latent actions","src":"wla","params":null,"atomic":null,"avg3":null,"h":"54.22","r":"50.55","acc":"52.39","cal":"0.47","vla":"0.24","rob":"0.93","agi":"0.93","mse":"0.65"},{"name":"CLAP","kind":"Latent actions","src":"wla","params":null,"atomic":null,"avg3":null,"h":"37.79","r":"55.71","acc":"46.75","cal":"0.64","vla":"0.31","rob":"0.79","agi":"0.68","mse":"0.61"},{"name":"LAPA-DINOv3","kind":"General LAM","src":"lary","params":"472.45","atomic":"56.27","avg3":"49.17","h":"64.19","r":"27.04","acc":"45.62","cal":"0.50","vla":"0.25","rob":"0.82","agi":"0.84","mse":"0.60"},{"name":"FLUX.2-dev","kind":"Pixel encoder","src":"lary","params":"84.05","atomic":"51.95","avg3":"47.48","h":"46.12","r":"44.36","acc":"45.24","cal":"0.25","vla":"0.04","rob":"0.47","agi":"0.62","mse":"0.35"},{"name":"LAPA-DINOv2","kind":"General LAM","src":"lary","params":"473.69","atomic":"58.04","avg3":"49.36","h":"55.86","r":"34.19","acc":"45.03","cal":"0.55","vla":"0.26","rob":"0.85","agi":"0.86","mse":"0.63"},{"name":"LAPA-MAGVIT2","kind":"General LAM","src":"lary","params":"116.40","atomic":"33.12","avg3":"40.78","h":"59.70","r":"29.53","acc":"44.62","cal":"0.59","vla":"0.36","rob":"0.80","agi":"0.83","mse":"0.65"},{"name":"LAPA-SigLIP2","kind":"General LAM","src":"lary","params":"200.83","atomic":"46.83","avg3":"43.67","h":"54.74","r":"29.44","acc":"42.09","cal":"0.57","vla":"0.30","rob":"0.86","agi":"0.88","mse":"0.65"},{"name":"villa-X","kind":"Embodied LAM","src":"lary","params":"238.71","atomic":"15.00","avg3":"20.90","h":"17.80","r":"29.90","acc":"23.85","cal":"0.86","vla":"0.72","rob":"0.94","agi":"0.97","mse":"0.87"},{"name":"LAPA","kind":"Embodied LAM","src":"lary","params":"343.80","atomic":"22.27","avg3":"20.17","h":"14.61","r":"23.64","acc":"19.13","cal":"0.96","vla":"0.95","rob":"0.96","agi":"1.00","mse":"0.97"},{"name":"UniVLA","kind":"Embodied LAM","src":"lary","params":"287.75","atomic":"18.62","avg3":"17.99","h":"19.08","r":"18.56","acc":"18.82","cal":"0.82","vla":"0.74","rob":"0.94","agi":"0.97","mse":"0.87"},{"name":"MVP-LAM","kind":"Latent actions","src":"wla","params":null,"atomic":null,"avg3":null,"h":"16.78","r":"19.89","acc":"18.34","cal":"0.85","vla":"0.77","rob":"0.98","agi":"1.00","mse":"0.90"}]</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const byId=id=>document.getElementById(id);
+const lab={"h": "Human", "r": "Robot", "acc": "Average", "mse": "Average", "cal": "CALVIN", "vla": "VLABench", "rob": "RoboCOIN", "agi": "AgiBot-Beta", "atomic": "Atomic Robot", "avg3": "Average of 3", "params": "Params (M)", "accLabel": "Average Top-1", "mseLabel": "Average MSE", "latents": "Final actions", "Semantic encoder": "Semantic encoder", "Pixel encoder": "Pixel encoder", "Embodied LAM": "Embodied LAM", "General LAM": "General LAM"};
+const fields=['h','r','acc','cal','vla','rob','agi','mse','atomic','avg3','params'];
+const up=['h','r','acc','atomic','avg3'];
+const directions=k=>up.includes(k)?-1:1;
+const selected=data.find(d=>d.name==='OpenLAM-14B');
+const scopeFromHash=()=>location.hash==='#orig'?'orig':'main';
+const state={scope:scopeFromHash(),mode:'scores',sort:'acc',sign:1};
+const num=(d,k)=>Number(d[k]);
+const display=(d,k)=>num(d,k).toFixed(2);
+const rank=(items,d,k)=>1+items.filter(other=>other[k]!==null&&(num(other,k)-num(d,k))*directions(k)<0).length;
+function render(){
+ const visible=data.filter(d=>state.scope!=='orig'||d.src!=='wla');
+ for(const key of ['mode','scope']){
+   byId(key).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(state[key]===b.dataset.val)));
+ }
+ const summary=byId('summary');
+ summary.innerHTML='<b>'+selected.name+'</b>';
+ for(const k of ['acc','mse']){
+  const distance=rank(visible,selected,k);
+  summary.innerHTML+='<div class="stat"><span>'+lab[k+'Label']+'</span><strong>'+display(selected,k)+(k==='acc'?'%':'')+'</strong><em>#'+distance+' / '+visible.length+'</em></div>';
+ }
+ const labels=byId('labels');labels.replaceChildren();
+ for(const k of fields){
+  const th=document.createElement('th');th.scope='col';
+  const button=document.createElement('button');button.type='button';
+  button.textContent=lab[k]+(k==='params'?'':up.includes(k)?' ↑':' ↓');
+  button.dataset.key=k;
+  button.onclick=()=>{state.sign=state.sort===k?-state.sign:1;state.sort=k;render();byId('labels').querySelector('[data-key="'+k+'"]').focus({preventScroll:true})};
+  if(state.sort===k)th.setAttribute('aria-sort',state.sign*directions(k)===1?'ascending':'descending');
+  th.appendChild(button);labels.appendChild(th);
+ }
+ const key=state.sort;
+ visible.sort((a,b)=>a[key]===null?Number(b[key]!==null):b[key]===null?-1:(num(a,key)-num(b,key))*directions(key)*state.sign);
+ const body=byId('results');body.replaceChildren();
+ for(const d of visible){
+  const tr=body.insertRow();
+  if(d.src==='ol')tr.classList.add('ours');
+  if(d===selected)tr.classList.add('selected');
+  const th=document.createElement('th');th.scope='row';th.textContent=d.name;
+  const note=document.createElement('small');note.textContent=d.src==='ol'?'OpenLAM · 50k':d.src==='wla'?'WLA³ · '+lab.latents:lab[d.kind];th.appendChild(note);tr.append(th);
+  for(const k of fields){
+   const cell=tr.insertCell();
+   if(d[k]===null){cell.className='empty';cell.textContent='—';continue}
+   if(k==='params'){cell.textContent=d[k];continue}
+   const pos=rank(visible,d,k), displayed=display(d,k)+(up.includes(k)?'%':'');
+   cell.className=k;
+   if(state.mode==='ranks')cell.textContent='#'+pos;
+   else{
+    cell.textContent=displayed;
+    if(k==='acc'||k==='mse'){const tag=document.createElement('span');tag.className='r';tag.textContent=' #'+pos;cell.appendChild(tag)}
+   }
+   cell.title=displayed+' · #'+pos+' / '+visible.filter(d=>d[k]!==null).length;
+  }
+ }
+}
+for(const k of ['mode','scope'])byId(k).querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ state[k]=b.dataset.val;
+ if(k==='scope'){location.hash=state.scope}
+ render();
+});
+window.addEventListener('hashchange',()=>{state.scope=scopeFromHash();render()});
+render();
+</script>
+</body></html>

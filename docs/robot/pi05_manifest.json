@@ -1,0 +1,13 @@
+{
+  "prompt": "Insert the tube into the rack.",
+  "episodes": [
+    {
+      "path": "ep0",
+      "split": "train"
+    },
+    {
+      "path": "ep1",
+      "split": "val"
+    }
+  ]
+}

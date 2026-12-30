@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" width="1440" height="260" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>CALVIN, VLABench, RoboCOIN, AgiBot-Beta, Mean action MSE</title>
+<defs>
+<linearGradient id="shade0" x2="0" y2="1"><stop stop-color="#309fdf" stop-opacity=".14"/><stop offset="1" stop-color="#309fdf" stop-opacity=".012"/></linearGradient>
+<linearGradient id="shade1" x2="0" y2="1"><stop stop-color="#134ea9" stop-opacity=".14"/><stop offset="1" stop-color="#134ea9" stop-opacity=".012"/></linearGradient>
+</defs><rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0,0)"><title>CALVIN · 10k updates, 1B 0.3826, 3B 0.3394, 7B 0.3180, 14B 0.3096 / 50k updates, 1B 0.2824, 3B 0.2548, 7B 0.2456, 14B 0.2367</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">CALVIN</text>
+<path d="M46 191.18H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="196.18" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.24</text>
+<path d="M46 159.36H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="164.36" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.28</text>
+<path d="M46 127.55H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="132.55" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.32</text>
+<path d="M46 95.73H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="100.73" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.36</text>
+<path d="M46 63.91H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="68.91" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.40</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,77.75 L124.7,112.11 L191.3,129.14 L258,135.82 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,77.75 L124.7,112.11 L191.3,129.14 L258,135.82" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="77.75" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="112.11" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="129.14" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,157.45 L124.7,179.41 L191.3,186.73 L258,193.81 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,157.45 L124.7,179.41 L191.3,186.73 L258,193.81" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="157.45" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="124.7" cy="179.41" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="186.73" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="135.82" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="135.82" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="120.82" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">0.3096</text></g>
+<circle cx="258" cy="193.81" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="258" cy="193.81" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="217.81" fill="#104596" font-size="15.7" font-weight="700" text-anchor="end">0.2367</text></g>
+</g>
+<g transform="translate(288,0)"><title>VLABench · 10k updates, 1B 0.1180, 3B 0.1087, 7B 0.0989, 14B 0.0904 / 50k updates, 1B 0.0911, 3B 0.0816, 7B 0.0830, 14B 0.0833</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">VLABench</text>
+<path d="M46 191.18H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="196.18" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.08</text>
+<path d="M46 159.36H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="164.36" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.09</text>
+<path d="M46 127.55H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="132.55" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.10</text>
+<path d="M46 95.73H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="100.73" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.11</text>
+<path d="M46 63.91H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="68.91" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.12</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,70.27 L124.7,99.86 L191.3,131.05 L258,158.09 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,70.27 L124.7,99.86 L191.3,131.05 L258,158.09" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="70.27" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="99.86" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="131.05" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,155.86 L124.7,186.09 L191.3,181.64 L258,180.68 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,155.86 L124.7,186.09 L191.3,181.64 L258,180.68" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="155.86" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="181.64" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="180.68" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="158.09" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="158.09" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="133.09" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">0.0904</text></g>
+<circle cx="124.7" cy="186.09" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="124.7" cy="186.09" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="124.7" y="210.09" fill="#104596" font-size="15.7" font-weight="700" text-anchor="middle">0.0816</text></g>
+</g>
+<g transform="translate(576,0)"><title>RoboCOIN · 10k updates, 1B 0.4671, 3B 0.4294, 7B 0.4150, 14B 0.4097 / 50k updates, 1B 0.4560, 3B 0.4424, 7B 0.4624, 14B 0.4579</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">RoboCOIN</text>
+<path d="M46 189.35H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="194.35" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.40</text>
+<path d="M46 155.69H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="160.69" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.42</text>
+<path d="M46 122.04H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="127.04" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.44</text>
+<path d="M46 88.38H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="93.38" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.46</text>
+<path d="M46 54.73H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="59.73" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.48</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,76.44 L124.7,139.88 L191.3,164.11 L258,173.02 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,76.44 L124.7,139.88 L191.3,164.11 L258,173.02" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="76.44" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="139.88" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="164.11" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,95.12 L124.7,118 L191.3,84.35 L258,91.92 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,95.12 L124.7,118 L191.3,84.35 L258,91.92" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="95.12" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="84.35" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="91.92" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="173.02" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="173.02" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="197.02" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">0.4097</text></g>
+<circle cx="124.7" cy="118" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="124.7" cy="118" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="124.7" y="93" fill="#104596" font-size="15.7" font-weight="700" text-anchor="middle">0.4424</text></g>
+</g>
+<g transform="translate(864,0)"><title>AgiBot-Beta · 10k updates, 1B 0.6187, 3B 0.5395, 7B 0.5126, 14B 0.4795 / 50k updates, 1B 0.5198, 3B 0.4737, 7B 0.4858, 14B 0.4965</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">AgiBot-Beta</text>
+<path d="M46 193.83H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="198.83" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.48</text>
+<path d="M46 154.94H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="159.94" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.52</text>
+<path d="M46 116.06H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="121.06" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.56</text>
+<path d="M46 77.17H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="82.17" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.60</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,58.99 L124.7,135.99 L191.3,162.14 L258,194.32 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,58.99 L124.7,135.99 L191.3,162.14 L258,194.32" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="58.99" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="135.99" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="162.14" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,155.14 L124.7,199.96 L191.3,188.19 L258,177.79 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,155.14 L124.7,199.96 L191.3,188.19 L258,177.79" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="155.14" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="188.19" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="177.79" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="194.32" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="194.32" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="218.32" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">0.4795</text></g>
+<circle cx="124.7" cy="199.96" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="124.7" cy="199.96" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="124.7" y="184.96" fill="#104596" font-size="15.7" font-weight="700" text-anchor="middle">0.4737</text></g>
+</g>
+<g transform="translate(1152,0)"><title>Mean action MSE · 10k updates, 1B 0.3966, 3B 0.3543, 7B 0.3361, 14B 0.3223 / 50k updates, 1B 0.3374, 3B 0.3131, 7B 0.3192, 14B 0.3186</title>
+<text x="144" y="26" fill="#122f50" font-size="18.6" font-weight="700" text-anchor="middle">Mean action MSE ↓</text>
+<path d="M46 195.0H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="200" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.31</text>
+<path d="M46 153.0H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="158" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.34</text>
+<path d="M46 111.0H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="116" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.37</text>
+<path d="M46 69.0H272" stroke="#e0e9f5" stroke-width="1"/>
+<text x="41" y="74" fill="#496687" font-size="14.5" font-weight="400" text-anchor="end">0.40</text>
+<path d="M46 223H272" stroke="#cbd9ed"/>
+<text x="58" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">1B</text>
+<text x="124.7" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">3B</text>
+<text x="191.3" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">7B</text>
+<text x="258" y="246" fill="#405c7e" font-size="15" font-weight="400" text-anchor="middle">14B</text>
+<path d="M58,73.76 L124.7,132.98 L191.3,158.46 L258,177.78 V223 H58.0Z" fill="url(#shade0)"/>
+<path d="M58,73.76 L124.7,132.98 L191.3,158.46 L258,177.78" stroke="#309fdf" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="73.76" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="124.7" cy="132.98" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<circle cx="191.3" cy="158.46" r="4.3" fill="white" stroke="#309fdf" stroke-width="1.75"/>
+<path d="M58,156.64 L124.7,190.66 L191.3,182.12 L258,182.96 V223 H58.0Z" fill="url(#shade1)"/>
+<path d="M58,156.64 L124.7,190.66 L191.3,182.12 L258,182.96" stroke="#134ea9" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="58" cy="156.64" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="191.3" cy="182.12" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="182.96" r="4.3" fill="white" stroke="#134ea9" stroke-width="1.75"/>
+<circle cx="258" cy="177.78" r="9.6" fill="#309fdf" opacity=".12"/><circle cx="258" cy="177.78" r="7.4" fill="#309fdf" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="279" y="152.78" fill="#0773af" font-size="15.7" font-weight="700" text-anchor="end">0.3223</text></g>
+<circle cx="124.7" cy="190.66" r="9.6" fill="#134ea9" opacity=".12"/><circle cx="124.7" cy="190.66" r="7.4" fill="#134ea9" stroke="white" stroke-width="1.8"/>
+<g stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><text x="124.7" y="214.66" fill="#104596" font-size="15.7" font-weight="700" text-anchor="middle">0.3131</text></g>
+</g>
+</svg>

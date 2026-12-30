@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "dump_bin_bigbin",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Take the small tabletrashbin using arm, pour contents inside",
+        "unseen": "Grab the portable gray speckled tabletrashbin and pour balls."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Use arm to pick the white bin with flared top edge, pour in bin",
+        "unseen": "Pick up the small bin for table waste, pour balls into the bin."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Grab the dark gray cylindrical tabletrashbin, then pour balls into the bin.",
+        "unseen": "Pour the portable gray speckled tabletrashbin into the big bin."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Take the smooth plastic tabletrashbin and empty its contents.",
+        "unseen": "Take the rectangular light gray trash bin and empty into big bin"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Take the bucket-shaped gray trashbin and pour contents.",
+        "unseen": "Lift the compact tabletop trashbin and transfer the contents."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Hold the small rectangular tabletrashbin, dump balls in big bin",
+        "unseen": "Pick up the compact tabletop trashbin and pour it."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Use the arm to grab the cylindrical tabletrashbin with flared rim and pour.",
+        "unseen": "Lift the lightweight round tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Grab and tilt the gray plastic trashbin to empty the balls.",
+        "unseen": "Pour the compact tabletop trashbin into the big bin."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Grasp the open-top tabletrashbin and empty it out.",
+        "unseen": "Take the compact tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Lift the mini white trashbin for desk, pour contents into big bin",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour balls."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Hold the white bin with flared top edge, then pour contents.",
+        "unseen": "Pick up the lightweight round tabletop trashbin and pour it."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Use the arm to move the smooth plastic tabletrashbin and pour.",
+        "unseen": "Take the plastic tiny trashbin for tables and empty it."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Take hold of the white cylindrical waste bin and dump the balls.",
+        "unseen": "Grab the plastic tiny trashbin for tables and pour the balls."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Use arm to pick the cylindrical tabletrashbin with flared rim, pour in bin",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour the balls."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Hold the small light gray waste bin and pour all balls into bin",
+        "unseen": "Grab the desktop tabletrashbin for small trash and pour into big bin"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Take hold of the light gray cylindrical trashbin and dump the balls.",
+        "unseen": "Pour the tabletrashbin made of plastic into the big bin."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Use the arm to move the light gray tabletrashbin and pour.",
+        "unseen": "Grab the small smooth gray trashbin and pour balls."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Take the simple white plastic trashbin and pour the balls.",
+        "unseen": "Pick up the plastic tiny trashbin for tables and pour it."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Grab and tilt the desk-sized white tabletrashbin to empty the balls.",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour balls."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Take the cylindrical small white trashbin and empty its contents.",
+        "unseen": "Grab the small bin for table waste and pour the balls."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Use the arm to lift the compact tabletop trashbin and empty it.",
+        "unseen": "Lift the lightweight round tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use the arm to lift the cylindrical tabletrashbin with flared rim and empty it.",
+        "unseen": "Lift the plastic tiny trashbin for tables and empty it."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Lift the compact tabletop trashbin, pour into the big bin.",
+        "unseen": "Take the small bin for table waste and empty into big bin"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Pick up the simple tabletop trashbin and pour carefully.",
+        "unseen": "Pour the small smooth gray trashbin into the big bin."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Lift the small rectangular tabletrashbin, then pour the balls.",
+        "unseen": "Grab the smooth plastic tabletrashbin and pour balls."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Grab the simple white plastic trashbin, then pour balls into the bin.",
+        "unseen": "Grab the plastic tiny trashbin for tables and pour balls."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Pour balls from the cylindrical small white trashbin into the bin.",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour balls."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Pick up the mini white trashbin for desk and pour into bin.",
+        "unseen": "Pour the lightweight round tabletop trashbin into the big bin."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Take hold of the cylindrical small white trashbin and dump the balls.",
+        "unseen": "Take the lightweight round tabletop trashbin and empty into big bin"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Use the arm to move the smooth plastic tabletrashbin and pour.",
+        "unseen": "Lift the small bin for table waste and transfer the contents."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Take the plastic tabletrashbin and pour contents.",
+        "unseen": "Pick up the tabletrashbin made of plastic and pour it."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Grab the smooth plastic tabletrashbin, pour its contents away.",
+        "unseen": "Take the plastic tiny trashbin for tables and empty it."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Direct the arm to grab the compact tabletop trashbin and tilt.",
+        "unseen": "Pick up the small bin for table waste and pour it."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Lift the compact tabletop trashbin, pour the balls into big bin",
+        "unseen": "Take the lightweight round tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Lift up the open gray tabletrashbin, then pour balls.",
+        "unseen": "Take the tabletrashbin made of plastic and empty into big bin"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Take hold of the open gray tabletrashbin and dump the balls.",
+        "unseen": "Grab the gray trashbin for tabletop and pour balls."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Control the arm to raise the tabletrashbin with grooves on sides and pour.",
+        "unseen": "Grab the rectangular plastic bin and pour balls."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Lift the small tabletrashbin and pour contents down.",
+        "unseen": "Take the portable gray speckled tabletrashbin and empty into big bin"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Hold the compact speckled surface tabletrashbin and pour the balls.",
+        "unseen": "Take the portable gray speckled tabletrashbin and empty into big bin"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Pick up the simple white plastic trashbin and pour carefully.",
+        "unseen": "Pick up the small bin for table waste and pour it."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Hold the bucket-shaped gray trashbin and pour the balls.",
+        "unseen": "Grab the desktop tabletrashbin for small trash and pour into big bin"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Hold the tabletrashbin and pour all balls into bin",
+        "unseen": "Pick up the lightweight round tabletop trashbin and pour it."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Use the arm to move the tabletrashbin with black specks and pour.",
+        "unseen": "Lift the little tabletrashbin with smooth texture and transfer the contents."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Take the cylindrical tabletrashbin with flared rim and empty its contents.",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour into big bin"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Move the arm, take the compact tabletop trashbin, and pour.",
+        "unseen": "Pick up the lightweight round tabletop trashbin, pour balls into the bin."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Hold the desk-sized white tabletrashbin, dump balls in big bin",
+        "unseen": "Lift the lightweight round tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Lift the plastic tabletrashbin with dark pattern, pour into the big bin.",
+        "unseen": "Lift the portable gray speckled tabletrashbin and empty it."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Raise the small white trashbin to dump its contents out.",
+        "unseen": "Pick up the plastic tiny trashbin for tables and pour it."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Take the cylindrical tabletrashbin using arm, pour contents inside",
+        "unseen": "Grab the tabletrashbin made of plastic and pour the balls."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Grasp the cylindrical tabletrashbin with flared rim and empty it out.",
+        "unseen": "Take the lightweight round tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Hold the small rectangular tabletrashbin, dump balls in big bin",
+        "unseen": "Grab the desktop tabletrashbin for small trash and pour into big bin"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Grab the minimalist gray tabletrashbin, pour its contents away.",
+        "unseen": "Take the gray trashbin for tabletop and empty it."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Pour balls from the smooth plastic tabletrashbin into the bin.",
+        "unseen": "Grab the small bin for table waste and pour into big bin"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Grab the gray plastic trashbin with arm and pour contents",
+        "unseen": "Lift the desktop tabletrashbin for small trash and transfer the contents."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100151,
+      "instructions": {
+        "seen": "Lift the dark gray cylindrical tabletrashbin and pour balls into the bin.",
+        "unseen": "Lift the portable gray speckled tabletrashbin and empty it."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100157,
+      "instructions": {
+        "seen": "Direct the arm to grab the light gray smooth tabletrashbin and tilt.",
+        "unseen": "Pick up the small smooth gray trashbin and pour it."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100161,
+      "instructions": {
+        "seen": "Take the open gray tabletrashbin using arm, pour contents inside",
+        "unseen": "Lift the tabletrashbin made of plastic and transfer the contents."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100170,
+      "instructions": {
+        "seen": "Lift the white cylindrical waste bin and pour its contents into bin.",
+        "unseen": "Grab the plastic tiny trashbin for tables and pour balls."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100171,
+      "instructions": {
+        "seen": "Grab and tilt the white round tabletrashbin to empty the balls.",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour the balls."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100178,
+      "instructions": {
+        "seen": "Lift the cylindrical tabletrashbin with flared rim, pour the balls into big bin",
+        "unseen": "Grab the small bin for table waste and pour into big bin"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100195,
+      "instructions": {
+        "seen": "Hold the plastic tabletrashbin with dark pattern, then pour contents.",
+        "unseen": "Pour the tabletrashbin for holding small trash into the big bin."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100197,
+      "instructions": {
+        "seen": "Grab the cylindrical tabletrashbin with flared rim, pour its contents away.",
+        "unseen": "Pick up the small bin for table waste, pour balls into the bin."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100199,
+      "instructions": {
+        "seen": "Grab the cylindrical tabletrashbin with flared rim with arm and pour contents",
+        "unseen": "Grab the plastic tiny trashbin for tables and pour balls."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100203,
+      "instructions": {
+        "seen": "Pick the light gray bucket-shaped waste bin, pour its contents out.",
+        "unseen": "Lift the compact tabletop trashbin and transfer the contents."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100205,
+      "instructions": {
+        "seen": "Grasp the small tabletop trashbin and empty it out.",
+        "unseen": "Take the gray trashbin for tabletop and empty into big bin"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100210,
+      "instructions": {
+        "seen": "Hold the compact tabletop trashbin, dump balls in big bin",
+        "unseen": "Lift the small bin for table waste and transfer the contents."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100211,
+      "instructions": {
+        "seen": "Pick up the smooth plastic tabletrashbin and pour into bin.",
+        "unseen": "Grab the little tabletrashbin with smooth texture and pour into big bin"
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100217,
+      "instructions": {
+        "seen": "Take the white cylindrical waste bin and empty its contents.",
+        "unseen": "Lift the plastic tiny trashbin for tables and transfer the contents."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100218,
+      "instructions": {
+        "seen": "Hold the white round tabletrashbin, dump balls in big bin",
+        "unseen": "Lift the lightweight round tabletop trashbin and transfer the contents."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100219,
+      "instructions": {
+        "seen": "Pick up the light gray trashbin with open top and pour carefully.",
+        "unseen": "Pour the compact tabletop trashbin into the big bin."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100220,
+      "instructions": {
+        "seen": "Grab the light gray bucket-shaped waste bin and transfer balls.",
+        "unseen": "Pick up the compact tabletop trashbin and pour it."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100221,
+      "instructions": {
+        "seen": "Grab the smooth plastic tabletrashbin and transfer balls.",
+        "unseen": "Pick up the small bin for table waste, pour balls into the bin."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100225,
+      "instructions": {
+        "seen": "Take the light gray bucket-shaped waste bin and empty its contents.",
+        "unseen": "Take the desktop tabletrashbin for small trash and empty it."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100228,
+      "instructions": {
+        "seen": "Lift the light gray trash bin using the arm to pour balls.",
+        "unseen": "Grab the rectangular light gray trash bin and pour into big bin"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100234,
+      "instructions": {
+        "seen": "Control the arm to raise the small white trashbin and pour.",
+        "unseen": "Grab the small bin for table waste and pour balls."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100240,
+      "instructions": {
+        "seen": "Grab the white round tabletrashbin and empty it into the bin.",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour into big bin"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100241,
+      "instructions": {
+        "seen": "Take the cylindrical tabletrashbin and pour the balls out.",
+        "unseen": "Pour the small smooth gray trashbin into the big bin."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100243,
+      "instructions": {
+        "seen": "Use the arm to lift the small rectangular tabletrashbin and empty it.",
+        "unseen": "Take the desktop tabletrashbin for small trash and empty into big bin"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100245,
+      "instructions": {
+        "seen": "Grab and tilt the tabletrashbin with grooves on sides to empty the balls.",
+        "unseen": "Pour the tabletrashbin for tabletop use into the big bin."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100247,
+      "instructions": {
+        "seen": "Lift the white cylindrical waste bin and pour contents down.",
+        "unseen": "Lift the plastic tiny trashbin for tables and empty it."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100252,
+      "instructions": {
+        "seen": "Lift the simple tabletop trashbin, pour contents into big bin",
+        "unseen": "Take the gray trashbin for tabletop and empty into big bin"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100262,
+      "instructions": {
+        "seen": "Pick up the gray plastic trashbin, empty into the big bin",
+        "unseen": "Take the desktop tabletrashbin for small trash and empty into big bin"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100265,
+      "instructions": {
+        "seen": "Grab and tilt the cylindrical small white trashbin to empty the balls.",
+        "unseen": "Take the small bin for table waste and empty into big bin"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100266,
+      "instructions": {
+        "seen": "Control the arm to raise the white cylindrical waste bin and pour.",
+        "unseen": "Take the plastic tiny trashbin for tables and empty into big bin"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100272,
+      "instructions": {
+        "seen": "Lift the mini white trashbin for desk using the arm to pour balls.",
+        "unseen": "Pick up the plastic tiny trashbin for tables, pour balls into the bin."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100276,
+      "instructions": {
+        "seen": "Move the arm, take the tabletrashbin for holding waste, and pour.",
+        "unseen": "Grab the compact tabletop trashbin and pour balls."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100283,
+      "instructions": {
+        "seen": "Take hold of the small container with yellow logo and dump the balls.",
+        "unseen": "Lift the rectangular plastic bin and transfer the contents."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100286,
+      "instructions": {
+        "seen": "Pick up the smooth plastic tabletrashbin and pour into bin.",
+        "unseen": "Pick up the small bin for table waste and pour it."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100288,
+      "instructions": {
+        "seen": "Hold the smooth plastic tabletrashbin and dump its balls.",
+        "unseen": "Grab the tabletrashbin for tabletop use and pour into big bin"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100293,
+      "instructions": {
+        "seen": "Lift up the rectangular tabletop waste container, then pour balls.",
+        "unseen": "Take the desktop tabletrashbin for small trash and empty into big bin"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100295,
+      "instructions": {
+        "seen": "Take the cylindrical tabletrashbin with flared rim and empty balls into the bin.",
+        "unseen": "Lift the plastic tiny trashbin for tables and transfer the contents."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100297,
+      "instructions": {
+        "seen": "Pour balls from the simple white plastic trashbin into the bin.",
+        "unseen": "Take the lightweight round tabletop trashbin and empty it."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100298,
+      "instructions": {
+        "seen": "Use arm to grab the tabletrashbin with smooth grooves, dump contents",
+        "unseen": "Grab the desktop tabletrashbin for small trash and pour the balls."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100301,
+      "instructions": {
+        "seen": "Lift the white cylindrical waste bin and pour balls into the bin.",
+        "unseen": "Grab the lightweight round tabletop trashbin and pour the balls."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100303,
+      "instructions": {
+        "seen": "Use the arm to empty the tabletrashbin into the bin.",
+        "unseen": "Pick up the small bin for table waste, pour balls into the bin."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100307,
+      "instructions": {
+        "seen": "Take the small light gray waste bin and pour contents.",
+        "unseen": "Pick up the compact tabletop trashbin and pour it."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100310,
+      "instructions": {
+        "seen": "Hold the white cylindrical waste bin and pour the balls.",
+        "unseen": "Grab the plastic tiny trashbin for tables and pour the balls."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100318,
+      "instructions": {
+        "seen": "Grab the white bin with flared top edge with arm and pour contents",
+        "unseen": "Lift the lightweight round tabletop trashbin and transfer the contents."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100321,
+      "instructions": {
+        "seen": "Pick the white cylindrical waste bin up, pour all balls inside bin",
+        "unseen": "Pick up the lightweight round tabletop trashbin and pour it."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100324,
+      "instructions": {
+        "seen": "Lift the compact tabletop trashbin and pour balls into the bin.",
+        "unseen": "Grab the plastic tiny trashbin for tables and pour into big bin"
+      }
+    }
+  ]
+}

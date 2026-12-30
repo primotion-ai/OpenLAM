@@ -1,0 +1,223 @@
+.project-film {
+  position: relative;
+  container-type: inline-size;
+  width: min(92%, 1280px);
+  /* Match the scene strip, keeping the full 16:9 picture within a short screen. */
+  width: min(var(--scene-width, 92%), clamp(704px, 160svh, 1280px));
+  margin: clamp(21px, 2.1vw, 30px) auto 0;
+  border-radius: clamp(10px, 1.15vw, 16px);
+  background: #060e1d;
+  box-shadow: 0 9px 28px -12px #102d6459;
+}
+@media (max-width: 1024px) {
+  .project-film { width: min(95%, max(560px, 160svh)); }
+}
+#openlam-video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: inherit; object-fit: contain;
+}
+#openlam-video:fullscreen { border-radius: 0; }
+.film-cover {
+  isolation: isolate;
+  position: absolute; inset: 0; width: 100%; height: 100%; border-radius: inherit;
+  display: flex; align-items: flex-end; justify-content: space-between;
+  padding: 2.6% 3.2%; color: white; line-height: 1.3;
+  font-size: clamp(15px, 1.65vw, 22px); font-weight: 600;
+  background:
+    radial-gradient(ellipse 63% 40% at 50% 40%, #02091e94, #030b2233 72%, transparent),
+    linear-gradient(#06102a12, #06112b4d 36%, #03091d44 49%, #03091db0 70%, #03091d55 82%, #020919db),
+    url("assets/video/openlam-mosaic.png?v=ad9f1c5cb6") center / cover;
+}
+/* Blend the original film frame with the mosaic, including the gaps in the ring. */
+.film-brand {
+  position: absolute; top: 3.5%; left: 50%; width: 78%;
+  transform: translateX(-48%); mix-blend-mode: screen;
+}
+/* Keep just the wordmark. The tagline reflows below the central play control. */
+.film-wordmark {
+  width: 100%; height: auto;
+  clip-path: inset(0 0 26% 45.5%);
+}
+.film-ring {
+  position: absolute; left: 33.64%; top: 0; margin-top: 14.65%;
+  width: 77.2%; height: auto; transform: translate(-50%, -50%);
+  clip-path: ellipse(15.6% 27%); opacity: .91;
+  /* Suppress the navy matte before blending, then restore the scene colors. */
+  filter: saturate(.35) contrast(1.42) saturate(2.8) brightness(.94);
+}
+#film-tagline {
+  position: absolute; top: 70%; left: 0; width: 100%;
+  transform: translateY(-50%); font-size: 2.12cqw; font-weight: 400;
+  line-height: 1.18; color: #f1f6ff; text-shadow: 0 1px 5px #001131;
+}
+#film-tagline span { color: #a1ccff; }
+@container (max-width: 640px) {
+  .film-brand { top: 2%; width: 74%; }
+  #film-tagline { top: 74%; font-size: 3.5cqw; }
+  #film-tagline span { display: block; }
+  .film-cover { font-size: min(3.5cqw, 17px); }
+}
+.film-cover time {
+  font-size: clamp(12px, 1.15vw, 15px); font-weight: 400; font-variant-numeric: tabular-nums;
+  background: #ffffff1c; padding: .18em .58em; border-radius: 6px;
+}
+.film-cover i {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: clamp(40px, 8%, 88px); aspect-ratio: 1; border-radius: 50%;
+  display: grid; place-items: center; color: white; border: 1px solid #ffffffab;
+  background: #ecf6ff30; backdrop-filter: blur(10px); box-shadow: 0 3px 18px #0003;
+}
+@container (max-width: 640px) {
+  .film-cover i { width: clamp(34px, 11%, 60px); }
+}
+.film-cover svg { width: 47%; height: 47%; }
+.film-cover:is(:hover, :focus-visible) i { background: white; color: var(--blue); }
+@media (prefers-reduced-motion: no-preference) {
+  .film-cover i { transition: background-color .18s, color .18s; }
+}
+
+.preview-switch svg { width: 1em; height: 1em; }
+.loop { display: block; width: 100%; position: relative; overflow: hidden; background: #e9edf4; }
+.loop > img, .loop > video {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.loop > video { opacity: 0; pointer-events: none; }
+.loop > video.ready { opacity: 1; }
+.reveal img:last-child { animation: sweep 4s ease-in-out infinite alternate paused; }
+.reveal::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 2px; left: 50%; background: white;
+  box-shadow: 0 0 4px #19234488; animation: line 4s ease-in-out infinite alternate paused;
+}
+.reveal.running img:last-child, .reveal.running::after { animation-play-state: running; }
+@keyframes sweep {
+  0%, 100% { clip-path: inset(0 50% 0 0); }
+  25% { clip-path: inset(0 95% 0 0); }
+  75% { clip-path: inset(0 5% 0 0); }
+}
+@keyframes line {
+  0%, 100% { left: 50%; }
+  25% { left: 5%; }
+  75% { left: 95%; }
+}
+.hardware .loop { border-radius: 9px; aspect-ratio: 4/3; }
+.recordings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 27px var(--gap); }
+.recordings button { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.recordings .loop { aspect-ratio: 16/9; border-radius: 10px; background: #11151c; }
+.recordings .loop img, .recordings .loop video { object-fit: contain; }
+.dexterity .loop { aspect-ratio: 4/3; }
+.recordings .loop i {
+  position: absolute; z-index: 1; right: 10px; bottom: 10px; background: #101523d9; color: white;
+  padding: 3px 9px; border-radius: 6px; font-style: normal; font-size: 13px; font-weight: 700;
+  align-items: center; gap: 4px; font-variant-numeric: tabular-nums;
+}
+.recordings .loop svg { width: 1.08em; height: 1.08em; }
+.recordings button:hover .loop i, .recordings button:focus-visible .loop i { background: var(--blue); }
+.recordings strong { font-size: 16px; line-height: 1.45; margin-top: 11px; font-weight: 700; }
+.recordings button:hover strong { color: var(--blue); }
+.recordings small { color: var(--sub); font-weight: 400; font-size: 13px; margin-top: 2px; }
+.video-tools { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 22px; margin-top: 18px; font-weight: 700; font-size: 14px; }
+.video-tools a:hover { text-decoration: underline; }
+#cinema { width: min(94vw, 146dvh, 1340px); padding: 20px; }
+#cinema h2 { font-size: 21px; margin: 2px 46px 18px 0; }
+#cinema video { width: 100%; height: auto; max-height: calc(90dvh - 145px); display: block; border-radius: 9px; background: #101523; }
+#recording-views { margin: 0 0 12px; }
+.execution-rate { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; color: var(--sub); }
+.execution-rate select { font-size: 14px; height: 36px; }
+#cinema .execution-rate { margin: 0 14px 12px 0; font-size: 14px; vertical-align: middle; }
+#cinema #recording-views { display: inline-flex; vertical-align: middle; max-width: 100%; }
+#cinema:has(.execution-rate:not([hidden])) video { max-height: calc(90dvh - 205px); }
+@media (max-width: 680px) {
+  .recordings { grid-template-columns: 1fr; gap: 24px; }
+  .recordings .loop i { font-size: 11px; right: 6px; bottom: 6px; padding: 3px 6px; }
+  .recordings strong { margin-top: 8px; }
+  .recordings small { font-size: 12px; }
+  .video-tools { font-size: 12px; gap: 9px 14px; }
+  #cinema { padding: 12px; }
+  #cinema h2 { font-size: 17px; margin: 8px 36px 16px 4px; }
+  #cinema .close { right: 10px; top: 9px; width: 36px; height: 36px; }
+  #real th:first-child { width: 27%; }
+  #real .note { text-align: left; }
+}
+@media (max-width: 370px) {
+  #real th, #real td { padding-inline: 2px; }
+}
+
+/* Inline results use the same muted playback and optional cinema as the robot recordings. */
+.wall-head {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 6px 12px; flex-wrap: wrap; margin: 15px 0; font-size: 15px;
+}
+.wall-head .preview-switch { padding-right: 0; }
+.key { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; font-weight: bold; }
+.key span { display: inline-flex; align-items: center; gap: 7px; }
+.key span::before {
+  content: ""; display: inline-block; width: 21px; height: 12px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--ink) 48%, white 48% 53%, #d6ddea 53%);
+}
+.key span:last-child { color: var(--blue); }
+.key span:last-child::before { background: linear-gradient(90deg, #d6ddea 48%, white 48% 53%, var(--blue) 53%); }
+.clip-grid {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 23px var(--gap); align-items: start;
+}
+.clip-grid button { width: 100%; text-align: center; }
+.clip-grid .loop { border-radius: 9px; }
+.clip-grid .loop img, .clip-grid .loop video { object-fit: contain; }
+.world-grid .loop { aspect-ratio: 2; }
+.world-grid .loop::after {
+  content: ""; position: absolute; height: 100%; left: calc(50% - 1px); top: 0;
+  width: 2px; background: white;
+}
+.clip-grid i {
+  position: absolute; bottom: 7px; right: 7px; color: white;
+  border-radius: 6px; padding: 5px; z-index: 1; background: #141c3099;
+}
+.clip-grid svg { width: 15px; height: 15px; }
+.clip-grid button:hover i, .clip-grid button:focus-visible i { background: var(--blue); }
+.clip-grid strong { display: block; margin-top: 9px; font-size: 15px; line-height: 1.35; }
+.clip-grid button:hover strong, .clip-grid button:focus-visible strong { color: var(--blue); }
+.sim-row {
+  display: grid; grid-template-columns: minmax(265px, 31%) minmax(0,1fr);
+  border-top: 1px solid var(--line); align-items: center; padding: 24px 0; gap: 4%;
+}
+.sim-row:last-child { border-bottom: 1px solid var(--line); }
+.scores h3 { margin: 0; font-size: 23px; }
+.scores > span { color: var(--sub); font-size: 14px; }
+.score {
+  margin-top: 14px; display: grid; grid-template-columns: 1fr auto; gap: 6px;
+  font-size: 14px; font-weight: bold; line-height: 1.25; color: #495976; align-items: center;
+}
+.score b { font-size: 17px; font-variant-numeric: tabular-nums; }
+.score .track { grid-column: 1/-1; height: 15px; border-radius: 3px; position: relative; }
+.score .track i { background: #94a6c3; }
+.score .track::after {
+  position: absolute; content: ""; inset: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), #ffffff70 calc(25% - 1px) 25%);
+}
+.ours { color: var(--blue); }
+.ours .track i { background: var(--blue); }
+.missions { gap: clamp(8px,1vw,14px); }
+.missions .loop { aspect-ratio: 1; }
+.twin .loop { aspect-ratio: 4/3; }
+#simulation .note { text-align: left; }
+@media (max-width: 900px) {
+  .sim-row { grid-template-columns: 1fr; gap: 18px; }
+  .scores { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 24px; }
+  .scores h3, .scores > span { grid-column: 1/-1; }
+}
+@media (max-width: 680px) {
+  .missions strong { font-size: 12px; }
+  .world-grid strong { margin-top: 7px; font-size: 14px; }
+  .wall-head { margin: 12px 0; font-size: 13px; }
+  .key { gap: 5px 11px; }
+  .key span { gap: 5px; }
+  .wall-head .preview-switch { margin-left: auto; }
+  .sim-row { padding: 22px 0; }
+  .scores { display: block; }
+  .scores h3 { font-size: 20px; }
+  .score { margin-top: 12px; font-size: 13px; }
+  .score .track { height: 12px; }
+  .missions .loop { border-radius: 6px; }
+  .missions i { padding: 3px; right: 4px; bottom: 4px; border-radius: 3px; }
+  .missions svg { width: 11px; height: 11px; }
+}

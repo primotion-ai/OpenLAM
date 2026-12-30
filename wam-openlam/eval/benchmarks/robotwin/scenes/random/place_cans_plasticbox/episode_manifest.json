@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_cans_plasticbox",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Place the can with gold top lid and the smooth red can with silver bottom into the light blue rectangular storage plasticbox with dual arms",
+        "unseen": "Move the can with shiny smooth surface into the rectangular plasticbox with locking clips, then move the red can into the rectangular plasticbox with locking clips."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Grab the drink can with bright colors, transfer it to the smooth blue plasticbox with handle, then repeat with the green red metallic soda can.",
+        "unseen": "Pick the cylindrical can with bright colors, place it into the medium-sized smooth plasticbox, then repeat with the hand-sized can with metallic finish."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100003,
+      "instructions": {
+        "seen": "First pick the red soda can with green accents, place it in the medium box with angled sides, then repeat for the metallic drink can with pull-tab.",
+        "unseen": "Grab the can with red body and drop it into the hard plastic rectangular box, then do the same for the hand-sized can with metallic finish."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Use arms to pick the metallic soda can, drop it in the plasticbox with grooved sides, repeat for the brown can.",
+        "unseen": "Grab the can with gold logo design, drop it into the hard plastic rectangular box. Repeat for the cylindrical brown drink can with white markings."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Use your arms to set the bright red drink container can and the green red metallic soda can gently into the plasticbox for carrying items.",
+        "unseen": "Pick the can with gold logo design, set it in the medium-sized smooth plasticbox, then repeat with the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Using dual arms, place the metal can with printed white graphics and the green red metallic soda can inside the medium box with angled sides",
+        "unseen": "Move the rounded can with smooth printed surface into the hard plastic rectangular box, then move the hand-sized can with metallic finish into the hard plastic rectangular box."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Pick the can with red green label and the gold-decorated aluminum can using both arms and put them in the light blue plasticbox",
+        "unseen": "Grab the cylindrical can with bright colors, drop it into the rectangular plasticbox with locking clips. Repeat for the gold and red soda can."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Drop the cylindrical white glossy can and the beverage can with red green graphics into the blue box with angled edges with both arms",
+        "unseen": "Grab the can with shiny smooth surface, drop it into the rectangular plasticbox. Repeat for the cylindrical can with smooth surface."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Utilize the arms to deposit both the colorful can with lime and orange design and the smooth red can with silver bottom into the boxy light blue plasticbox.",
+        "unseen": "Lift the cylindrical can with bright colors and the palm-sized red metal Coca-Cola can, drop both into the portable light blue storage plasticbox."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Grab the red cylindrical can with silver top, insert it into the blue box for storing things, then grab the red can with gold illustrations and repeat.",
+        "unseen": "Pick the palm-sized red metal Coca-Cola can, place it into the smooth exterior blue plasticbox, then repeat with the gold and red soda can."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Use both arms, position the white patterned brown metal can and the red can with white Coca-Cola logo within the plasticbox with smooth plastic texture.",
+        "unseen": "Pick up the rounded can with smooth printed surface and the red can, drop them together into the portable light blue storage plasticbox"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Lift the metallic soda can and the drink can with bright colors, and stick them into the plasticbox with grooved sides",
+        "unseen": "Grab the gold and red soda can and drop it into the rectangular plasticbox, then do the same for the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Grip the Coca-Cola soda can and insert it into the deep blue plasticbox with grooves, then repeat for the Coca-Cola soda can.",
+        "unseen": "Lift the red can and the small red soda can, drop both into the hard plastic rectangular box."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Use both arms, position the red can and the Coca-Cola soda can within the smooth blue plasticbox with handle.",
+        "unseen": "Pick the small aluminum can and place it into the rectangular plasticbox with locking clips. Then do the same for the palm-sized red metal Coca-Cola can."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Pick up the red can with decorative label using one arm, set it in the plasticbox with rounded corners and lid, repeat for the metallic drink can with pull-tab.",
+        "unseen": "Pick the red can and place it into the rectangular plasticbox with locking clips. Then do the same for the cylindrical can with smooth surface."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "With both arms, transfer the red soda can with green accents and the metal can with pull-tab top into the rectangular storage box with grooves.",
+        "unseen": "Grab the red can and the hand-sized can with metallic finish and place them in the hard plastic rectangular box"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Using dual arms, place the metallic red beverage can and the drink can with light brown shade inside the light blue plasticbox",
+        "unseen": "Grab the small red soda can, drop it in the medium-sized smooth plasticbox, and do the same for the cylindrical brown drink can with white markings."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Use both arms to place the red can with gold illustrations and the can with red-orange text into the smooth blue hard plasticbox.",
+        "unseen": "Grab the gold and red soda can, drop it in the smooth exterior blue plasticbox, and do the same for the metal can fits easily in hand."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Use dual arms to pick the red beverage can with curved top and the cylindrical red drink can with logo, placing both in the light blue rectangular storage plasticbox.",
+        "unseen": "Pick up the gold and red soda can and the red can, drop them together into the rectangular plasticbox with locking clips"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Move the smooth red can and the red cylindrical can with silver top together into the plasticbox with grooved sides",
+        "unseen": "Pick the red can with white top, place it into the rectangular plasticbox, then repeat with the red can."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Pick the small light brown cylindrical can and the red can with smooth metallic texture using both arms and put them in the rectangular storage box with grooves",
+        "unseen": "Grab the cylindrical brown drink can with white markings, drop it in the rectangular plasticbox, and do the same for the palm-sized red metal Coca-Cola can."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Use both arms to place the cylindrical can with flat surfaces and the small light brown cylindrical can inside the plasticbox with smooth plastic texture.",
+        "unseen": "Grab the can with red body and drop it into the portable light blue storage plasticbox, then do the same for the light brown cylindrical can."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100024,
+      "instructions": {
+        "seen": "First pick the cylindrical can with flat surfaces, place it in the light blue plasticbox, then repeat for the white can.",
+        "unseen": "Grab the red can with white top and the lightweight cylindrical metal can and place them in the portable light blue storage plasticbox"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Place the metal can with red base and the smooth red can with silver bottom in the plasticbox with smooth plastic texture using both arms.",
+        "unseen": "Pick the red can, place it into the rectangular plasticbox with locking clips, then repeat with the small red soda can."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100026,
+      "instructions": {
+        "seen": "First move the rounded red Coca-Cola soda container to the blue box for storing things, then move the can with sealed gold top into the blue box for storing things.",
+        "unseen": "Lift the small red soda can and the metal can fits easily in hand, drop both into the rectangular plasticbox."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Begin with the smooth cylindrical can with lime pattern, place it in the blue plasticbox, finish with the can with sealed gold top into the blue plasticbox.",
+        "unseen": "Pick the hand-sized can with metallic finish, set it in the hard plastic rectangular box, then repeat with the can with shiny smooth surface."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100028,
+      "instructions": {
+        "seen": "With both arms, transfer the rounded metallic can and the small cylindrical drink container into the plasticbox for carrying items.",
+        "unseen": "Pick the cylindrical brown drink can with white markings and place it into the portable light blue storage plasticbox. Then do the same for the light brown cylindrical can."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Lift the cylindrical can with flat surfaces and the metallic soda can, then set them inside the smooth blue plasticbox with handle",
+        "unseen": "Move the red can into the medium-sized smooth plasticbox, then move the gold and red soda can into the medium-sized smooth plasticbox."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Transfer the rounded metallic can to the plasticbox with hinged lid, then transfer the rounded metallic can to the plasticbox with hinged lid.",
+        "unseen": "Grab the rounded can with smooth printed surface, drop it in the portable light blue storage plasticbox, and do the same for the light brown cylindrical can."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Use both arms, position the light brown can with smooth texture and the smooth light brown can within the deep blue plasticbox with grooves.",
+        "unseen": "Pick the light brown cylindrical can, place it into the hard plastic rectangular box, then repeat with the light brown cylindrical can."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Move the beverage can with red green graphics and the small white can with branding into the blue plasticbox for storing things using separate arms.",
+        "unseen": "Grab the cylindrical can with bright colors and the can with shiny smooth surface and place them in the portable light blue storage plasticbox"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Move the beverage can with red green graphics and the cylindrical metal can together into the rectangular storage box with grooves",
+        "unseen": "Grab the cylindrical can with smooth surface, drop it into the hard plastic rectangular box. Repeat for the red can with white top."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Place the metallic soda can and the red can into the plasticbox with grooved sides with dual arms",
+        "unseen": "Grab the small aluminum can and the small aluminum can and place them in the rectangular plasticbox"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Use both arms to place the gold patterned beverage can and the red and white beverage can inside the medium storage plasticbox.",
+        "unseen": "Grab the gold and red soda can and drop it into the rectangular plasticbox, then do the same for the can with red body."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100036,
+      "instructions": {
+        "seen": "With both arms, transfer the red can and the red shiny can with green label into the boxy light blue plasticbox.",
+        "unseen": "Grab the gold and red soda can and drop it into the rectangular plasticbox with locking clips, then do the same for the can with red body."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Pick the smooth red soda can, place it in the plasticbox with rounded corners and lid, then pick the red can and place it in the plasticbox with rounded corners and lid.",
+        "unseen": "Pick the gold and red soda can and place it into the portable light blue storage plasticbox. Then do the same for the gold and red soda can."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Move the drink can with smooth red finish and the cylindrical metal can together into the deep blue box for storage",
+        "unseen": "Grab the red can, drop it into the hard plastic rectangular box. Repeat for the red can."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Lift the metallic drink can with pull-tab and the smooth cylindrical can with lime pattern, and stick them into the blue box with angled edges",
+        "unseen": "Move the hand-sized can with metallic finish into the smooth exterior blue plasticbox, then move the cylindrical can with bright colors into the smooth exterior blue plasticbox."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Use both arms to grab the red can with white lettering and the metal can with pull-tab top, place them in the light blue rectangular storage plasticbox.",
+        "unseen": "Pick the palm-sized red metal Coca-Cola can, place it into the medium-sized smooth plasticbox, then repeat with the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the red green can, insert it into the blue plastic rectangular storage box, then grab the can with gold top lid and repeat.",
+        "unseen": "Pick the hand-sized can with metallic finish, set it in the rectangular plasticbox, then repeat with the metal can fits easily in hand."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick and drop the can with sealed gold top and the drink can with bright colors into the medium box with angled sides.",
+        "unseen": "Grab the can with shiny smooth surface, drop it into the smooth exterior blue plasticbox. Repeat for the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Place the metallic can with rounded edges and the red green beverage can in the plasticbox with smooth plastic texture using both arms.",
+        "unseen": "Grab the can with gold logo design and the hand-sized can with metallic finish and place them in the medium-sized smooth plasticbox"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Pick the brown can, place it inside the medium blue plasticbox, follow the same for the palm-sized drink can.",
+        "unseen": "Pick the cylindrical brown drink can with white markings, set it in the hard plastic rectangular box, then repeat with the can with gold logo design."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Begin with the Coca-Cola soda can, place it in the plasticbox for keeping items safe, finish with the hand-sized red can for drinks into the plasticbox for keeping items safe.",
+        "unseen": "Pick the palm-sized red metal Coca-Cola can, place it into the portable light blue storage plasticbox, then repeat with the small red soda can."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Lift the smooth white can with accents and the red green beverage can, and stick them into the plasticbox with smooth plastic texture",
+        "unseen": "Lift the lightweight cylindrical metal can and the hand-sized can with metallic finish, drop both into the rectangular plasticbox with locking clips."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Place the smooth cylindrical can with lime pattern and the beverage can with red green graphics into the plasticbox with hinged lid using both arms.",
+        "unseen": "Pick the cylindrical can with bright colors and place it into the portable light blue storage plasticbox. Then do the same for the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Transfer the beverage can with red green graphics to the smooth blue hard plasticbox, then transfer the rounded metallic can to the smooth blue hard plasticbox.",
+        "unseen": "Grab the cylindrical can with smooth surface and drop it into the hard plastic rectangular box, then do the same for the light brown cylindrical can."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100051,
+      "instructions": {
+        "seen": "First move the bright red drink container can to the deep blue box for storage, then move the compact metal drink can into the deep blue box for storage.",
+        "unseen": "Grab the can with gold logo design and the gold and red soda can and place them in the rectangular plasticbox"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Pick up the medium-sized soda can using one arm, set it in the blue plastic rectangular storage box, repeat for the small light brown cylindrical can.",
+        "unseen": "Pick the can with red body, place it into the hard plastic rectangular box, then repeat with the cylindrical brown drink can with white markings."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Grab the medium metal can, insert it into the blue plasticbox, then grab the beverage can with printed label and repeat.",
+        "unseen": "Pick the lightweight cylindrical metal can, set it in the smooth exterior blue plasticbox, then repeat with the lightweight cylindrical metal can."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Pick the red beverage can with curved top and the red can with gold illustrations using both arms and put them in the durable plasticbox with side handle",
+        "unseen": "Pick the small aluminum can and place it into the portable light blue storage plasticbox. Then do the same for the gold and red soda can."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Use the arms to transfer the small soda can with lime graphics and the can with red green label into the deep blue plasticbox with grooves.",
+        "unseen": "Pick the cylindrical can with bright colors and place it into the rectangular plasticbox. Then do the same for the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Grab the red beverage can with curved top, transfer it to the plasticbox with grooved sides, then repeat with the white can.",
+        "unseen": "Pick the can with gold logo design, place it into the hard plastic rectangular box, then repeat with the can with shiny smooth surface."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Drop the drink can with bright colors and the metallic soda can into the medium storage plasticbox with both arms",
+        "unseen": "Grab the hand-sized can with metallic finish and the gold and red soda can and place them in the smooth exterior blue plasticbox"
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Move the can with gold top lid and the can with red-orange text one at a time into the medium box with angled sides.",
+        "unseen": "Pick the lightweight cylindrical metal can, set it in the rectangular plasticbox, then repeat with the lightweight cylindrical metal can."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Use both arms, position the red can with smooth metallic texture and the soda can with lime illustration within the durable plasticbox with side handle.",
+        "unseen": "Pick the red can, set it in the medium-sized smooth plasticbox, then repeat with the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Move the red-orange text on white can into the deep blue box for storage, then pick and drop the colorful can with lime and orange design into the same box.",
+        "unseen": "Grab the metal can fits easily in hand, drop it in the hard plastic rectangular box, and do the same for the cylindrical can with smooth surface."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Transfer the metal can with printed white graphics and the metallic can with rounded edges into the plasticbox for carrying items using dual arms",
+        "unseen": "Grab the light brown cylindrical can, drop it in the rectangular plasticbox with locking clips, and do the same for the gold and red soda can."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Place the Coca-Cola soda can and the can with red-orange text into the blue plasticbox for storing things using both arms.",
+        "unseen": "Lift the small red soda can and the metal can fits easily in hand, drop both into the medium-sized smooth plasticbox."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100063,
+      "instructions": {
+        "seen": "With both arms, transfer the red shiny can with green label and the green red metallic soda can into the medium blue plasticbox.",
+        "unseen": "Pick the red can, place it into the rectangular plasticbox, then repeat with the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Use both arms to move the smooth brown can with rounded edges and the medium metal can into the plasticbox with grooved sides.",
+        "unseen": "Move the cylindrical brown drink can with white markings into the smooth exterior blue plasticbox, then move the lightweight cylindrical metal can into the smooth exterior blue plasticbox."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Use your arms to set the medium metal can and the light brown can with smooth texture gently into the deep blue box for storage.",
+        "unseen": "Grab the metal can fits easily in hand and drop it into the hard plastic rectangular box, then do the same for the cylindrical brown drink can with white markings."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Pick the smooth red can, place it inside the light blue rectangular storage plasticbox, follow the same for the compact metal drink can.",
+        "unseen": "Move the can with red body into the medium-sized smooth plasticbox, then move the small aluminum can into the medium-sized smooth plasticbox."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Employ both arms to pick the small soda can with lime graphics and the red can with smooth metallic texture, and place them inside the light blue plasticbox.",
+        "unseen": "Pick the cylindrical can with bright colors, place it into the portable light blue storage plasticbox, then repeat with the palm-sized red metal Coca-Cola can."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100072,
+      "instructions": {
+        "seen": "First move the metal can with printed white graphics to the plasticbox with grooved sides, then move the metallic can with rounded edges into the plasticbox with grooved sides.",
+        "unseen": "Move the rounded can with smooth printed surface into the smooth exterior blue plasticbox, then move the can with gold logo design into the smooth exterior blue plasticbox."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Identify the red drink can with white lid, place it in the boxy light blue plasticbox, do the same for the gold patterned beverage can.",
+        "unseen": "Move the can with red body into the portable light blue storage plasticbox, then move the can with gold logo design into the portable light blue storage plasticbox."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use both arms to move the red soda can with green accents and the green red metallic soda can into the plasticbox with grooved sides",
+        "unseen": "Pick the red can, set it in the smooth exterior blue plasticbox, then repeat with the cylindrical can with smooth surface."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use arms to set the smooth red soda can and the light brown can with smooth texture into the rectangular plasticbox with rounded edges.",
+        "unseen": "Grab the small aluminum can and drop it into the medium-sized smooth plasticbox, then do the same for the rounded can with smooth printed surface."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Grab the medium-sized soda can, transfer it to the blue box for storing things, then repeat with the can with gold top lid.",
+        "unseen": "Pick the red can, place it into the rectangular plasticbox, then repeat with the lightweight cylindrical metal can."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Move the gold patterned beverage can and the hand-sized red can for drinks together into the smooth blue hard plasticbox",
+        "unseen": "Lift the small aluminum can and the small red soda can, drop both into the rectangular plasticbox."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Place the drink can with smooth red finish and the hand-sized red can for drinks in the durable plasticbox with side handle using both arms.",
+        "unseen": "Pick up the red can with white top and the small red soda can, drop them together into the portable light blue storage plasticbox"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Use the arms to transfer the gold patterned beverage can and the red green beverage can into the durable plasticbox with side handle.",
+        "unseen": "Lift the small aluminum can and the cylindrical can with bright colors, drop both into the medium-sized smooth plasticbox."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Transfer the metal can with red base to the plasticbox with hinged lid, then transfer the cylindrical white glossy can to the plasticbox with hinged lid.",
+        "unseen": "Move the can with red body into the rectangular plasticbox with locking clips, then move the metal can fits easily in hand into the rectangular plasticbox with locking clips."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100083,
+      "instructions": {
+        "seen": "First pick the smooth light brown can, place it in the smooth blue hard plasticbox, then repeat for the metal can with red base.",
+        "unseen": "Move the cylindrical brown drink can with white markings into the smooth exterior blue plasticbox, then move the red can with white top into the smooth exterior blue plasticbox."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Pick the red and white beverage can, place it inside the deep blue plasticbox with grooves, follow the same for the can with sealed gold top.",
+        "unseen": "Pick the red can with white top, set it in the hard plastic rectangular box, then repeat with the can with shiny smooth surface."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Grip the soda can with lime illustration and insert it into the medium blue plasticbox, then repeat for the drink can with light brown shade.",
+        "unseen": "Move the hand-sized can with metallic finish into the smooth exterior blue plasticbox, then move the rounded can with smooth printed surface into the smooth exterior blue plasticbox."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Lift the can with red green label into the light blue rectangular storage plasticbox, then the metallic soda can to the light blue rectangular storage plasticbox without delay.",
+        "unseen": "Move the cylindrical can with bright colors into the portable light blue storage plasticbox, then move the small aluminum can into the portable light blue storage plasticbox."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Lift the red and white beverage can and the red can with white lettering, then set them inside the plasticbox for carrying items",
+        "unseen": "Grab the can with red body and the small red soda can and place them in the medium-sized smooth plasticbox"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Place the smooth red can and the small light brown cylindrical can into the light blue rectangular storage plasticbox using both arms.",
+        "unseen": "Pick up the red can with white top and the light brown cylindrical can, drop them together into the rectangular plasticbox with locking clips"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Use both arms to place the smooth red soda can and the Coca-Cola soda can into the smooth blue plasticbox with handle.",
+        "unseen": "Pick the small aluminum can, place it into the medium-sized smooth plasticbox, then repeat with the red can."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Use arms to pick the smooth red can, drop it in the blue plasticbox for storing things, repeat for the red-orange text on white can.",
+        "unseen": "Pick the red can with white top, set it in the portable light blue storage plasticbox, then repeat with the metal can fits easily in hand."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Grab the red can with white lettering, insert it into the plasticbox with smooth plastic texture, then grab the can with gold top lid and repeat.",
+        "unseen": "Move the small red soda can into the rectangular plasticbox with locking clips, then move the metal can fits easily in hand into the rectangular plasticbox with locking clips."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Use the arms to transfer the metal can with red base and the white patterned brown metal can into the plasticbox with hinged lid.",
+        "unseen": "Grab the red can, drop it into the medium-sized smooth plasticbox. Repeat for the light brown cylindrical can."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Move the red can with white Coca-Cola logo and the metallic can with rounded edges one at a time into the light blue rectangular storage plasticbox.",
+        "unseen": "Pick the small red soda can, place it into the medium-sized smooth plasticbox, then repeat with the small aluminum can."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Lift the hand-sized metallic can and the red green can, and stick them into the plasticbox with rounded corners and lid",
+        "unseen": "Pick the rounded can with smooth printed surface, set it in the medium-sized smooth plasticbox, then repeat with the cylindrical can with bright colors."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Pick the small light brown cylindrical can, place it inside the boxy light blue plasticbox, follow the same for the red soda can with green accents.",
+        "unseen": "Grab the cylindrical brown drink can with white markings, drop it into the rectangular plasticbox with locking clips. Repeat for the red can."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100101,
+      "instructions": {
+        "seen": "First pick the cylindrical metal can, place it in the blue plastic rectangular storage box, then repeat for the Coca-Cola soda can.",
+        "unseen": "Pick the red can, place it into the smooth exterior blue plasticbox, then repeat with the red can."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Lift the metal can with red base and the drink can with light brown shade, then set them inside the medium storage plasticbox",
+        "unseen": "Grab the red can with white top and drop it into the rectangular plasticbox, then do the same for the rounded can with smooth printed surface."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Transfer the red and white beverage can into the medium storage plasticbox, then position the can with red green label within the medium storage plasticbox.",
+        "unseen": "Pick the red can with white top, place it into the rectangular plasticbox, then repeat with the hand-sized can with metallic finish."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Drop the red and gold cylindrical can and the red cylindrical can with silver top into the blue plasticbox with both arms",
+        "unseen": "Lift the gold and red soda can and the red can, drop both into the rectangular plasticbox."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Transfer the rounded metallic can into the rectangular plasticbox with rounded edges, then position the light brown can with smooth texture within the rectangular plasticbox with rounded edges.",
+        "unseen": "Pick up the light brown cylindrical can and the cylindrical brown drink can with white markings, drop them together into the medium-sized smooth plasticbox"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Grab the drink can with bright colors, insert it into the medium storage plasticbox, then grab the compact metal drink can and repeat.",
+        "unseen": "Pick the hand-sized can with metallic finish, place it into the rectangular plasticbox, then repeat with the can with gold logo design."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Place the red drink can with white lid and the red drink can with white lid into the blue box with angled edges using both arms.",
+        "unseen": "Move the red can with white top into the hard plastic rectangular box, then move the red can with white top into the hard plastic rectangular box."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Use dual arms to pick the red green beverage can and the red and gold cylindrical can, placing both in the durable plasticbox with side handle.",
+        "unseen": "Move the cylindrical can with bright colors into the rectangular plasticbox with locking clips, then move the can with gold logo design into the rectangular plasticbox with locking clips."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Identify the hand-sized red can for drinks, place it in the rectangular plasticbox with rounded edges, do the same for the red can with smooth metallic texture.",
+        "unseen": "Pick up the small red soda can and the palm-sized red metal Coca-Cola can, drop them together into the medium-sized smooth plasticbox"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Utilize the arms to deposit both the metallic can with rounded edges and the metal can with red base into the smooth blue hard plasticbox.",
+        "unseen": "Pick up the can with gold logo design and the red can, drop them together into the hard plastic rectangular box"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Place the cylindrical can with flat surfaces and the red soda can with green accents into the blue box with angled edges using both arms.",
+        "unseen": "Grab the red can, drop it in the hard plastic rectangular box, and do the same for the red can."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Use the arms to transfer the smooth red can and the rounded red Coca-Cola soda container into the durable plasticbox with side handle.",
+        "unseen": "Pick the can with red body, place it into the medium-sized smooth plasticbox, then repeat with the palm-sized red metal Coca-Cola can."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Use your arms to set the light brown can with smooth texture and the drink can with smooth red finish gently into the blue plastic rectangular storage box.",
+        "unseen": "Move the rounded can with smooth printed surface into the rectangular plasticbox, then move the can with red body into the rectangular plasticbox."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Move the red shiny can with green label to the deep blue box for storage and repeat with the white patterned brown metal can.",
+        "unseen": "Pick the can with red body, place it into the hard plastic rectangular box, then repeat with the rounded can with smooth printed surface."
+      }
+    }
+  ]
+}

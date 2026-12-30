@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+/docs/site/assets/*.mp4 binary
+/docs/site/assets/**/*.mp4 binary

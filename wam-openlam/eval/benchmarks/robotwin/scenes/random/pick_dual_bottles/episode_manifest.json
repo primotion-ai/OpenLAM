@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "pick_dual_bottles",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Hold the Coca-Cola bottle in one hand, then hold the smooth green plastic bottle in the other.",
+        "unseen": "Pick up the brown bottle and the green plastic bottle with ridged bottom simultaneously."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Take the bottle with white neck and red top with one arm, hold the bottle with ridges near base too.",
+        "unseen": "Grab the brown bottle and the green plastic bottle with ridged bottom with arms."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Hold the brown bottle with red label and the smooth green bottle separately.",
+        "unseen": "Pick the plastic soda bottle, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Grab the dark drink bottle with logo with one arm, the plastic bottle with the other.",
+        "unseen": "Take hold of the bottle with red screw cap and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Grab the bottles the narrow-necked bottle and the bottle with narrow top.",
+        "unseen": "Use one arm to grab the bottle with red screw cap, the other for the green bottle."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Hold the plastic drink bottle and the medium green bottle using both arms separately.",
+        "unseen": "Pick the bottle with red screw cap with one arm, the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Grab and lift the long thin bottle, then lift the bottle with white printed label next.",
+        "unseen": "Pick up the brown bottle and the green plastic bottle with ridged bottom simultaneously."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Raise the smooth bottle with red lid first, then grab the bottle with ridges near base next.",
+        "unseen": "Use one arm to grab the brown bottle, the other for the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Handle the smooth bottle with red lid, then handle the bottle with white printed label without arm specifics.",
+        "unseen": "Use one arm to grab the plastic soda bottle, the other for the green bottle."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Catch the bottle with ridges on bottom in one arm, the plastic bottle in the other.",
+        "unseen": "Lift the brown bottle and the green bottle using both arms."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Hold the long thin bottle and the bottle with narrow top, one in each hand.",
+        "unseen": "Pick the plastic soda bottle, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Use one arm for the medium dark brown bottle and the other for the green bottle with indented base.",
+        "unseen": "Grab the bottle with red screw cap with one arm, grab the green bottle with the other."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Lift the brown bottle with red label in one arm and the handheld green bottle in the other.",
+        "unseen": "Take hold of the bottle with red screw cap and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Pick the long thin bottle with one hand, pick the smooth green bottle next.",
+        "unseen": "Lift the bottle with red screw cap and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Lift both the long thin bottle and the green bottle with indented base bottles.",
+        "unseen": "Grab the brown bottle with one arm, grab the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Lift the bottle with ridges on bottom in one hand and the bottle with ridges near base in the other.",
+        "unseen": "Pick up the brown bottle and the green bottle using both arms."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Grab and lift the long thin bottle, then lift the smooth green plastic bottle next.",
+        "unseen": "Hold the brown bottle in one hand, the green bottle with white label in the other."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Hold the long thin bottle in one hand, the bottle with rounded neck in another.",
+        "unseen": "Hold the brown bottle in one hand, the green plastic bottle with ridged bottom in the other."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Take the brown bottle with red label, then use the other arm for the plastic bottle.",
+        "unseen": "Grab the plastic soda bottle with one arm, grab the green bottle with white label with the other."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Handle the long thin bottle and the plastic bottle together without arm details.",
+        "unseen": "Pick the plastic soda bottle, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Raise the red-capped bottle first, then grab the bottle with white printed label next.",
+        "unseen": "Hold the brown bottle in one hand, the green plastic bottle with ridged bottom in the other."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Grab the Coca-Cola bottle first, then grab the handheld green bottle second.",
+        "unseen": "Take hold of the brown bottle and the green plastic bottle with ridged bottom at once."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Grab the dark drink bottle with logo with one arm, the bottle with rounded neck with the other.",
+        "unseen": "Pick up the plastic soda bottle and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Pick up the red-capped bottle and the bottle with ridges near base together.",
+        "unseen": "Pick the plastic soda bottle, then pick the green bottle."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Lift the hand-sized soda bottle with one arm and the plastic bottle with the other.",
+        "unseen": "Lift the brown bottle and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Catch the bottle with ridges on bottom, then catch the bottle with rounded neck without mentioning arms.",
+        "unseen": "Pick up the bottle with red screw cap and the green plastic bottle with ridged bottom simultaneously."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Grab the hand-sized soda bottle with one hand, then reach for the bottle with white printed label.",
+        "unseen": "Hold the plastic soda bottle in one hand, the green bottle with white label in the other."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Use one arm for the plastic drink bottle and the other for the bottle with ridges near base.",
+        "unseen": "Pick the brown bottle, then pick the green bottle."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Reach for the brown bottle with red label, then grab the medium-sized green bottle.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Grab the medium dark brown bottle first, then grab the bottle with narrow top second.",
+        "unseen": "Take hold of the plastic soda bottle and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Lift the red-capped bottle in one hand and the medium green bottle with capped neck in the other.",
+        "unseen": "Take hold of the plastic soda bottle and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Lift the dark drink bottle with logo in one hand and the smooth green bottle in the other.",
+        "unseen": "Pick up the plastic soda bottle and the green bottle simultaneously."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Secure the red-capped bottle and the bottle with rounded neck using separate hands.",
+        "unseen": "Hold the brown bottle in one hand, the green bottle with white label in the other."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Catch the medium dark brown bottle, then catch the green bottle with indented base after.",
+        "unseen": "Grab the plastic soda bottle and the green bottle with arms."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Lift the narrow-necked bottle in one arm and the bottle with white printed label in the other.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle simultaneously."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Secure the red-capped bottle in one hand, the handheld green bottle in other.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Hold the bottle with ridges on bottom and the handheld green bottle, one in each hand.",
+        "unseen": "Pick the plastic soda bottle with one arm, the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick the smooth bottle with red lid with one hand, the medium green bottle with capped neck with another.",
+        "unseen": "Use one arm to grab the bottle with red screw cap, the other for the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Pick up the long thin bottle and the plastic bottle together.",
+        "unseen": "Pick up the brown bottle and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Pick up the bottle with white neck and red top and the bottle with ridges near base using separate hands.",
+        "unseen": "Pick the plastic soda bottle with one arm, the green bottle with the other."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Grasp the medium dark brown bottle and the medium green bottle at the same time.",
+        "unseen": "Pick the brown bottle, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Lift the bottle with white neck and red top in one arm and the green bottle with indented base in the other.",
+        "unseen": "Lift the bottle with red screw cap and the green plastic bottle with ridged bottom using both arms."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Grasp the dark drink bottle with logo and the medium green bottle with capped neck with both arms.",
+        "unseen": "Take hold of the brown bottle and the green plastic bottle with ridged bottom at once."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Lift both the bottle with white neck and red top and the green bottle with indented base bottles.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Handle the bottle with white neck and red top, then handle the medium green bottle without arm specifics.",
+        "unseen": "Pick up the plastic soda bottle and the green plastic bottle with ridged bottom using both arms."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Catch the long thin bottle with one arm, then grab the handheld green bottle.",
+        "unseen": "Pick the brown bottle with one arm, the green bottle with the other."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Lift the red-capped bottle and the bottle with white printed label together with both hands.",
+        "unseen": "Hold the bottle with red screw cap in one hand, the green plastic bottle with ridged bottom in the other."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Use each arm to hold the bottle with ridges on bottom and the medium green bottle.",
+        "unseen": "Lift the plastic soda bottle and the green plastic bottle with ridged bottom using both arms."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Lift the brown bottle with red label in one hand and the bottle with narrow top in the other.",
+        "unseen": "Pick the brown bottle, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Take the red-capped bottle with one arm, hold the bottle with rounded neck too.",
+        "unseen": "Pick up the plastic soda bottle and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Hold the narrow-necked bottle and the plastic bottle using both arms separately.",
+        "unseen": "Take hold of the brown bottle and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Pick up the medium dark brown bottle and the handheld green bottle using separate hands.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Secure the plastic drink bottle in one hand, the medium-sized green bottle in other.",
+        "unseen": "Hold the brown bottle in one hand, the green bottle with white label in the other."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Catch the hand-sized soda bottle, then catch the smooth green plastic bottle without mentioning arms.",
+        "unseen": "Pick up the bottle with red screw cap and the green plastic bottle with ridged bottom simultaneously."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Catch the dark drink bottle with logo in one arm, the medium-sized green bottle in the other.",
+        "unseen": "Lift the brown bottle and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Use separate arms to pick the red-capped bottle and the smooth green bottle.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Hold onto the bottle with ridges on bottom and the smooth green bottle using both hands.",
+        "unseen": "Pick up the brown bottle and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Lift the plastic drink bottle with one arm and the bottle with narrow top with the other.",
+        "unseen": "Pick up the plastic soda bottle and the green plastic bottle with ridged bottom simultaneously."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Catch the narrow-necked bottle first, then catch the bottle with rounded neck.",
+        "unseen": "Take hold of the plastic soda bottle and the green plastic bottle with ridged bottom at once."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Pick the dark drink bottle with logo first and then the smooth green plastic bottle.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle simultaneously."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Lift the bottle with white neck and red top and the bottle with rounded neck simultaneously with both arms.",
+        "unseen": "Pick the plastic soda bottle with one arm, the green bottle with white label with the other."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Catch the plastic drink bottle first, then catch the handheld green bottle.",
+        "unseen": "Take hold of the bottle with red screw cap and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Hold the hand-sized soda bottle and the bottle with ridges near base separately.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Handle the brown bottle with red label and the medium-sized green bottle together without arm details.",
+        "unseen": "Lift the brown bottle and the green bottle using both arms."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Pick up the bottle with white neck and red top and the medium-sized green bottle together.",
+        "unseen": "Grab the plastic soda bottle with one arm, grab the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Pick the dark drink bottle with logo in one arm and the smooth green plastic bottle in the other.",
+        "unseen": "Lift the bottle with red screw cap and the green plastic bottle with ridged bottom using both arms."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Grab the bottle with ridges on bottom with one arm, the smooth green bottle with the other.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle simultaneously."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Hold the long thin bottle and the medium-sized green bottle using both arms separately.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Pick the bottle with ridges on bottom with one hand, pick the smooth green bottle next.",
+        "unseen": "Pick up the plastic soda bottle and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Grab the hand-sized soda bottle and the medium green bottle with capped neck one by one.",
+        "unseen": "Pick up the brown bottle and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Lift bottle the dark drink bottle with logo, then bottle the bottle with white printed label.",
+        "unseen": "Lift the brown bottle and the green plastic bottle with ridged bottom using both arms."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Hold the smooth bottle with red lid in one hand, the handheld green bottle in another.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use each arm to hold the bottle with ridges on bottom and the medium green bottle.",
+        "unseen": "Grab the plastic soda bottle with one arm, grab the green bottle with the other."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Pick up the plastic drink bottle and the bottle with narrow top using separate hands.",
+        "unseen": "Hold the bottle with red screw cap in one hand, the green bottle in the other."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Hold the long thin bottle in one hand, the medium green bottle in another.",
+        "unseen": "Pick the brown bottle, then pick the green bottle."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Grab the bottles the long thin bottle and the bottle with white printed label.",
+        "unseen": "Pick the plastic soda bottle with one arm, the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Hold the dark drink bottle with logo and the green bottle with indented base, one in each hand.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Pick the red-capped bottle in one arm and the medium green bottle in the other.",
+        "unseen": "Use one arm to grab the bottle with red screw cap, the other for the green bottle."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Catch the Coca-Cola bottle with one arm, then grab the medium green bottle with capped neck.",
+        "unseen": "Pick the plastic soda bottle, then pick the green bottle."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Lift the bottle with white neck and red top in one arm and the medium green bottle in the other.",
+        "unseen": "Pick the bottle with red screw cap with one arm, the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Pick up the red-capped bottle and the medium green bottle using separate hands.",
+        "unseen": "Use one arm to grab the brown bottle, the other for the green bottle."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Grab the Coca-Cola bottle with one arm, the medium green bottle with capped neck with the other.",
+        "unseen": "Pick the brown bottle, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Catch the medium dark brown bottle, then catch the bottle with rounded neck without mentioning arms.",
+        "unseen": "Take hold of the bottle with red screw cap and the green bottle with white label at once."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Hold onto the brown bottle with red label and the bottle with ridges near base using both hands.",
+        "unseen": "Pick the brown bottle, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Use separate arms to pick the narrow-necked bottle and the bottle with rounded neck.",
+        "unseen": "Pick the plastic soda bottle, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Handle the brown bottle with red label, then handle the smooth green bottle without arm specifics.",
+        "unseen": "Lift the plastic soda bottle and the green bottle with white label using both arms."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Hold onto the brown bottle with red label and the smooth green plastic bottle using both hands.",
+        "unseen": "Grab the bottle with red screw cap with one arm, grab the green bottle with white label with the other."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Hold the dark drink bottle with logo and the bottle with ridges near base, one in each hand.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Use each arm to hold the medium dark brown bottle and the green bottle with indented base.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Take the Coca-Cola bottle, then use the other arm for the green bottle with indented base.",
+        "unseen": "Pick up the plastic soda bottle and the green plastic bottle with ridged bottom simultaneously."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Pick the smooth bottle with red lid first and then the medium-sized green bottle.",
+        "unseen": "Grab the plastic soda bottle with one arm, grab the green bottle with white label with the other."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Catch the dark drink bottle with logo in one arm, the green bottle with indented base in the other.",
+        "unseen": "Grab the brown bottle with one arm, grab the green plastic bottle with ridged bottom with the other."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Hold the smooth bottle with red lid and the medium green bottle with capped neck using both arms separately.",
+        "unseen": "Pick up the brown bottle and the green bottle with white label simultaneously."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Hold the Coca-Cola bottle and the plastic bottle using both arms.",
+        "unseen": "Pick the bottle with red screw cap, then pick the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Catch the red-capped bottle in one arm, the medium-sized green bottle in the other.",
+        "unseen": "Pick up the bottle with red screw cap and the green bottle using both arms."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Handle the long thin bottle, then handle the smooth green plastic bottle without arm specifics.",
+        "unseen": "Use one arm to grab the brown bottle, the other for the green plastic bottle with ridged bottom."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Handle the bottle with white neck and red top, then handle the green bottle with indented base without arm specifics.",
+        "unseen": "Pick the plastic soda bottle, then pick the green bottle with white label."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Pick up the hand-sized soda bottle and the smooth green plastic bottle using separate hands.",
+        "unseen": "Hold the bottle with red screw cap in one hand, the green bottle with white label in the other."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Hold the narrow-necked bottle and the bottle with white printed label using both arms separately.",
+        "unseen": "Hold the plastic soda bottle in one hand, the green plastic bottle with ridged bottom in the other."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Lift both the bottle with ridges on bottom and the medium-sized green bottle bottles.",
+        "unseen": "Pick up the plastic soda bottle and the green plastic bottle with ridged bottom using both arms."
+      }
+    }
+  ]
+}

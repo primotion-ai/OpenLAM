@@ -1,0 +1,18 @@
+{
+  "prompt": "Hang the cup on the cup rack.",
+  "cameras": [
+    "camera_top",
+    "camera_fisheye_left",
+    "camera_fisheye_right"
+  ],
+  "episodes": [
+    {
+      "path": "ep0",
+      "split": "train"
+    },
+    {
+      "path": "ep1",
+      "split": "test"
+    }
+  ]
+}

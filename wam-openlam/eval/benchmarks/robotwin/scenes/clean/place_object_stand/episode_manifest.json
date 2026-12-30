@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_object_stand",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Transfer the dark gray mouse to the displaystand with angled support securely with the right arm.",
+        "unseen": "Grab the hand-sized dark gray mouse using the right arm and place on the rectangular base displaystand."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Grab the blue plastic stapler with silver metal and set it on the medium black plastic displaystand",
+        "unseen": "Place the small hand-sized stapler on the black frame displaystand with open sides with the left arm."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Place the light teal toycar with white roof on the angled black displaystand after grabbing it",
+        "unseen": "Use the left arm to place the plastic teal car with wheels on the medium-sized displaystand"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Place the plastic stapler with metal top precisely on top of the plastic displaystand.",
+        "unseen": "Set the stapler with smooth plastic body onto the displaystand with angled sides using the right arm."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Move the rounded computer mouse to the black stand for display purposes and release it",
+        "unseen": "Set the dark gray computer mouse with logo on the black displaystand."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Take the compact office stapler and set it on the medium displaystand",
+        "unseen": "Use the left arm to grab the paper stapler with curved handle and place it on the angled rectangular metal displaystand"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Pick the toycar with black tires with the right arm and place on the medium black angled displaystand.",
+        "unseen": "Set the gray base toycar on the rectangular base displaystand."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Use the left arm to lift the white and black colored bell and set on the black shiny displaystand with smooth texture.",
+        "unseen": "Set the smooth metal bell on the tabletop-sized displaystand."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Take the compact red stapler with silver accents with the left arm and put it on the black displaystand.",
+        "unseen": "Grab the shiny red plastic stapler, then place it on the tabletop-sized displaystand"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Lift the blue stapler and position it on the hollow black displaystand",
+        "unseen": "Use the right arm to place the blue stapler with smooth finish on the displaystand with hollow center"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Locate the lightweight black remotecontrol, pick it up, and place on the displaystand with rectangular hollow space.",
+        "unseen": "Place the remotecontrol with a curved shape on the tabletop-sized displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Pick up the red stapler for binding papers and drop it on the medium black displaystand.",
+        "unseen": "Set the stapler with smooth plastic body onto the displaystand with hollow center using the right arm."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Set the blue bell in position on the angled displaystand.",
+        "unseen": "Grab the blue bell with glossy finish, then place it on the medium brown displaystand with slot"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Locate the palm-sized blue toycar, pick it up, and place on the smooth textured black displaystand.",
+        "unseen": "Place the toycar with rounded body on the displaystand with hollow center with the left arm."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Grab the rounded bell with flat black part using the right arm and place it on the metallic brown displaystand with cutout",
+        "unseen": "Place the smooth metal bell on the medium brown displaystand with slot with the right arm."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Grab the pink toycar using the left arm and place it on the compact angled black displaystand",
+        "unseen": "Place the pink toycar with white bumper on the rectangular base displaystand using the left arm."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Move the white body stapler with accents using the left arm and place on the medium-sized rectangular displaystand",
+        "unseen": "Use the left arm to place the white stapler on the black displaystand."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Grab and place the slim remote control directly on the smooth textured black displaystand.",
+        "unseen": "Place the black remote control onto the displaystand with hollow center with the left arm"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Pick up the blue stapler and set it on the angled black smooth displaystand.",
+        "unseen": "Place the small hand-sized stapler onto the compact black hollow displaystand with the right arm"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Lift the blue stapler with silver staple tray and position on the black displaystand",
+        "unseen": "Place the hand-size bright blue stapler on the medium-sized displaystand using the left arm."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Pick the compact tabletop bell with the left arm and place on the smooth black rectangular displaystand.",
+        "unseen": "Place the medium-sized bell onto the rectangular base displaystand with the left arm"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Move the plastic toycar onto the rectangular displaystand.",
+        "unseen": "Set the blue toycar onto the angled rectangular metal displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Place the oval-shaped mouse for computer use precisely on top of the displaystand for holding items.",
+        "unseen": "Use the left arm to place the hand-sized black-gray mouse on the medium-sized hollow black displaystand."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Select the left arm, grab the small mouse with smooth surface, and move it to the medium black angled displaystand",
+        "unseen": "Use the left arm to place the hand-sized black-gray mouse on the rectangular displaystand"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Grab the stapler with silver staple tray with the left arm and move to the black displaystand",
+        "unseen": "Grab the black stapler, then place it on the medium-sized displaystand"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Pick up the blue dome-shaped bell using the left arm and set it on the simple black displaystand.",
+        "unseen": "Use the left arm to grab the palm-sized bell and place it on the hollow rectangular black displaystand"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Move the colorful rubikscube using the left arm and place on the shiny black rectangular displaystand",
+        "unseen": "Place the handheld rubikscube on the medium displaystand with smooth finish with the left arm."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Set the colorful rubikscube for twisting and solving in position on the displaystand for holding items.",
+        "unseen": "Grab the hand-sized rubikscube with colored squares using the left arm and place on the black frame displaystand with open sides."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Pick the rubikscube showing red and white squares up and place on the brown displaystand with rectangular opening",
+        "unseen": "Place the toy cube with orange and blue squares onto the medium brown displaystand with slot with the left arm"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Locate the pink car with purple windows, pick it up, and place on the medium-sized rectangular displaystand.",
+        "unseen": "Use the right arm to place the pink toycar with white bumper on the black displaystand"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Use the right arm to move the bell shaped like half-circle dome onto the hollow black plastic displaystand.",
+        "unseen": "Use the right arm to place the lightweight bell with smooth surface on the displaystand with angled sides."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Move the small handheld remotecontrol to the hollow black plastic displaystand and set it there.",
+        "unseen": "Set the remotecontrol for controlling devices on the black displaystand."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Transfer the toycar with shiny plastic finish to the plastic black displaystand for display securely with the right arm.",
+        "unseen": "Use the right arm to place the gray base toycar on the medium-sized displaystand."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Move the dark gray palm-sized mouse onto the hand-held black displaystand.",
+        "unseen": "Set the small rounded plastic mouse onto the medium-sized displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Move the small puzzle cube using the left arm and place on the medium-sized displaystand with smooth finish",
+        "unseen": "Set the multi-colored rubikscube onto the medium brown displaystand with slot using the right arm."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Move the plastic rubikscube with six colored sides using the right arm and place on the smooth black displaystand",
+        "unseen": "Grab the toy cube with orange and blue squares using the right arm and place on the black displaystand."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Use the right arm to grab the compact tabletop bell and place on the displaystand with slanted sides.",
+        "unseen": "Place the medium-sized bell onto the medium brown displaystand with slot with the right arm"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Grab the toycar with dark gray windows with the left arm and place on the displaystand with rectangular hollow space.",
+        "unseen": "Place the blue toycar with yellow buttons on the tabletop-sized displaystand with the left arm."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Move the rounded top mouse with glossy logo to the displaystand with rectangular hollow space and set it there.",
+        "unseen": "Set the hand-sized black-gray mouse on the tabletop-sized displaystand."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Pick up the hand-sized remotecontrol and drop it on the smooth black rectangular displaystand.",
+        "unseen": "Grab the remotecontrol with button layout using the left arm and place on the rectangular displaystand."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick up the sleek remotecontrol with the left arm and set it on the medium-size black displaystand",
+        "unseen": "Use the left arm to place the remotecontrol with button layout on the compact black hollow displaystand"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Lift the simple hand bell with black stand and position it on the simple black displaystand",
+        "unseen": "Use the right arm to grab the smooth metal bell and place it on the black frame displaystand with open sides"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Position the rubikscube plastic and smooth on the plastic displaystand with hollow interior.",
+        "unseen": "Set the rubikscube for puzzle solving on the compact black hollow displaystand."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Select the left arm, grab the white body remotecontrol, and move it to the black displaystand",
+        "unseen": "Use the left arm to place the smooth plastic remotecontrol on the displaystand with hollow center."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Set the rubikscube with rotating rows and columns on the medium black angled displaystand using the right arm",
+        "unseen": "Use the right arm to grab the multi-colored rubikscube and place it on the rectangular displaystand"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Pick up the mouse with scroll wheel in center using the left arm and set it on the black smooth stand.",
+        "unseen": "Use the left arm to place the dark gray wireless mouse on the black frame displaystand with open sides"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Pick up the mouse with two buttons and wheel and drop it on the plastic black rectangular displaystand.",
+        "unseen": "Grab the hand-sized wireless mouse, then place it on the black frame displaystand with open sides"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Transfer the rubikscube cube shape using the right arm to the rectangular black stand frame.",
+        "unseen": "Place the rubikscube with yellow top on the hollow rectangular black displaystand with the right arm."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Place the blue rectangular stapler with curves on the plastic displaystand with hollow interior.",
+        "unseen": "Set the blue and white stapler onto the compact black hollow displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Grab the colorful rubikscube for twisting and solving with the left arm and move to the plastic matte displaystand",
+        "unseen": "Use the left arm to place the hand-sized rubikscube with colored squares on the rectangular base displaystand."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Grab the dark gray mouse with smooth texture using the right arm and place it on the displaystand with rectangular hollow base",
+        "unseen": "Use the right arm to place the dark gray computer mouse with logo on the angled rectangular metal displaystand"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Lift the rubikscube with yellow and orange squares and position it on the plastic displaystand",
+        "unseen": "Use the left arm to grab the rubikscube for twisting and turning and place it on the displaystand with angled sides"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Pick the blue stapler with white accents with the right arm and place on the smooth black displaystand.",
+        "unseen": "Place the hand-size bright blue stapler on the black displaystand with the right arm."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Lift the small mouse with smooth surface with the right arm and align it on the smooth textured black displaystand.",
+        "unseen": "Place the wireless mouse with left and right buttons on the tabletop-sized displaystand with the right arm."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Place the small square rubikscube on the compact angled black displaystand after grabbing it",
+        "unseen": "Use the left arm to place the rubikscube with yellow top on the rectangular displaystand"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Use the right arm to lift the remotecontrol with yellow and blue buttons and set on the plastic displaystand.",
+        "unseen": "Use the right arm to place the remotecontrol with rounded edges on the medium displaystand with smooth finish."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Grab and put the small plastic toycar on the simple black displaystand",
+        "unseen": "Use the right arm to grab the blue toycar and place it on the hollow rectangular black displaystand"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Locate the blue dome-shaped bell, pick it up, and place on the black smooth stand.",
+        "unseen": "Use the right arm to grab the palm-sized bell and place it on the black frame displaystand with open sides"
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Grab and move the rubikscube cube shape to position it on the black displaystand for showcasing things.",
+        "unseen": "Place the rubikscube for puzzle solving onto the black frame displaystand with open sides with the left arm"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Carefully place the mouse with curved ergonomic shape onto the displaystand frame.",
+        "unseen": "Place the hand-sized black-gray mouse onto the black frame displaystand with open sides with the right arm"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Transfer the rectangular remotecontrol with red button using the left arm to the rectangular displaystand.",
+        "unseen": "Grab the dark gray plastic remotecontrol, then place it on the compact black hollow displaystand"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Move the bright blue toycar with roof buttons using the right arm and place on the hollow black displaystand",
+        "unseen": "Use the right arm to place the blue toycar on the displaystand with hollow center"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Grab the small red stapler and set it on the displaystand for holding items",
+        "unseen": "Grab the stapler with silver metal top using the left arm and place on the medium-sized displaystand."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Take the plastic and metal stapler and set it on the black displaystand",
+        "unseen": "Set the white stapler onto the medium-sized displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Set the remotecontrol with curved edges on the simple black displaystand using the right arm",
+        "unseen": "Grab the remotecontrol for controlling devices using the right arm and place on the medium-sized hollow black displaystand."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Pick up the curved red stapler with the left arm and set it on the rectangular plastic displaystand",
+        "unseen": "Place the shiny red plastic stapler onto the displaystand with hollow center with the left arm"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Set the bell with brown base in position on the smooth dark metallic displaystand.",
+        "unseen": "Grab the blue bell with glossy finish using the right arm and place on the angled rectangular metal displaystand."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Take the rounded bell with flat black part with the right arm and put it on the rectangular plastic displaystand.",
+        "unseen": "Grab the medium-sized bell, then place it on the displaystand with hollow center"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Bring the rubikscube cube shape to the smooth black displaystand and set it in place.",
+        "unseen": "Use the right arm to place the rubikscube for puzzle solving on the displaystand with angled sides"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Pick the toycar with smiling face design and place it carefully onto the black rectangular frame.",
+        "unseen": "Use the left arm to place the blue toycar on the medium-sized hollow black displaystand."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Grab the yellow-blue rubikscube with the left arm and move to the hollow black displaystand",
+        "unseen": "Grab the rubikscube with yellow top using the left arm and place on the medium displaystand with smooth finish."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Grab the toycar with black and orange wheels using the left arm and place it on the black shiny displaystand with smooth texture",
+        "unseen": "Place the blue toycar on the tabletop-sized displaystand with the left arm."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Move the bell with black flat base to the displaystand for holding items using the left arm.",
+        "unseen": "Set the smooth metal bell onto the rectangular base displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Use the right arm to lift the toycar with shiny wheels and set it on the black displaystand for holding items",
+        "unseen": "Grab the compact toycar with rotating wheels using the right arm and place on the black displaystand."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Move the flat dark remotecontrol to the plastic matte displaystand using the left arm.",
+        "unseen": "Set the remotecontrol with button layout onto the medium-sized displaystand using the right arm."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Move the dark mouse with slight textured sides to the rectangular brown stand for items and set it there.",
+        "unseen": "Grab the dark gray wireless mouse, then place it on the dark brown displaystand"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Select the left arm, grab the rubikscube with smooth plastic tiles, and move it to the displaystand with smooth finish",
+        "unseen": "Place the rubikscube with yellow top on the rectangular base displaystand using the left arm."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Lift the remotecontrol with raised buttons with the left arm and align it on the compact black displaystand frame.",
+        "unseen": "Grab the remotecontrol for controlling devices, then place it on the black frame displaystand with open sides"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Pick the compact tabletop bell up and place on the sturdy black rectangular displaystand",
+        "unseen": "Grab the lightweight bell with smooth surface using the left arm and place on the displaystand with angled sides."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Place the rubikscube with green center tiles precisely on top of the rectangular displaystand.",
+        "unseen": "Grab the rubikscube for puzzle solving using the left arm and place on the tabletop-sized displaystand."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Set the hand-sized toycar with white roof bars on the displaystand with rectangular hollow base using the left arm",
+        "unseen": "Use the left arm to grab the pink toycar with white bumper and place it on the dark brown displaystand"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Take the rubikscube and set it on the hollow black plastic displaystand",
+        "unseen": "Use the right arm to place the rubikscube for puzzle solving on the compact black hollow displaystand"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Set the colorful rubikscube for twisting and solving in position on the rectangular displaystand.",
+        "unseen": "Grab the toy cube with orange and blue squares using the right arm and place on the displaystand with hollow center."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Put the kids' toycar in bright blue on the lightweight black rectangular displaystand after picking it",
+        "unseen": "Grab the blue toycar using the left arm and place on the medium-sized hollow black displaystand."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Set the plastic rubikscube with six colored sides on the plastic displaystand with hollow interior after moving it",
+        "unseen": "Grab the toy cube with orange and blue squares using the right arm and place on the black displaystand."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100089,
+      "instructions": {
+        "seen": "With the right arm, pick the plastic rubikscube with six colored sides and position it on the smooth black rectangular displaystand",
+        "unseen": "Grab the red, blue, green, yellow rubikscube, then place it on the rectangular base displaystand"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Set the mouse with two buttons and wheel in position on the displaystand with slanted sides.",
+        "unseen": "Use the right arm to place the mouse with scroll wheel on the medium brown displaystand with slot."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Pick up the rounded top mouse with glossy logo and set it on the rectangular displaystand.",
+        "unseen": "Use the left arm to place the wireless mouse with left and right buttons on the medium brown displaystand with slot"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Set the toycar with rounded edges on the rectangular black stand frame using the right arm",
+        "unseen": "Place the playable toycar with rolling wheels onto the hollow rectangular black displaystand with the right arm"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Pick up the black remotecontrol and set it on the black smooth stand.",
+        "unseen": "Use the right arm to place the remotecontrol with smooth surface on the hollow rectangular black displaystand"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Move the blue stapler to the black shiny displaystand with smooth texture and release it",
+        "unseen": "Use the right arm to grab the blue stapler for holding papers and place it on the medium displaystand with smooth finish"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Lift the rubikscube with rotating faces and position it on the displaystand with rectangular hollow base",
+        "unseen": "Grab the rubikscube for puzzle solving using the left arm and place on the medium brown displaystand with slot."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Lift the handheld black stapler with the left arm and align it on the matte black displaystand.",
+        "unseen": "Set the metal and plastic stapler on the rectangular displaystand."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Grab and put the dark gray mouse on the plastic displaystand with hollow interior",
+        "unseen": "Use the right arm to place the small rounded plastic mouse on the black displaystand"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Pick up the remotecontrol with yellow and blue buttons and drop it on the medium displaystand.",
+        "unseen": "Use the right arm to grab the remotecontrol with a curved shape and place it on the angled rectangular metal displaystand"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Set the smooth blue bell on the black smooth stand using the left arm",
+        "unseen": "Set the palm-sized bell on the hollow rectangular black displaystand."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Place the colorful cube precisely on top of the plastic displaystand with hollow interior.",
+        "unseen": "Use the left arm to place the handheld rubikscube on the displaystand with angled sides"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Set the stapler with black top section in position on the displaystand with slanted sides.",
+        "unseen": "Set the stapler with white loading section onto the medium brown displaystand with slot using the right arm."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Pick the miniature bright green toycar and place it carefully onto the shiny black rectangular displaystand.",
+        "unseen": "Use the left arm to place the plastic toycar on the medium displaystand with smooth finish"
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Bring the metal and plastic stapler to the displaystand for holding items and set it in place.",
+        "unseen": "Use the right arm to place the blue stapler with smooth finish on the rectangular base displaystand"
+      }
+    }
+  ]
+}

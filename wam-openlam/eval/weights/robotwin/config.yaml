@@ -1,0 +1,220 @@
+model:
+  video_backbone:
+    encoder:
+      name: wan22_vae
+      model_path: assets/Wan2.2-TI2V-5B
+    name: wan22_ti2v_5b
+    model_path: assets/Wan2.2-TI2V-5B
+    from_scratch: false
+    shift_video: 5.0
+    components:
+    - attr: dit
+      model_class: openwam.model.video_backbone.wan.models.dit.WanModel
+      extra_kwargs:
+        has_image_input: false
+        patch_size:
+        - 1
+        - 2
+        - 2
+        in_dim: 48
+        dim: 3072
+        ffn_dim: 14336
+        freq_dim: 256
+        text_dim: 4096
+        out_dim: 48
+        num_heads: 24
+        num_layers: 30
+        eps: 1.0e-06
+        seperated_timestep: true
+        require_clip_embedding: false
+        require_vae_embedding: false
+        fuse_vae_embedding_in_latents: true
+    - attr: vae
+      model_class: openwam.model.video_backbone.wan.models.vae.WanVideoVAE38
+      extra_kwargs: {}
+    - attr: text_encoder
+      model_class: openwam.model.video_backbone.wan.models.text_encoder.WanTextEncoder
+      extra_kwargs: {}
+    tokenizer:
+      class: openwam.model.video_backbone.wan.models.text_encoder.HuggingfaceTokenizer
+      attr: tokenizer
+      subdir: tokenizer/google/umt5-xxl
+      path_kwarg: name
+      kwargs:
+        seq_len: 512
+        clean: whitespace
+  action_backbone:
+    dim: 1024
+    ffn_dim: 4096
+    shift_action: 5.0
+  freeze:
+  - video_backbone.text_encoder
+  - video_backbone.reason1
+  - video_backbone.vae
+  - video_backbone.image_encoder
+  - video_backbone.video_encoder
+  architecture:
+    framework: dual_system
+    variant: joint_self_attn
+    action_dim: 80
+    use_proprioception: true
+    state_dim: 80
+    bridge_layers: null
+    bridge_interval: 1
+    mot_checkpoint_mixed_attn: true
+    attention_mask_mode: mutual
+    video_attention_mask_mode: first_frame_causal
+    detach_bridge: false
+    idm_video_cond_noise_prob: 0.5
+training:
+  speed_preset: null
+  debug: false
+  learning_rate: 0.0001
+  adam_betas:
+  - 0.9
+  - 0.95
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  num_epochs: 5
+  max_steps: 10675
+  batch_size: 8
+  gradient_accumulation_steps: 1
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  lr_min_ratio: 0.01
+  action_lr: null
+  video_lr: null
+  mixed_precision: bf16
+  zero_stage: 2
+  use_gradient_checkpointing: true
+  gradient_checkpointing_layers: 30
+  use_gradient_checkpointing_offload: false
+  text_encoder_offload: false
+  initialize_model_on_cpu: true
+  offload_optimizer_device: none
+  lambda_video: 1.0
+  lambda_action: 1.0
+  max_timestep_boundary: 1.0
+  min_timestep_boundary: 0.0
+  output_path: ${oc.env:OPENWAM_RUN_ROOT}/checkpoints
+  save_steps: 1000
+  save_full_states_for_resume: true
+  keep_last_k_ckpts: 3
+  finetune_ckpt_path: ${oc.env:OPENWAM_FOUNDATION}
+  resume_ckpt_path: null
+  dataset_num_workers: 13
+  use_seedable_sampler: true
+  lr_schedule_total_optimizer_steps: 10675
+  prefetch_factor: 2
+project:
+  name: openwam
+  output_dir: ${oc.env:OPENWAM_RUN_ROOT}
+  seed: 42
+  wandb:
+    project: openwam
+    run_name: robotwin-clean50k-perview4096-p2-velocity-bs256
+    entity: null
+hydra:
+  run:
+    dir: ${oc.env:OPENWAM_RUN_ROOT}/hydra
+  job:
+    chdir: false
+downstream:
+  benchmark: robotwin_clean
+  method: robotwin_per_view_p2_velocity
+  nodes: 4
+  gpus: 32
+  initial_lr: 0.0
+  warmup_steps: 534
+  validate_every: 0
+dataloader:
+  type: robotwin
+  dataset_dir: data/robotwin
+  embodiment: aloha-agilex
+  variant: clean_50
+  action_mode: eef
+  unify_action: true
+  unify_action_map:
+  - 0-9
+  - 34-43
+  unify_state_map: null
+  num_frames: 33
+  video_stride: 4
+  window_stride: 1
+  split: train
+  height: 384
+  width: 320
+  multiview: true
+  camera_layout:
+  - head_camera
+  - left_camera
+  - right_camera
+  target_camera: head_camera
+  normalize_mode: min-max
+  color_jitter:
+    enabled: true
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+    hue: 0.0
+inference:
+  steps: 20
+  action_shift: 5.0
+  la_shift: 5.0
+  video_shift: 5.0
+  num_frames: 33
+  video_num_frames: 9
+  denoise_steps: 20
+  height: 384
+  width: 320
+  denoise_mode: sync
+la:
+  tokens: 96
+  steps: 32
+  cameras:
+  - cam_head
+  - cam_left_wrist
+  - cam_right_wrist
+  native_dim: 21504
+  expert_dim: 4096
+  joint_attention_dim: 3072
+  token_layout: per_view
+  attention_mode: modality_causal
+  prediction_type: velocity
+  loss_weight: 0.1
+  teacher_step: 50000
+  teacher_checkpoint: training_assets/teacher_checkpoint
+  teacher_cache: training_assets/teacher_cache
+  normalization: train_moments_v1
+  stats:
+    schema: train_moments_v1
+    cameras:
+    - cam_head
+    - cam_left_wrist
+    - cam_right_wrist
+    episodes: 2500
+    transitions:
+    - 546393
+    - 546393
+    - 546393
+    camera_mean:
+    - -0.00024168126544610685
+    - -0.0002285815210597561
+    - -8.140588663128193e-05
+    camera_std:
+    - 0.026878274155853105
+    - 0.03753492907275065
+    - 0.03716036998759471
+    near_constant_dims:
+    - 0
+    - 0
+    - 0
+    mode: per_camera
+    mean:
+    - -0.00024168126544610685
+    - -0.0002285815210597561
+    - -8.140588663128193e-05
+    std:
+    - 0.026878274155853105
+    - 0.03753492907275065
+    - 0.03716036998759471

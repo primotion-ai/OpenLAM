@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_object_scale",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Move the bell with circular body to the black and white electronicscale and leave it there.",
+        "unseen": "Grab the blue bell with glossy finish and put it on the electronicscale"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100002,
+      "instructions": {
+        "seen": "With the left arm, secure the rounded gray mouse then release it on the medium electronicscale with gold top",
+        "unseen": "Grab the mouse with scroll wheel and drop it on the gold circular platform electronicscale"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Place the white bell carefully on the electronicscale small and rectangular using the right arm",
+        "unseen": "Pick up the smooth metal bell and set it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Using the left arm, grab the mouse with curved ergonomic shape and put it on the electronicscale red accents",
+        "unseen": "Use one arm to pick the dark gray wireless mouse for the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Set the red plastic stapler with smooth top on the white electronicscale after grabbing it with the right arm.",
+        "unseen": "Grab the paper stapler with curved handle and put it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Place the rounded bell with flat black part onto the electronicscale with a glass display using the left arm.",
+        "unseen": "Use one arm to pick the lightweight bell with smooth surface for the electronicscale"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Using the right arm, grab the dark gray mouse and place on the electronicscale for measuring weights",
+        "unseen": "With the right arm, grab the flat-bottomed mouse and position it on the electronicscale with rectangular base"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Using the right arm, pick the brown-bottomed bell then place it on the compact white electronicscale",
+        "unseen": "Grab the bell with raised round top and drop it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Pick the blue stapler with black handle area with the right arm and move it to the electronicscale with silver buttons",
+        "unseen": "Use the right arm to put the plastic stapler on the lightweight electronicscale for measuring weight."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100012,
+      "instructions": {
+        "seen": "After grabbing the flat-topped bell, place it on the electronicscale with black weighing pad.",
+        "unseen": "Pick up the bell with raised round top and set it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Take the dark mouse with slight textured sides and place it over the electronicscale",
+        "unseen": "Use the left arm to put the wireless mouse with left and right buttons on the electronicscale with rectangular base."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Use the left arm to lift the stapler with silver staple tray onto the white electronicscale",
+        "unseen": "Pick the metal and plastic stapler up and put it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Grab the blue stapler, then place it smoothly on the white electronicscale with red buttons",
+        "unseen": "Use the left arm to put the hand-size bright blue stapler on the electronicscale with circular platform."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Pick the white bell up and set it on the white electronicscale.",
+        "unseen": "Grab the lightweight bell with smooth surface and drop it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Place the plastic and metal bell on the compact electronicscale with one arm",
+        "unseen": "Pick up the lightweight bell with smooth surface and set it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Place the bell with brown base carefully on the electronicscale with circular gold ring using the left arm",
+        "unseen": "Grab the bell with raised round top and place it on the electronicscale featuring gold accents."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Lift the oval-shaped mouse for computer use and drop it onto the electronicscale with rubber feet",
+        "unseen": "Grab the dark gray wireless mouse and drop it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Hold the curved black stapler with the left arm, set it down on the electronicscale digital display",
+        "unseen": "With the left arm, grab the palm-sized black stapler and position it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Take the flat-topped bell and put it down on the small weighing electronicscale",
+        "unseen": "Grab the palm-sized bell and place it on the electronicscale with rectangular base"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Grab the blue stapler with curved design with the left arm and set it on the compact electronicscale",
+        "unseen": "Grab the stapler with white loading section and set it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Lift the compact matte gray computer mouse with the left arm and set it on the electronicscale with black control panel.",
+        "unseen": "Grab the wireless mouse with left and right buttons and put it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Lift the red plastic stapler with smooth top and stick it on the electronicscale with metallic dial carefully",
+        "unseen": "Pick the red stapler with silver chamber up and put it on the electronicscale featuring gold accents"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Pick the oval-shaped mouse for computer use with the left arm and move it to the electronicscale with black pad",
+        "unseen": "Grab the dark gray wireless mouse and drop it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Move the bell with metallic top and plastic base to the electronicscale black and white design and leave it there.",
+        "unseen": "Grab the smooth metal bell and place it on the electronicscale flat base and stand."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Place the handheld red stapler on the electronicscale with silver buttons with one arm",
+        "unseen": "Pick up the stapler with silver metal top and set it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Grab the dark ergonomic mouse for computer navigation with the right arm and set it on the electronicscale with rubber feet",
+        "unseen": "Pick up the hand-sized black-gray mouse and set it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Grab the handheld black stapler with the right arm and set it on the electronicscale small and rectangular",
+        "unseen": "Grab the black stapler and put it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Lift the mouse with scroll wheel and position it on the white body electronicscale",
+        "unseen": "Pick the small rounded plastic mouse up and put it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick up the smooth plastic stapler and set it on the handheld electronicscale",
+        "unseen": "Grab the white stapler with metal tray and drop it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Using the left arm, pick the curved red stapler then place it on the electronicscale black and white design",
+        "unseen": "Grab the stapler with smooth plastic body and place it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Grab the office stapler with plastic and metal parts and drop it on the electronicscale with smooth finish",
+        "unseen": "Use one arm to pick the paper stapler with curved handle for the electronicscale with gold round platform"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Lift the blue stapler and drop it onto the electronicscale",
+        "unseen": "Grab the blue stapler with smooth finish and place it on the electronicscale with rectangular base."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Lift the manual stapler with black base with the left arm and position it on the electronicscale with flat rectangular base",
+        "unseen": "Grab the red plastic stapler and place it on the electronicscale featuring gold accents"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100048,
+      "instructions": {
+        "seen": "After grabbing the dark mouse with logo on top, place it on the electronicscale with flat rectangular base.",
+        "unseen": "With the right arm, grab the hand-sized wireless mouse and position it on the handheld electronicscale with smooth finish"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Hold the palm-fitting mouse with the left arm, set it down on the electronicscale with black control panel",
+        "unseen": "Grab the hand-sized wireless mouse and place it on the lightweight electronicscale for measuring weight."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Take the stapler with metallic staple slot and place it over the electronicscale with black display screen",
+        "unseen": "Grab the paper stapler with curved handle and drop it on the electronicscale with gold round platform"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Using the right arm, pick the red stapler then place it on the electronicscale with black control panel",
+        "unseen": "Grab the stapler with silver metal top and place it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Place the bright blue smooth stapler onto the small rectangular electronicscale using the right arm.",
+        "unseen": "Grab the blue and white stapler and set it on the electronicscale featuring gold accents"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Grab the black stapler with smooth finish and carefully set it on the handheld electronicscale",
+        "unseen": "Grab the black stapler and set it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Using the left arm, grab the compact black stapler and transfer it to the electronicscale with flat rectangular base.",
+        "unseen": "Grab the metal and plastic stapler and place it on the electronicscale featuring gold accents."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Utilize the right arm to grab the simple hand bell with black stand and place on the white body electronicscale",
+        "unseen": "Pick the lightweight bell with smooth surface up and put it on the handheld electronicscale with smooth finish"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Lift the small office stapler with one arm and set on the electronicscale black and white design",
+        "unseen": "With the right arm, grab the white stapler with metal tray and position it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Grab the brown-bottomed bell with the left arm and set it on the electronicscale with black weighing pad",
+        "unseen": "Grab the bell with raised round top and drop it on the electronicscale"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Use the right arm to grab the red stapler with black base for the white body electronicscale",
+        "unseen": "Grab the red stapler with silver chamber and put it on the electronicscale featuring gold accents"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Pick the blue stapler and lay it down gently onto the electronicscale red accents",
+        "unseen": "Pick up the hand-size bright blue stapler and set it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Lift the plastic mouse with smooth finish with the right arm and position it on the electronicscale white main body",
+        "unseen": "Grab the hand-sized black-gray mouse and put it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Pick up the mouse with scroll wheel in center and set it on the electronicscale with black pad",
+        "unseen": "Pick the hand-sized black-gray mouse up and put it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Using the right arm, grab the white bell with black bottom and place on the electronicscale with digital screen",
+        "unseen": "With the right arm, grab the smooth metal bell and position it on the electronicscale with rectangular base"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100070,
+      "instructions": {
+        "seen": "With the right arm, pick the rounded gray mouse and position it on the electronicscale with rubber feet",
+        "unseen": "Grab the mouse with scroll wheel and drop it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Move the small mouse with smooth surface to the position on the electronicscale for measuring weights",
+        "unseen": "Grab the hand-sized black-gray mouse and place it on the electronicscale with rectangular base."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Hold the plastic and metal stapler with the left arm, set it down on the electronicscale portable",
+        "unseen": "Grab the white stapler with metal tray and put it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Take the gray mouse with smooth surface and place it over the electronicscale with flat rectangular base",
+        "unseen": "Grab the flat-bottomed mouse and set it on the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Pick up the mouse for cursor control and drop it on the electronicscale with small LCD screen",
+        "unseen": "Grab the flat-bottomed mouse and put it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Pick up the smooth plastic mouse and drop it on the modern electronicscale with durable design.",
+        "unseen": "Grab the mouse with scroll wheel and place it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Set the curved red stapler onto the electronicscale portable after grabbing",
+        "unseen": "Pick up the stapler with silver metal top and set it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100078,
+      "instructions": {
+        "seen": "With the left arm, secure the small blue and brown bell then release it on the electronicscale with metallic dial",
+        "unseen": "Grab the blue bell with glossy finish and drop it on the handheld electronicscale with smooth finish"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Pick the mouse with scroll wheel in center up and set it on the electronicscale with black weighing pad.",
+        "unseen": "With the right arm, grab the dark gray wireless mouse and position it on the electronicscale"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Lift the white bell with black bottom and drop it onto the electronicscale with round weight platform",
+        "unseen": "Use the right arm to put the lightweight bell with smooth surface on the electronicscale with circular platform."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Place the smooth blue bell carefully on the electronicscale black and white design using the left arm",
+        "unseen": "Grab the palm-sized bell and put it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Pick the red top black bottom stapler and lay it down gently onto the compact white electronicscale",
+        "unseen": "Grab the paper stapler with curved handle and drop it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100087,
+      "instructions": {
+        "seen": "With the left arm, lift the dark ergonomic mouse for computer navigation to set it on the electronicscale digital display",
+        "unseen": "Grab the hand-sized black-gray mouse and put it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Using the left arm, grasp the metal bell with plastic parts and position it on the electronicscale with small LCD screen",
+        "unseen": "Grab the palm-sized bell and put it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Take the wireless dark gray computer mouse and lay it onto the electronicscale small and rectangular",
+        "unseen": "With the left arm, grab the dark gray computer mouse with logo and position it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Lift the stapler with orange button with the left arm and set it on the electronicscale with black display screen.",
+        "unseen": "Grab the compact stapler and place it on the gold circular platform electronicscale."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Lift the mouse with curved ergonomic shape with the right arm and position it on the small rectangular electronicscale",
+        "unseen": "Pick the dark gray wireless mouse up and put it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Use the left arm to lift the round bell onto the compact white electronicscale",
+        "unseen": "Grab the palm-sized bell and drop it on the electronicscale"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Using the left arm, grab the simple hand bell with black stand and put it on the compact white electronicscale",
+        "unseen": "Grab the lightweight bell with smooth surface and place it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Using the left arm, pick the bell shaped like half-circle dome then place it on the electronicscale small and rectangular",
+        "unseen": "Grab the smooth metal bell and put it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Grab the stapler with red top and carefully set it on the compact electronicscale",
+        "unseen": "Use one arm to pick the red plastic stapler for the electronicscale with gold round platform"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Pick the metal bell with plastic parts and carefully move it to the white electronicscale",
+        "unseen": "Grab the palm-sized bell and drop it on the gold circular platform electronicscale"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100099,
+      "instructions": {
+        "seen": "After grabbing the dark gray mouse, place it on the modern electronicscale with durable design.",
+        "unseen": "Grab the dark gray computer mouse with logo and place it on the lightweight electronicscale for measuring weight"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Lift the small office stapler with the right arm and position it on the white body electronicscale",
+        "unseen": "Use one arm to pick the white stapler for the black screen electronicscale"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Place the metal bell with plastic parts carefully on the compact electronicscale using the left arm",
+        "unseen": "Grab the bell with raised round top and drop it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Lift the small desk bell for tapping with the right arm and set it on the electronicscale white main body.",
+        "unseen": "Pick up the smooth metal bell and set it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Move the oval-shaped mouse for computer use to the position on the medium electronicscale with gold top",
+        "unseen": "Grab the wireless mouse with left and right buttons and drop it on the electronicscale with rectangular base"
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100104,
+      "instructions": {
+        "seen": "With the right arm, pick the stapler for stapling paper and position it on the electronicscale red accents",
+        "unseen": "Grab the stapler with white loading section and drop it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Using the left arm, grab the smooth blue bell and transfer it to the white electronicscale with red buttons.",
+        "unseen": "With the left arm, grab the bell with raised round top and position it on the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Move the small lightweight blue stapler to the position on the medium electronicscale with gold top",
+        "unseen": "Use the left arm to put the blue stapler with smooth finish on the electronicscale with gold round platform."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Lift the dark mouse with slight textured sides with one arm and set on the electronicscale with visible display",
+        "unseen": "Grab the hand-sized black-gray mouse and put it on the handheld electronicscale with smooth finish"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Grab the smooth dark gray computer mouse, then place it smoothly on the white electronicscale",
+        "unseen": "Grab the dark gray computer mouse with logo and put it on the gold circular platform electronicscale"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Pick up the red top black bottom stapler and drop it on the electronicscale smooth and glossy",
+        "unseen": "Use the left arm to put the red stapler with silver chamber on the electronicscale with circular platform."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Using the left arm, grab the smooth dark gray computer mouse and place on the electronicscale with digital screen",
+        "unseen": "Use the left arm to put the dark gray computer mouse with logo on the electronicscale with rectangular base."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Lift the mouse with buttons and wheel with one arm and set on the white body electronicscale",
+        "unseen": "Pick the small rounded plastic mouse up and put it on the electronicscale with gold round platform"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Grab the black smooth-textured stapler and carefully set it on the small rectangular electronicscale",
+        "unseen": "Grab the palm-sized black stapler and drop it on the electronicscale"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Pick the dark gray mouse with smooth texture and lay it down gently onto the electronicscale with smooth finish",
+        "unseen": "Grab the small rounded plastic mouse and put it on the electronicscale with rectangular base"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Set the plastic mouse down on the compact electronicscale using one arm",
+        "unseen": "Grab the dark gray computer mouse with logo and drop it on the electronicscale with black digital screen"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Use the left arm to hold the small stapler and drop it on the white body electronicscale",
+        "unseen": "Use the left arm to put the stapler with white loading section on the electronicscale featuring gold accents."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Using the left arm, grab the dark gray palm-sized mouse and place on the compact electronicscale",
+        "unseen": "Grab the hand-sized dark gray mouse and place it on the electronicscale with gold round platform."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Using the left arm, grab the bell shaped like half-circle dome and transfer it to the modern electronicscale with durable design.",
+        "unseen": "Grab the smooth metal bell and drop it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Lift the handy blue stapler with metal parts with the right arm and position it on the lightweight electronicscale",
+        "unseen": "Pick the hand-size bright blue stapler up and put it on the electronicscale with gold round platform"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Pick the gray mouse with smooth surface and lay it down gently onto the white body electronicscale",
+        "unseen": "Pick the hand-sized wireless mouse up and put it on the gold circular platform electronicscale"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Lift the smooth blue bell and drop it onto the compact white electronicscale",
+        "unseen": "With the right arm, grab the bell with raised round top and position it on the electronicscale"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Lift the rounded computer mouse and stick it on the electronicscale white main body carefully",
+        "unseen": "Use one arm to pick the dark gray computer mouse with logo for the electronicscale with circular platform"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Lift the metal bell with plastic parts and position it on the electronicscale with silver buttons",
+        "unseen": "Pick the blue bell with glossy finish up and put it on the scale with rounded edges"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Pick the compact matte gray computer mouse up and set it on the white electronicscale.",
+        "unseen": "Pick up the wireless mouse with left and right buttons and set it on the electronicscale featuring gold accents"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Use the left arm to lift the blue stapler with curved design and place on the electronicscale with rubber feet.",
+        "unseen": "Grab the stapler with white loading section and place it on the scale with rounded edges."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Pick the smooth plastic mouse and lay it down gently onto the electronicscale red accents",
+        "unseen": "Grab the hand-sized wireless mouse and drop it on the electronicscale flat base and stand"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Set the black stapler with curved top on the modern electronicscale with durable design after grabbing it with the left arm.",
+        "unseen": "Grab the black stapler and set it on the electronicscale"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Using the right arm, grab the simple hand bell with black stand and transfer it to the handheld electronicscale.",
+        "unseen": "With the right arm, grab the lightweight bell with smooth surface and position it on the gold circular platform electronicscale"
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Take the dark gray mouse and put it down on the electronicscale with white plastic casing",
+        "unseen": "Grab the small rounded plastic mouse and place it on the handheld electronicscale with smooth finish"
+      }
+    }
+  ]
+}

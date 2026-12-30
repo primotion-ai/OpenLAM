@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_burger_fries",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Pick up the small soft hamburg in paper, grab the golden fries in red packaging, place them on the dark green rectangular plastic tray",
+        "unseen": "Pick up the small rectangular hamburg and the hand-sized fries container and place them on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Use both arms to move the yellow bottom hamburg box and the McDonald's fries bag to the brown tray with rim.",
+        "unseen": "Pick up the compact hamburg box and the golden crispy fries inside red box, then place on the flat brown serving tray."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Using both arms, set the smooth yellow hamburg packaging and the thin crispy potato fries onto the flat tray with rounded corners.",
+        "unseen": "Pick the cardboard hamburg container and the golden fries in red holder, then place them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Pick the smooth white hamburg wrap with yellow spots, the Open-top red box filled with fries, and place them on the flat green rectangular tray using both arms.",
+        "unseen": "Use both arms to grab the hamburg with uneven white surface and the Crispy potato fries with red box and set them on the smooth green tray."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "With two arms, pick the small rounded hamburg and the Red fries box for the medium beige tray with flat base.",
+        "unseen": "Use both arms to place the hamburg with white and orange and the Red carton box fries crispy golden on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Take the hamburg box with rounded edges and the thin crispy potato fries to the light beige smooth tray and set them there.",
+        "unseen": "Pick the cardboard hamburg box and the hand-sized fries container, place them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Transfer the yellow marked white and orange hamburg and the thin crispy potato fries to the bright orange tray for serving with both arms",
+        "unseen": "Pick up the hamburg with curved surfaces and the golden fries in red holder and place them on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Lift the bread bun hamburg and the rectangular red fries packet, position them on the medium plastic tray",
+        "unseen": "Use both arms to place the palm-sized hamburg and the golden fries in red holder on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Use dual arms to move the decorative rounded hamburg and the Rectangular red carton holding fries onto the medium-sized plastic tray",
+        "unseen": "Use both arms to place the hamburg with curved surfaces and the Red carton box fries crispy golden on the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Using dual arms, lift the yellow marked white and orange hamburg and the golden fries in red packaging and drop them on the smooth rectangular tray.",
+        "unseen": "Place the hamburg with soft texture and the golden crispy fries inside red box onto the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Set the hamburg box with rounded edges and the crispy fries in hand-sized pouch on the smooth texture green tray using two arms.",
+        "unseen": "Pick the cardboard hamburg box and the golden fries in red holder, then place them on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Place both the yellow and brown patterned hamburg and the rectangular red fries packet on the plastic tray with shiny texture after grabbing them with both arms.",
+        "unseen": "Pick up the hamburg with uneven white surface and the hand-sized fries container together, then drop on the rectangular bright orange serving tray"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Pick up the hamburg with crumpled edges and the red box with golden sticks, then put them on the solid green palm-sized tray",
+        "unseen": "Use both arms to grab the hamburg with uneven white surface and the hand-sized fries container and set them on the green tray."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Lift the small rounded hamburg, lift the Small red box fries inside, then set both on the single-piece dark green tray.",
+        "unseen": "Place the hamburg with soft texture and the Crispy potato fries with red box onto the smooth green tray."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Place both the round hamburg and the Small red box fries inside on the tray with rounded corners after grabbing them with both arms.",
+        "unseen": "Pick up the palm-sized hamburg and the Red carton box fries crispy golden, then place on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Take the orange-white hamburg with yellow highlight, take the crispy fries in hand-sized pouch, and place them onto the smooth rectangular tray.",
+        "unseen": "Pick up the hamburg with curved surfaces and the golden fries in red holder together, then drop on the medium beige plastic tray"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Place the rounded hamburg with painted details and the bright red fries holder on the tray with slightly raised edges after picking them up.",
+        "unseen": "Grab the hamburg with soft texture and the golden fries in red holder, then set them on the tray for carrying items"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Transfer the rectangular hamburg box and the red box with golden sticks to the medium plastic tray with both arms",
+        "unseen": "Grab the hamburg pack with printed details and the golden crispy fries inside red box together, setting them on the green tray."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Place the round, soft bread hamburg and the Palm-sized red fries container onto the tray with rounded corners after picking them up.",
+        "unseen": "Grab the hamburg with white sides and the Golden fries in red carton box together, setting them on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Pick up the white lid with yellow bottom hamburg box and the crispy fries in hand-sized pouch, then put both on the bright orange tray with glossy finish.",
+        "unseen": "Pick up the hamburg pack with printed details and the hand-sized fries container together, then drop on the medium-sized tray with rounded corners"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Move the hand-sized hamburg and the red container with yellow fries to the solid green palm-sized tray with both arms",
+        "unseen": "Pick the golden brown food within wrapper and the hand-sized fries container, then place them on the green tray."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Lift the box with green hamburg lid and the Handheld fries pack bright red color, position them on the rectangular beige tray for objects",
+        "unseen": "Grab the cardboard hamburg box and the Red carton box fries crispy golden together, setting them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100023,
+      "instructions": {
+        "seen": "With dual arms, move the white lid with yellow bottom hamburg box and the golden fries in red packaging onto the solid green palm-sized tray.",
+        "unseen": "Use both arms to grab the hamburg pack with printed details and the hand-sized fries container and set them on the smooth green tray."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Pick the white wrapper enclosing golden hamburg, the red fries packet, and place them on the medium plastic tray using both arms.",
+        "unseen": "Grab the golden brown food within wrapper and the golden crispy fries inside red box, then set them on the smooth green tray"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Grab the hamburg box with foldable top and the golden fries in red packaging, then put them on the medium beige tray with flat base.",
+        "unseen": "Pick the cardboard hamburg container and the golden fries in red holder, then place them on the beige tray with soft edges."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Grab the white lid with yellow bottom hamburg box with one arm and the Bright red box with fries inside with the other for the plastic tray for holding items.",
+        "unseen": "Place the hamburg pack with printed details and the Golden fries in red carton box onto the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Grab the orange-white hamburg with yellow highlight and the Bright red box with fries inside and position them on the medium plastic tray.",
+        "unseen": "Pick the hamburg with curved surfaces and the Crispy potato fries with red box, place them on the smooth green tray."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Place the hamburg with crumpled edges and the Golden fries sticks in red carton on the medium bright orange tray after picking them up.",
+        "unseen": "Pick up the small yellow-marked hamburg wrapper and the Golden fries in red carton box, then place on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Put the white lid with yellow bottom hamburg box and the Small red box fries inside on the flat tray with rounded corners using both arms",
+        "unseen": "Pick up the cardboard hamburg container and the Crispy potato fries with red box and place them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Set the yellow box for hamburg and the McDonald's fries bag down on the rectangular tray after picking them.",
+        "unseen": "Grab the hamburg pack with printed details and the hand-sized fries container together, setting them on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Place both the hamburg with smooth paper wrapping and the French fries in red packaging on the tray with smooth plastic surface after grabbing them with both arms.",
+        "unseen": "Pick the golden brown hamburg and the Golden fries in red carton box, then place them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Move the yellow and green hamburg holder and the Rectangular red carton holding fries with dual arms to the smooth texture green tray.",
+        "unseen": "Grab the compact hamburg box and the Crispy potato fries with red box, then set them on the smooth green tray"
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Move the round, soft bread hamburg and the McDonald's fries bag to the tray with slightly raised edges with both arms",
+        "unseen": "Use both arms to place the hamburg with light brown top and the golden crispy fries inside red box on the tray for carrying items."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Pick up the smooth hamburg, grab the Red fries box, place them on the solid green palm-sized tray",
+        "unseen": "Grab the palm-sized hamburg and the Golden fries in red carton box, then set them on the green tray"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100035,
+      "instructions": {
+        "seen": "With dual arms, move the brownish round hamburg and the Bright red box with fries inside onto the smooth plastic tray.",
+        "unseen": "Use both arms to grab the hamburg with white sides and the Crispy potato fries with red box and set them on the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Place the small hamburg box and the red container with yellow fries on the smooth plastic tray after picking them up.",
+        "unseen": "Use both arms to grab the stackable hamburg box and the golden fries in red holder and set them on the flat brown serving tray."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Place the small soft hamburg in paper and the Golden fries sticks in red carton on the medium bright orange tray after picking them up.",
+        "unseen": "Pick up the golden brown food within wrapper and the Red carton box fries crispy golden and place them on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Grab the white hamburg with creased wrapper, then the Handheld fries pack bright red color, and set them on the medium rectangular flat tray.",
+        "unseen": "Grab the hamburg with uneven white surface and the Red carton box fries crispy golden together, setting them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Place the hamburg box with lid and the Red fries box together onto the flat tray with smooth surface.",
+        "unseen": "Pick up the stackable hamburg box and the Crispy potato fries with red box, then place on the tray for carrying items."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Move the rectangular hamburg with rounded edges and the McDonald's fries bag to the brown tray with rim with both arms",
+        "unseen": "Use both arms to place the golden brown hamburg and the hand-sized fries container on the tray for carrying items."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Pick up the orange hamburg with white underside and the Golden fries crispy red package container, then put them on the medium rectangular flat tray",
+        "unseen": "Pick up the hamburg with curved surfaces and the Golden fries in red carton box and place them on the beige tray with soft edges."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Use both arms to move the rectangular hamburg box and the bright red fries holder to the flat brown tray with raised edges.",
+        "unseen": "Pick the cardboard hamburg box and the hand-sized fries container, then place them on the medium flat tray."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Set the yellow hamburg box and the French fries in red packaging on the bright orange tray with glossy finish using two arms.",
+        "unseen": "Pick the hamburg pack with printed details and the Golden fries in red carton box, place them on the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Using dual arms, move the rectangular hamburg box and the Light yellow fries in red holder onto the bright orange tray for serving.",
+        "unseen": "Use both arms to place the stackable hamburg box and the Golden fries in red carton box on the medium-sized tray with rounded corners."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Grab the white and yellow printed hamburg holder and the McDonald's fries bag, then put them on the plastic tray with shiny texture.",
+        "unseen": "Grab the rectangular cardboard box for hamburg and the golden fries in red holder, then set them on the rectangular tray with rounded edges"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Take the white hamburg and the Palm-sized red fries container with both arms and set on the rectangular tray.",
+        "unseen": "Pick the small yellow-marked hamburg wrapper and the Red carton box fries crispy golden, place them on the tray for carrying items."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Grab the hamburg with crumpled edges and the red box with golden sticks and position them on the medium-sized plastic tray.",
+        "unseen": "Pick the small yellow-marked hamburg wrapper and the golden fries in red holder, then place them on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Pick up the hamburg box with rounded edges and the Small red box fries inside, then put them on the medium beige tray with flat base",
+        "unseen": "Place the cardboard hamburg box and the Crispy potato fries with red box onto the beige tray with soft edges."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Use both arms to transfer the orange-white hamburg with yellow highlight and the Rectangular red carton holding fries to the rectangular tray.",
+        "unseen": "Pick up the hamburg with soft texture and the Golden fries in red carton box, then place on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Take the smooth white hamburg wrap with yellow spots and the Small red box fries inside, place them onto the flat tray with rounded corners.",
+        "unseen": "Use both arms to grab the small yellow-marked hamburg wrapper and the Golden fries in red carton box and set them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Grab the white part with orange edges hamburg with one arm and the Bright red box with fries inside with the other for the brown tray with rim.",
+        "unseen": "Grab the hamburg with white and orange and the Crispy potato fries with red box, then set them on the medium flat tray"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Take the bread bun hamburg, take the Open-top red box filled with fries, and place them onto the bright orange tray with glossy finish.",
+        "unseen": "Pick the hamburg with white sides and the Red carton box fries crispy golden, then place them on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Set the easy-to-hold hamburg and the Handheld fries pack bright red color on the orange tray using two arms.",
+        "unseen": "Pick the golden brown food within wrapper and the Red carton box fries crispy golden, place them on the medium-sized tray with rounded corners."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Lift the orange-white hamburg with yellow highlight and the crispy fries in hand-sized pouch, position them on the bright orange tray for serving",
+        "unseen": "Pick up the hamburg with soft texture and the golden fries in red holder, then place on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Using both arms, pick the soft brown bread hamburg and the French fries in red packaging and drop them on the flat tray with smooth surface.",
+        "unseen": "Pick up the palm-sized hamburg and the Golden fries in red carton box, then place on the medium flat tray."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Using both arms, set the wrapped hamburg with white plastic-like cover and the Red fries box onto the dark rectangular serving tray.",
+        "unseen": "Pick the small yellow-marked hamburg wrapper and the Crispy potato fries with red box, then place them on the tray for carrying items."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Use dual arms to move the golden brown and white hamburg and the Small red box fries inside onto the smooth plastic tray",
+        "unseen": "Grab the small rectangular hamburg and the Crispy potato fries with red box, then set them on the flat brown serving tray"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Move the hamburg with yellow mark and the Palm-sized red fries container to the flat green rectangular tray using both arms.",
+        "unseen": "Pick the hamburg with white and orange and the Red carton box fries crispy golden, place them on the green tray."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Place both the yellow marked white and orange hamburg and the rectangular red fries packet on the bright orange tray for serving after grabbing them with both arms.",
+        "unseen": "Pick the hamburg with soft texture and the hand-sized fries container, place them on the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Pick up the hamburg with uneven top and the Handheld fries pack bright red color one by one and place on the dark green serving tray.",
+        "unseen": "Grab the palm-sized hamburg and the Red carton box fries crispy golden together, setting them on the smooth green tray."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Place the rectangular hamburg with rounded edges and the golden fries in smooth red pouch onto the medium bright orange tray using dual arms",
+        "unseen": "Grab the golden brown hamburg and the golden fries in red holder together, setting them on the medium-sized tray with rounded corners."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Use both arms to transfer the smooth hamburg box and the bright red fries holder to the plastic tray for holding items.",
+        "unseen": "Place the stackable hamburg box and the hand-sized fries container onto the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Place the medium-sized box with hamburg design and the Bright red box with fries inside on the rectangular green tray after picking them up.",
+        "unseen": "Pick the cardboard hamburg container and the Golden fries in red carton box, then place them on the green tray."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Use both arms to move the rounded hamburg with painted details and the Small red box fries inside to the dark rectangular serving tray.",
+        "unseen": "Pick up the hamburg with white and orange and the Red carton box fries crispy golden and place them on the flat brown serving tray."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Take the small rounded hamburg and the red container with yellow fries to the medium bright orange tray and set them there.",
+        "unseen": "Use both arms to grab the hamburg with soft texture and the golden crispy fries inside red box and set them on the rectangular bright orange serving tray."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Take the white hamburg and the Bright red box with fries inside with both arms and set on the tray with rounded rectangular shape.",
+        "unseen": "Pick up the hamburg with uneven white surface and the Golden fries in red carton box and place them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Use both arms to move the soft brown bread hamburg and the Red fries box to the tray with rounded rectangular shape.",
+        "unseen": "Grab the hamburg with white sides and the Golden fries in red carton box together, setting them on the beige tray with soft edges."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Put the hamburg with crumpled edges and the red box with golden sticks on the orange tray using both arms",
+        "unseen": "Pick up the small yellow-marked hamburg wrapper and the golden crispy fries inside red box and place them on the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Using dual arms, lift the irregular shaped hamburg and the red container with yellow fries and drop them on the solid green palm-sized tray.",
+        "unseen": "Place the hamburg with soft texture and the golden fries in red holder onto the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Use dual arms to grab the white part with orange edges hamburg and the golden fries in smooth red pouch and set them on the beige tray.",
+        "unseen": "Pick the hamburg with soft texture and the golden crispy fries inside red box, then place them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Pick the hamburg with uneven top, then the small red fries packet, and place them on the smooth plastic tray.",
+        "unseen": "Grab the hamburg with white sides and the hand-sized fries container, then set them on the medium flat tray"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Grab the white and yellow printed hamburg holder with one arm and the Handheld fries pack bright red color with the other for the dark rectangular serving tray.",
+        "unseen": "Pick up the hamburg pack with printed details and the Red carton box fries crispy golden and place them on the flat brown serving tray."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Take the easy-to-carry hamburg box, take the small red fries packet, and place them onto the flat tray with smooth surface.",
+        "unseen": "Pick up the compact hamburg box and the golden crispy fries inside red box, then place on the tray for carrying items."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Pick up the small rounded hamburg, then the red container with yellow fries, and place them onto the bright orange tray for serving.",
+        "unseen": "Use both arms to grab the hamburg with curved surfaces and the golden fries in red holder and set them on the medium-sized tray with rounded corners."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Lift the hamburg with uneven top and the red box with golden sticks and position them on the smooth rectangular tray.",
+        "unseen": "Pick up the hamburg with white sides and the golden crispy fries inside red box and place them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use dual arms to place the round, soft bread hamburg and the Bright red box with fries inside onto the dark rectangular serving tray",
+        "unseen": "Pick the palm-sized hamburg and the Red carton box fries crispy golden, place them on the flat brown serving tray."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Pick up the hamburg with yellow mark, then the Potato fries packaged in red carton, and place them onto the smooth glossy orange medium tray.",
+        "unseen": "Use both arms to grab the hamburg with soft texture and the Crispy potato fries with red box and set them on the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Using both arms, set the hamburg box with lid and the French fries in red packaging onto the rectangular plastic tray.",
+        "unseen": "Pick the compact hamburg box and the Red carton box fries crispy golden, then place them on the medium flat tray."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Move the brownish round hamburg and the Light yellow fries in red holder to the flat tray with rounded corners with both arms",
+        "unseen": "Place the palm-sized hamburg and the Crispy potato fries with red box onto the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Grab the white and yellow printed hamburg holder and the red box with golden sticks, then put them on the medium-sized dark brown tray.",
+        "unseen": "Pick up the rectangular cardboard box for hamburg and the golden fries in red holder together, then drop on the tray for carrying items"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Using both arms, pick the brownish round hamburg and the McDonald's fries bag and drop them on the bright orange tray for serving.",
+        "unseen": "Place the palm-sized hamburg and the hand-sized fries container onto the rectangular tray with rounded edges."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Set the light brown hamburg and the Light yellow fries in red holder down on the tray for holding items after picking them.",
+        "unseen": "Pick up the hamburg with white sides and the Golden fries in red carton box and place them on the beige tray with soft edges."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Pick the small soft hamburg in paper, the Palm-sized red fries container, and place them on the tray with rounded corners using both arms.",
+        "unseen": "Pick up the golden brown food within wrapper and the Red carton box fries crispy golden and place them on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Take the hand-sized orange hamburg and the thin crispy potato fries with both arms and set on the tray with smooth plastic surface.",
+        "unseen": "Pick the hamburg with white and orange and the golden fries in red holder, place them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Take the white part with orange edges hamburg and the red box with golden sticks to the tray with slightly raised edges and set them there.",
+        "unseen": "Pick the hamburg with white and orange and the golden crispy fries inside red box, then place them on the medium flat tray."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Lift the medium-sized yellow hamburg package, lift the red box with golden sticks, then set both on the rectangular tray.",
+        "unseen": "Pick up the hamburg pack with printed details and the golden fries in red holder and place them on the flat brown serving tray."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Move the hamburg box with lid and the McDonald's fries bag onto the tray with rounded rectangular shape with both arms.",
+        "unseen": "Pick up the compact hamburg box and the hand-sized fries container and place them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Position the smooth yellow hamburg packaging and the Light yellow fries in red holder on the plastic tray with curved edges with both arms.",
+        "unseen": "Pick up the rectangular cardboard box for hamburg and the Golden fries in red carton box and place them on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Pick the medium-sized box with hamburg design and the golden fries in smooth red pouch, and set them on the tray for holding items.",
+        "unseen": "Place the cardboard hamburg container and the golden crispy fries inside red box onto the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Put the hand-sized orange hamburg and the Bright red box with fries inside on the light beige smooth tray using both arms",
+        "unseen": "Grab the hamburg with curved surfaces and the Crispy potato fries with red box, then set them on the rectangular beige tray"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Place the irregular shaped hamburg and the Golden fries crispy red package container onto the rectangular beige tray for objects after picking them up.",
+        "unseen": "Pick the hamburg with curved surfaces and the Crispy potato fries with red box, then place them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use both arms to transfer the small hamburg box and the golden fries in red packaging to the flat brown tray with raised edges.",
+        "unseen": "Pick up the cardboard hamburg box and the hand-sized fries container together, then drop on the flat brown serving tray"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Take the hamburg with smooth paper wrapping and the Red fries box with both arms and set on the smooth rectangular tray.",
+        "unseen": "Grab the small rectangular hamburg and the Golden fries in red carton box together, setting them on the medium beige plastic tray."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Place the palm-sized hamburg packaging and the McDonald's fries bag onto the tray with rounded corners after picking them up.",
+        "unseen": "Pick the rounded rectangular hamburg wrap and the hand-sized fries container, then place them on the green tray."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100095,
+      "instructions": {
+        "seen": "With two arms, pick the round hamburg and the Golden fries sticks in red carton for the smooth texture green tray.",
+        "unseen": "Pick the hamburg with light brown top and the Golden fries in red carton box, place them on the smooth green tray."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Set the foldable hamburg cardboard box and the small red fries packet on the solid green palm-sized tray using two arms.",
+        "unseen": "Pick up the hamburg pack with printed details and the hand-sized fries container and place them on the medium green tray for carrying."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Using both arms, pick the irregular shaped hamburg and the thin crispy potato fries and drop them on the rectangular tray.",
+        "unseen": "Use both arms to place the hamburg with soft texture and the hand-sized fries container on the medium flat tray."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Move the hamburg with printed illustrations and the Handheld fries pack bright red color to the dark green rectangular plastic tray using both arms.",
+        "unseen": "Pick the hamburg with uneven white surface and the Golden fries in red carton box, then place them on the green tray."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Pick up the irregular shaped hamburg and the Red fries box, then put them on the tray with smooth plastic surface",
+        "unseen": "Pick the hamburg with curved surfaces and the Golden fries in red carton box, place them on the rectangular beige tray."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Pick the smooth hamburg, the Small red box fries inside, and place them on the flat brown tray with raised edges using both arms.",
+        "unseen": "Pick the palm-sized hamburg and the Golden fries in red carton box, then place them on the flat brown serving tray."
+      }
+    }
+  ]
+}

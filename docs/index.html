@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafcff">
+  <title>OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control</title>
+  <meta name="description" content="OpenLAM learns latent actions from pairs of video frames. Explore LARYBench, model scaling, motion transfer, and robot experiments.">
+  <link rel="icon" href="site/assets/openlam-mark.svg" sizes="any" type="image/svg+xml">
+  <link rel="stylesheet" href="site/styles.css?v=7424d78a74">
+  <link rel="stylesheet" href="site/media.css?v=04a4443440">
+  <link rel="stylesheet" href="site/showcase.css?v=26f1b42a22">
+  <link rel="stylesheet" href="site/scenes.css?v=2c21bb3405">
+  <link rel="stylesheet" href="site/results.css?v=06019161dc">
+  <script defer src="site/examples.js?v=9c9763bace"></script>
+  <script defer src="site/app.js?v=98399c1270"></script>
+  <script defer src="site/media.js?v=a75b01add3"></script>
+  <script defer src="site/scenes.js?v=6f7bb8b2e3"></script>
+  <script defer src="site/navigation.js?v=611ee2d471"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <video class="water" muted loop playsinline preload="none" tabindex="-1"
+      poster="site/assets/water.jpg" src="site/assets/water.mp4"></video>
+  </div>
+  <div class="accents" aria-hidden="true">
+    <span class="ripple ambient-echo"><i></i><i></i><i></i></span>
+    <span class="ambient-name lower-name"></span>
+    <span class="ripple ambient-echo at-end"><i></i><i></i><i></i></span>
+    <span class="ambient-name lower-name at-end"></span>
+    <span class="ambient-name scattered" hidden></span>
+  </div>
+  <a class="skip" href="#method" data-zh="跳到研究结果">Skip to results</a>
+  <header id="top">
+    <h1 aria-label="OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control" data-label="OpenLAM：面向世界建模与机器人控制的潜在动作基础模型">
+      <img class="title-mark" src="site/assets/openlam-mark.svg" alt="" width="128" height="128">
+      <span class="paper-title"><span data-zh="OpenLAM：面向世界建模与机器人控制的">OpenLAM: A Latent Action Foundation Model for </span><span data-zh="潜在动作基础模型">World Modeling and Robot Control</span></span>
+    </h1>
+    <div class="authors">
+      <span>Zuojin Tang<sup>†</sup></span>
+      <span>Yunchuan Peng<sup>*</sup></span>
+      <span>Jingzhou You<sup>*</sup></span>
+      <span>Zeyu Guo<sup>*</sup></span>
+      <span>Yechi Liu<sup>*</sup></span>
+      <span>Renwen Cui<sup>*</sup></span>
+      <span>Siyi Lang</span>
+      <span>Feifan Luo</span>
+      <span>Haisen He</span>
+      <span>Tiancai Jiao</span>
+      <br>
+      <span>Yifan Bai</span>
+      <span>Xizhou Bu</span>
+      <span>Bin Liu</span>
+      <span>De Ma</span>
+      <span>Zhengqin Lai</span>
+      <span>Xinpan Meng</span>
+      <span>Haoyun Liu</span>
+      <span>Zihao Liu</span>
+      <span>Songlin Dong</span>
+      <span>De Cheng</span>
+      <br>
+      <span>Zhijie Kang</span>
+      <span>Hanqi Zhang</span>
+      <span>Chunsen Huang</span>
+      <span>Gangcheng Zhang</span>
+      <span>Xinyuan Chang<sup>‡</sup></span>
+      <span>Zhiheng Ma<sup>‡</sup></span>
+      <span>Gang Pan<sup>‡</sup></span>
+    </div>
+    <p class="roles">
+      <span><i class="role-mark">†</i> <span data-zh="项目负责人">Project leader</span></span>
+      <span><i class="role-mark">*</i> <span data-zh="共同贡献">Equal contribution</span></span>
+      <span><i class="role-mark">‡</i> <span data-zh="通讯作者">Corresponding authors</span></span>
+    </p>
+    <div class="institutions" aria-label="Institutions" data-label="作者单位">
+      <span class="company"><img src="site/assets/institutions/primotion.png" alt="Primotion" data-name="炎曦动力"></span>
+      <span><img src="site/assets/institutions/zju.svg" alt="Zhejiang University" data-name="浙江大学"></span>
+      <span><img src="site/assets/institutions/xidian.svg" alt="Xidian University" data-name="西安电子科技大学"></span>
+      <span><img src="site/assets/institutions/xjtu.svg" alt="Xi’an Jiaotong University" data-name="西安交通大学"></span>
+      <span><img src="site/assets/institutions/casia.svg" alt="Institute of Automation, Chinese Academy of Sciences" data-name="中国科学院自动化研究所"></span>
+      <span><img src="site/assets/institutions/suat.svg" alt="Shenzhen University of Advanced Technology" data-name="深圳理工大学"></span>
+      <span><img src="site/assets/institutions/nwpu.svg" alt="Northwestern Polytechnical University" data-name="西北工业大学"></span>
+      <span><img src="site/assets/institutions/sustech.svg" alt="Southern University of Science and Technology" data-name="南方科技大学"></span>
+      <span><img src="site/assets/institutions/fudan.svg" alt="Fudan University" data-name="复旦大学"></span>
+      <span class="academy"><img src="site/assets/institutions/bza.svg" alt="Zhongguancun Academy" data-name="北京中关村学院"></span>
+      <span><img src="site/assets/institutions/hit.svg" alt="Harbin Institute of Technology" data-name="哈尔滨工业大学"></span>
+      <span><img src="site/assets/institutions/nju.svg" alt="Nanjing University" data-name="南京大学"></span>
+    </div>
+    <nav class="resources" aria-label="Resources" data-label="项目资源">
+      <a href="https://github.com/primotion-ai/OpenLAM" target="_blank" rel="noopener noreferrer" title="GitHub · primotion-ai/OpenLAM">
+        <img class="github-mark" src="site/assets/icons/github.svg" alt="GitHub"><span data-zh="代码">Code</span>
+      </a>
+      <a href="https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf?v=35f1d25a77" target="_blank" rel="noopener noreferrer" title="OpenLAM · Technical Report">
+        <i data-icon="report"></i><span data-zh="技术报告">Tech Report</span>
+      </a>
+      <a href="https://huggingface.co/primotion-ai/OpenLAM" target="_blank" rel="noopener noreferrer" title="Hugging Face · primotion-ai/OpenLAM">
+        <img src="site/assets/icons/huggingface.svg" alt="Hugging Face"><span data-zh="模型权重">Model Weights</span>
+      </a>
+      <a href="#community"><img src="site/assets/icons/wechat.svg" alt=""><span data-zh="微信群">WeChat</span></a>
+    </nav>
+  </header>
+  <div class="project-film" id="video">
+    <video id="openlam-video" width="1920" height="1080" playsinline controls preload="none"
+           poster="site/assets/video/openlam-mosaic.png?v=ad9f1c5cb6" src="site/assets/video/openlam-promo.mp4?v=3250c023dc"
+           aria-label="OpenLAM · Between Two Frames" data-label="OpenLAM · 两帧之间">
+      <a href="site/assets/video/openlam-promo.mp4?v=3250c023dc" data-zh="打开 OpenLAM 视频">Watch the OpenLAM video</a>
+    </video>
+    <button type="button" class="film-cover" aria-controls="openlam-video" hidden
+            aria-describedby="film-tagline" aria-label="Play Between Two Frames, 1 minute 55 seconds" data-label="播放《两帧之间》，时长 1 分 55 秒">
+      <span class="film-brand">
+        <img class="film-wordmark" src="site/assets/video/openlam-lockup.png" width="1221" height="465" alt="OpenLAM">
+        <img class="film-ring" src="site/assets/video/openlam_video.jpg" width="1280" height="720" alt="">
+      </span>
+      <span id="film-tagline" lang="en">Across real and virtual worlds. <span>One unified, open action space.</span> No action labels.</span>
+      <i data-icon="play" aria-hidden="true"></i>
+      <span data-zh="两帧之间">Between Two Frames</span>
+      <time datetime="PT1M55S">1:55</time>
+    </button>
+  </div>
+  <div class="scene-band" hidden role="region" aria-label="Motion transfer and robot recordings" data-label="动作迁移与真机录像">
+    <div class="scene-strip" id="scene-strip">
+      <div class="scene-track transfers" role="group" aria-label="Motion transfer" data-label="动作迁移"></div>
+      <div class="scene-track robots" role="group" aria-label="Autonomous robot runs" data-label="模型自主执行录像"></div>
+    </div>
+    <div class="scene-controls">
+      <span class="scene-key" data-zh="参考动作">Reference</span>
+      <span class="scene-key result" data-zh="生成结果">Generated</span>
+      <span class="scene-key robot" data-zh="真机操作">Real robots</span>
+      <span class="scene-key dex" data-zh="灵巧手">Dexterous hands</span>
+      <button id="scene-back" aria-controls="scene-strip" aria-label="Previous scenes" data-label="上一组场景"><i data-icon="left"></i></button>
+      <button id="scene-forward" aria-controls="scene-strip" aria-label="Next scenes" data-label="下一组场景"><i data-icon="right"></i></button>
+    </div>
+  </div>
+  <main>
+    <figure id="overview" class="paper-figure">
+      <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Figure 1, OpenLAM overview" data-label="放大图 1，OpenLAM 总览">
+        <img src="site/assets/figures/main.webp" width="4800" height="2460" fetchpriority="high" alt="OpenLAM learns latent actions from video frame pairs. The overview shows action probes, model scaling, transfer with Wan2.2, simulated tasks and real-world robot demonstrations.">
+      </button>
+      <figcaption>
+        <strong data-zh="图 1">Figure 1</strong>
+        <span data-zh="OpenLAM 从视频帧对中学习潜在动作，并将其用于视频生成与机器人控制。">OpenLAM learns latent actions from pairs of video frames and uses them for video generation and robot control.</span>
+        <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+      </figcaption>
+    </figure>
+
+    <nav class="section-nav" id="results" aria-label="Project sections" data-label="项目章节"><div class="nav-row"><span class="nav-logo"><img alt="OpenLAM" src="site/assets/openlam.png" width="104" height="46"></span><div class="nav-scroll">
+        <a href="#overview" data-zh="总览">Overview</a>
+        <a href="#video" data-zh="视频">Video</a>
+        <a href="#method" data-zh="模型">OpenLAM</a>
+        <a href="#demos" data-zh="世界模型">World model</a>
+        <a href="#attention" data-zh="注意力">Attention</a>
+        <a href="#policies" data-zh="真机操作">Real robots</a>
+        <a href="#hardware" data-zh="灵巧手">Dexterous hands</a>
+        <a href="#simulation" data-zh="成功率">Success rates</a>
+      </div>
+      <div class="nav-links">
+        <a href="https://github.com/primotion-ai/OpenLAM" target="_blank" rel="noopener noreferrer" aria-label="Code" data-label="代码"><img src="site/assets/icons/github.svg" alt=""><span data-zh="代码">Code</span></a>
+        <a href="https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf?v=35f1d25a77" target="_blank" rel="noopener noreferrer" aria-label="Tech Report" data-label="技术报告"><i data-icon="report"></i><span data-zh="技术报告">Tech Report</span></a>
+        <a href="https://huggingface.co/primotion-ai/OpenLAM" target="_blank" rel="noopener noreferrer" aria-label="Model Weights" data-label="模型权重"><img src="site/assets/icons/huggingface.svg" alt=""><span data-zh="模型权重">Model Weights</span></a>
+        <a href="#community" aria-label="WeChat" data-label="微信群"><img src="site/assets/icons/wechat.svg" alt=""><span data-zh="微信群">WeChat</span></a>
+      </div>
+    </div></nav>
+    <section id="method" class="chapter">
+      <h2><small>01</small><span data-zh="OpenLAM · 从视频学习潜在动作">OpenLAM · Learning latent actions from video</span></h2>
+      <p data-zh="视频记录了物体如何移动，却很少告诉我们机器人收到了什么指令。OpenLAM 观察同一视角下间隔约 0.4 秒的两帧图像，用七个连续向量描述它们之间的变化。解码器结合第一帧和潜在动作重建第二帧。">Video shows how an object moves, but rarely records the commands behind that motion. OpenLAM compares two frames about 0.4 seconds apart and describes the change with seven continuous vectors. A decoder uses these vectors and the first frame to reconstruct the second.</p>
+      <figure class="paper-figure " id="architecture">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge OpenLAM pretraining architecture" data-label="放大预训练架构图">
+          <img src="site/assets/figures/pretraining.webp" width="3840" height="1365" loading="lazy" decoding="async" alt="OpenLAM pretraining architecture">
+        </button>
+        <figcaption><span data-zh="七个可学习动作词元概括两帧之间的变化。解码器根据首帧和采样得到的潜在动作重建第二帧。">Seven learnable action tokens summarize the change between frames. The decoder reconstructs the second frame from the first frame and the sampled latent action.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <h3 id="datasets" data-zh="数据集构成与样例帧">Dataset composition and sample frames</h3>
+      <figure class="paper-figure " id="dataset-composition">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Pretraining and Wan2.2 fine-tuning data" data-label="放大数据集构成图">
+          <img src="site/assets/figures/dataset.webp?v=2196819" width="4096" height="1775" loading="lazy" decoding="async" alt="Pretraining and Wan2.2 fine-tuning data">
+        </button>
+        <figcaption><span data-zh="左图为 OpenLAM 预训练数据。我们从 11 个数据集共 21,968.19 小时的视频中采样了 7,200 万对 RGB 帧。右图为 Wan2.2 微调数据。">For OpenLAM pretraining (left), we sampled 72 million RGB frame pairs from 21,968.19 hours of video across 11 datasets. The right panel shows the Wan2.2 fine-tuning data.</span>
+          <a href="https://github.com/primotion-ai/OpenLAM/blob/main/docs/PRETRAIN.md#3-source-proportions" data-zh="查看各来源采样数">Training counts by source</a>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <h3 id="lary" data-zh="LARYBench · 动作回归">LARYBench · Action regression</h3>
+      <figure class="paper-figure " id="regression">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Action MSE on four LARYBench tasks" data-label="放大四项动作回归结果">
+          <img src="site/assets/figures/regression.png" width="3450" height="1197" loading="lazy" decoding="async" alt="Action MSE on four LARYBench tasks">
+        </button>
+        <figcaption><span data-zh="OpenLAM 14B 在四项任务上的平均动作均方误差最低，为 0.32。RoboCOIN 和 AgiBot-Beta 使用已见验证集，各研究所用特征维度和数据划分可能不同。">OpenLAM 14B has the lowest mean action MSE (0.32) across four tasks. RoboCOIN and AgiBot-Beta use seen validation splits. Feature widths and splits vary across studies.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <h3 id="lary-classification" data-zh="LARYBench · 动作分类">LARYBench · Action classification</h3>
+      <figure class="paper-figure " id="classification">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Top-1 accuracy on Composite Human and Composite Robot" data-label="放大两项动作分类结果">
+          <img src="site/assets/figures/classification.png" width="3450" height="1197" loading="lazy" decoding="async" alt="Top-1 accuracy on Composite Human and Composite Robot">
+        </button>
+        <figcaption><span data-zh="OpenLAM 14B 在 Composite Human 和 Composite Robot 上的 Top-1 准确率分别为 67.34% 和 65.86%，平均为 66.60%。只对完整批次计分，两项分别覆盖 195,690 条索引中的 194,560 条和 161,527 条中的 159,744 条。">OpenLAM 14B reaches 67.34% on Composite Human and 65.86% on Composite Robot, for a mean Top-1 accuracy of 66.60%. Full batches cover 194,560 of 195,690 Human examples and 159,744 of 161,527 Robot examples.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <h3 id="scaling" data-zh="模型规模与预训练时长">Model scaling</h3>
+      <p data-zh="四种规模的编码器使用相同顺序的视频帧对进行训练。预训练 1 万步时，模型从 1B 扩大到 14B，平均动作均方误差从 0.3966 降至 0.3223。预训练 5 万步时，3B 的平均误差最低，为 0.3131。">We train four encoders on the same sequence of video frames. After 10,000 updates, increasing model size from 1B to 14B reduces mean action MSE from 0.3966 to 0.3223. At 50,000 updates, the 3B encoder has the lowest mean error at 0.3131.</p>
+      <figure class="paper-figure scale-group" id="scaling-curves">
+        <div class="scale-head">
+          <strong data-zh="动作回归 · 均方误差 ↓">Action regression · MSE ↓</strong>
+          <div class="scale-key">
+            <span data-zh="预训练 1 万步">10k updates</span>
+            <span data-zh="预训练 5 万步">50k updates</span>
+            <span data-zh="各曲线最优值">Best on each curve</span>
+          </div>
+        </div>
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Action MSE on CALVIN, VLABench, RoboCOIN and AgiBot-Beta, with the four-task mean" data-label="放大四项动作回归及平均误差">
+          <picture>
+            <source media="(max-width: 850px)" srcset="site/assets/figures/scale-regression-compact.svg" width="576" height="795">
+            <img src="site/assets/figures/scale-regression.svg" width="1440" height="260" alt="Action MSE on CALVIN, VLABench, RoboCOIN and AgiBot-Beta, with the four-task mean" loading="lazy">
+          </picture>
+        </button>
+        <figcaption><span data-zh="每个点表示一次模型评测。右侧均值为四项回归任务的等权平均。">Each point is a model checkpoint. The mean gives equal weight to the four regression tasks.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <h3 id="downstream-scaling" data-zh="下游任务的规模效应">Scaling for downstream tasks</h3>
+      <p data-zh="前三张图分别展示人类动作分类、机器人动作分类及两者的平均准确率。第四张图展示使用对应编码器监督策略时的 YAM 真机成功率。预训练 5 万步时，7B 的平均分类准确率最高（66.66%），14B 的真机成功率最高（78.75%）。">The first three plots show how well each encoder classifies human and robot actions. The fourth shows how often a policy trained with that encoder succeeds on YAM. At 50k updates, 7B leads in mean classification accuracy (66.66%), while 14B gives the highest robot success rate (78.75%).</p>
+      <figure class="paper-figure scale-group" id="downstream">
+        <div class="scale-head">
+          <strong data-zh="动作分类与机器人控制 · % ↑">Action classification and robot control · % ↑</strong>
+          <div class="scale-key">
+            <span data-zh="预训练 1 万步">10k updates</span>
+            <span data-zh="预训练 5 万步">50k updates</span>
+            <span data-zh="各曲线最优值">Best on each curve</span>
+          </div>
+        </div>
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Human and Robot Top-1 accuracy, mean Top-1 accuracy and downstream YAM task success" data-label="放大人类与机器人动作分类、平均准确率及 YAM 真机成功率">
+          <picture>
+            <source media="(max-width: 850px)" srcset="site/assets/figures/scale-downstream-compact.svg" width="576" height="530">
+            <img src="site/assets/figures/scale-downstream.svg" width="1440" height="260" alt="Human and Robot Top-1 accuracy, mean Top-1 accuracy and downstream YAM task success" loading="lazy">
+          </picture>
+        </button>
+        <figcaption><span data-zh="每个编码器分别监督 π₀.₅ 策略，每项训练 3,000 步。YAM 的四项任务各测试 20 次，成功率等权平均。">For each encoder, we train π₀.₅ for 3,000 updates per task and average success over four YAM tasks with 20 trials each.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="demos" class="chapter">
+      <h2><small>02</small><span data-zh="世界模型 · 动作迁移">World model · Motion transfer</span></h2>
+      <p data-zh="OpenLAM 从左侧参考视频提取潜在动作。Wan2.2 结合这些动作和新场景首帧，生成右侧视频。">OpenLAM extracts motion from the reference on the left. Wan2.2 uses those actions and a new first frame to generate the video on the right.</p>
+      <div class="wall-head">
+        <div class="key"><span data-zh="左侧 · 参考动作">Left · Reference</span><span data-zh="右侧 · 生成结果">Right · Generated</span></div>
+        <button class="preview-switch"></button>
+      </div>
+      <div class="world-grid clip-grid">
+        <button data-recording="world/175" data-index="01">
+          <span class="loop" data-loop="world/175"><img src="site/assets/video/world/175.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>01</b> RT-1 → RT-1</strong>
+        </button>
+        <button data-recording="world/634" data-index="02">
+          <span class="loop" data-loop="world/634"><img src="site/assets/video/world/634.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>02</b> RT-1 → OXE</strong>
+        </button>
+        <button data-recording="world/665" data-index="03">
+          <span class="loop" data-loop="world/665"><img src="site/assets/video/world/665.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>03</b> Jaco Play → RoboTurk</strong>
+        </button>
+        <button data-recording="world/95" data-index="04">
+          <span class="loop" data-loop="world/95"><img src="site/assets/video/world/95.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>04</b> nuScenes → nuScenes</strong>
+        </button>
+        <button data-recording="world/59" data-index="05">
+          <span class="loop" data-loop="world/59"><img src="site/assets/video/world/59.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>05</b> nuScenes → nuScenes</strong>
+        </button>
+        <button data-recording="world/1148" data-index="06">
+          <span class="loop" data-loop="world/1148"><img src="site/assets/video/world/1148.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>06</b> SCAND → RECON</strong>
+        </button>
+        <button data-recording="world/929" data-index="07">
+          <span class="loop" data-loop="world/929"><img src="site/assets/video/world/929.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>07</b> Go Stanford → RECON</strong>
+        </button>
+        <button data-recording="world/934" data-index="08">
+          <span class="loop" data-loop="world/934"><img src="site/assets/video/world/934.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>08</b> Go Stanford → RECON</strong>
+        </button>
+        <button data-recording="world/1204" data-index="09">
+          <span class="loop" data-loop="world/1204"><img src="site/assets/video/world/1204.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>09</b> SCAND → RECON</strong>
+        </button>
+        <button data-recording="world/225" data-index="10">
+          <span class="loop" data-loop="world/225"><img src="site/assets/video/world/225.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>10</b> Sekai → Sekai</strong>
+        </button>
+        <button data-recording="world/1382" data-index="11">
+          <span class="loop" data-loop="world/1382"><img src="site/assets/video/world/1382.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>11</b> Clustertruck → Sekai (game)</strong>
+        </button>
+        <button data-recording="world/1519" data-index="12">
+          <span class="loop" data-loop="world/1519"><img src="site/assets/video/world/1519.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>12</b> Sekai (game) → Genshin Impact</strong>
+        </button>
+        <button data-recording="world/1410" data-index="13">
+          <span class="loop" data-loop="world/1410"><img src="site/assets/video/world/1410.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>13</b> Racing game → Sekai</strong>
+        </button>
+        <button data-recording="world/1609" data-index="14">
+          <span class="loop" data-loop="world/1609"><img src="site/assets/video/world/1609.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>14</b> Gameplay → Navigation</strong>
+        </button>
+        <button data-recording="world/1223" data-index="15">
+          <span class="loop" data-loop="world/1223"><img src="site/assets/video/world/1223.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>15</b> RECON → SCAND</strong>
+        </button>
+        <button data-recording="world/1728" data-index="16">
+          <span class="loop" data-loop="world/1728"><img src="site/assets/video/world/1728.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>16</b> Navigation → Gameplay</strong>
+        </button>
+        <button data-recording="world/425" data-index="17">
+          <span class="loop" data-loop="world/425"><img src="site/assets/video/world/425.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>17</b> Gameplay → Gameplay</strong>
+        </button>
+        <button data-recording="world/1424" data-index="18">
+          <span class="loop" data-loop="world/1424"><img src="site/assets/video/world/1424.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>18</b> Gameplay → Sekai</strong>
+        </button>
+        <button data-recording="world/344" data-index="19">
+          <span class="loop" data-loop="world/344"><img src="site/assets/video/world/344.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>19</b> Gameplay → Gameplay</strong>
+        </button>
+        <button data-recording="world/405" data-index="20">
+          <span class="loop" data-loop="world/405"><img src="site/assets/video/world/405.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+          <strong><b>20</b> Gameplay → Gameplay</strong>
+        </button>
+      </div>
+      <p class="note" data-zh="20 组动作迁移均以 0.25× 循环播放，每组左右两路同步。点击任一组即可放大。">All 20 pairs loop at 0.25× speed, with reference and generated motion synchronized within each pair. Select a pair to enlarge it.</p>
+      <div class="viewer" id="transfer">
+        <div class="toolbar">
+          <h3 id="interactive" data-zh="动作迁移 · 精选对比">Motion transfer viewer</h3>
+          <div class="steps">
+            <button id="prev-scene" aria-label="Previous scene" data-label="上一场景"><i data-icon="left"></i></button>
+            <select id="scene" aria-label="Transfer scene" data-label="迁移场景"></select>
+            <button id="next-scene" aria-label="Next scene" data-label="下一场景"><i data-icon="right"></i></button>
+          </div>
+          <div class="segmented" id="mode" role="group" aria-label="Display mode" data-label="显示方式">
+            <button value="all" aria-pressed="true" data-zh="全部视图">All views</button>
+            <button value="pair" aria-pressed="false" data-zh="对照">Side by side</button>
+            <button value="wipe" aria-pressed="false" data-zh="滑动比较">Slider</button>
+          </div>
+          <button class="expand" aria-label="Expand motion transfer" data-label="放大动作迁移"><i data-icon="expand"></i></button>
+        </div>
+        <div id="filmstrip">
+          <div class="film-chapters" role="group" aria-label="Video chapters" data-label="视频章节">
+            <button value="0">
+              <strong data-zh="机械臂操作">Manipulation</strong>
+              <span class="chapter-time"><i data-icon="play"></i><time></time></span>
+            </button>
+            <button value="3">
+              <strong data-zh="道路驾驶">Driving</strong>
+              <span class="chapter-time"><i data-icon="play"></i><time></time></span>
+            </button>
+            <button value="5">
+              <strong data-zh="室内外导航">Navigation</strong>
+              <span class="chapter-time"><i data-icon="play"></i><time></time></span>
+            </button>
+            <button value="9">
+              <strong data-zh="跨场景迁移">Cross-scene</strong>
+              <span class="chapter-time"><i data-icon="play"></i><time></time></span>
+            </button>
+          </div>
+          <div class="film-intro">
+            <button id="play-film" aria-pressed="false" aria-controls="world-film"></button>
+            <a href="site/assets/video/OpenLAM-World-Model-1080p.mp4" download data-zh="下载合集 · 51 秒">Download MP4 · 0:51</a>
+          </div>
+        </div>
+        <video id="world-film" hidden src="site/assets/video/OpenLAM-World-Model-1080p.mp4" poster="site/assets/video/world-poster.jpg" aria-label="OpenLAM motion transfer, reference and generated clips side by side" data-label="OpenLAM 动作迁移，左侧参考视频，右侧生成视频" width="1920" height="1080" playsinline controls muted loop preload="none"></video>
+        <div class="motion-grid" data-mode="all">
+          <figure><div class="movie source"></div><figcaption data-zh="参考动作">Reference motion</figcaption></figure>
+          <figure class="target"><div class="movie initial"></div><figcaption data-zh="新场景首帧">New scene · first frame</figcaption></figure>
+          <figure class="output-frame"><div class="movie generated"></div><figcaption data-zh="生成结果">Generated motion</figcaption></figure>
+          <figure class="transfer-view">
+            <div class="wipe">
+              <div class="movie generated"></div>
+              <div class="movie initial before"></div>
+              <input type="range" min="0" max="100" value="50" aria-label="First frame and generated frame divider" data-label="拖动比较首帧与生成帧">
+            </div>
+            <figcaption data-zh="首帧 / 生成结果">First frame / Generated</figcaption>
+          </figure>
+        </div>
+        <div class="player">
+          <button id="play"></button>
+          <input type="range" min="0" max="16" value="0" id="timeline" aria-label="Video frame" data-label="视频帧">
+          <output for="timeline" id="counter"></output>
+          <select id="speed" aria-label="Playback speed" data-label="播放速度"><option value="4" selected>0.25×</option><option value="8">0.5×</option><option value="16">1×</option></select>
+        </div>
+        <p id="motion-info" class="note"></p>
+        <p class="note viewer-note" data-zh="精选 12 组，每组 17 帧。1080p 合集并排放大两路 256 × 256 画面，切回逐帧视图即可停在当前帧。">The 1080p reel shows 12 selected pairs, each with 17 frames and two 256 × 256 views enlarged side by side. Return to any comparison view to pause on the current frame.</p>
+      </div>
+      <h3 id="command-study" data-zh="世界模型 · 与四种基线方法对比">World model comparison</h3>
+      <p data-zh="Wan + OpenLAM 根据首帧和控制信号预测后续画面。RT-1 使用机械臂指令，nuScenes 使用车辆相对位姿。">Wan + OpenLAM predicts future frames from the first image and a sequence of robot commands on RT-1 or relative vehicle poses on nuScenes.</p>
+      <div id="prediction" aria-labelledby="command-study">
+        <article class="prediction-plots" data-dataset="RT-1"><h4>RT-1</h4></article>
+        <article class="prediction-plots" data-dataset="nuScenes"><h4>nuScenes</h4></article>
+        <p class="note" data-zh="每项研究均在每个数据集上评测 40 段视频。Wan + OpenLAM 在 256 × 256 分辨率下评测 16 个预测帧。OneLA 汇总的基线按原始画幅评测，视频和预测时长可能不同。">Each study evaluates 40 clips per dataset. Wan + OpenLAM scores 16 predicted frames at 256 × 256. OneLA reports the baselines at the original geometry. Clips and prediction horizons may differ.</p></div>
+      <h3 id="mind" data-zh="MIND 跨场景动作迁移">Cross-scene transfer on MIND</h3><p data-zh="使用相同的 96 对源视频与目标场景，对比微调 500 步的 Wan + OpenLAM 和 O²LaF。第一人称与第三人称各占 48 对。VBench 图像质量满分为 100。">We compare Wan + OpenLAM at 500 updates with O²LaF on the same 96 source and target pairs, split equally between first-person and third-person views. VBench scores imaging quality out of 100.</p><div class="mind-key"><span>Wan + OpenLAM</span><span>O²LaF</span></div><div class="mind-plots"><figure><figcaption data-zh="VBench · 图像质量 ↑">VBench · Imaging quality ↑</figcaption><div class="mind-row"><span data-zh="第一人称">First person</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 61.34"><i style="--w:61.3400%"></i><span>61.34</span></div><div class="mind-bar" aria-label="O²LaF 49.02"><i style="--w:49.0200%"></i><span>49.02</span></div></div></div><div class="mind-row"><span data-zh="第三人称">Third person</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 61.18"><i style="--w:61.1800%"></i><span>61.18</span></div><div class="mind-bar" aria-label="O²LaF 58.62"><i style="--w:58.6200%"></i><span>58.62</span></div></div></div><div class="mind-row"><span data-zh="总体">Overall</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 61.26"><i style="--w:61.2600%"></i><span>61.26</span></div><div class="mind-bar" aria-label="O²LaF 53.82"><i style="--w:53.8200%"></i><span>53.82</span></div></div></div></figure><figure><figcaption data-zh="平移 NRMSE ↓">Translation NRMSE ↓</figcaption><div class="mind-row"><span data-zh="第一人称">First person</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 0.475"><i style="--w:67.8571%"></i><span>0.475</span></div><div class="mind-bar" aria-label="O²LaF 0.641"><i style="--w:91.5714%"></i><span>0.641</span></div></div></div><div class="mind-row"><span data-zh="第三人称">Third person</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 0.232"><i style="--w:33.1429%"></i><span>0.232</span></div><div class="mind-bar" aria-label="O²LaF 0.402"><i style="--w:57.4286%"></i><span>0.402</span></div></div></div><div class="mind-row"><span data-zh="总体">Overall</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 0.353"><i style="--w:50.4286%"></i><span>0.353</span></div><div class="mind-bar" aria-label="O²LaF 0.521"><i style="--w:74.4286%"></i><span>0.521</span></div></div></div></figure><figure><figcaption data-zh="旋转 RPE (°) ↓">Rotation RPE (°) ↓</figcaption><div class="mind-row"><span data-zh="第一人称">First person</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 3.478"><i style="--w:86.9500%"></i><span>3.478</span></div><div class="mind-bar" aria-label="O²LaF 2.353"><i style="--w:58.8250%"></i><span>2.353</span></div></div></div><div class="mind-row"><span data-zh="第三人称">Third person</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 0.932"><i style="--w:23.3000%"></i><span>0.932</span></div><div class="mind-bar" aria-label="O²LaF 0.807"><i style="--w:20.1750%"></i><span>0.807</span></div></div></div><div class="mind-row"><span data-zh="总体">Overall</span><div><div class="mind-bar" aria-label="Wan + OpenLAM 2.205"><i style="--w:55.1250%"></i><span>2.205</span></div><div class="mind-bar" aria-label="O²LaF 1.580"><i style="--w:39.5000%"></i><span>1.580</span></div></div></div></figure></div><p class="note" data-zh="Wan + OpenLAM 的图像质量为 61.26 分，平移轨迹更贴近参考视频。O²LaF 的旋转误差更低。">Wan + OpenLAM scores 61.26 for imaging quality and follows the reference translation more closely. O²LaF has lower rotation error.</p>
+    </section>
+    <section id="attention" class="chapter">
+      <h2><small>03</small><span data-zh="空间注意力">Spatial attention</span></h2>
+      <h3 id="token-explorer" data-zh="七个可学习动作词元 · OpenLAM 14B">Seven learnable action tokens · OpenLAM 14B</h3>
+      <p data-zh="拖动分隔线，对比原始画面与所选动作词元的注意力。选择时间点即可暂停在该帧。">Drag the divider to compare the recorded image with an action token’s attention. Choose a time to pause on that frame.</p>
+      <div class="viewer" id="maps">
+        <div class="toolbar">
+          <select id="sample" aria-label="Attention scene" data-label="注意力场景"></select>
+          <button class="attention-toggle"></button>
+          <select id="time" aria-label="Time" data-label="时间"><option value="0">0 s</option><option value="1" selected>0.5 s</option><option value="2">1.0 s</option></select>
+          <button class="expand" aria-label="Expand attention" data-label="放大注意力"><i data-icon="expand"></i></button>
+        </div>
+        <div class="attention-grid">
+          <figure>
+            <div class="wipe">
+              <div id="heat"></div>
+              <img class="before" id="raw-frame" width="224" height="224" alt="">
+              <input type="range" min="0" max="100" value="34" aria-label="RGB and attention divider" data-label="对比原图与注意力">
+            </div>
+            <figcaption id="map-name"></figcaption>
+          </figure>
+          <div class="slots" role="group" aria-label="Learnable action tokens" data-label="可学习动作词元"></div>
+        </div>
+        <div class="legend"><span data-zh="注意力 × 256">Attention × 256</span><span>0</span><i></i><span>≥ 4</span></div>
+        <p class="note" id="map-info"></p>
+      </div>
+      </section>
+    <section id="policies" class="chapter">
+      <h2><small>04</small><span data-zh="真机操作 · YAM 与 Piper">Real robots · YAM and Piper</span></h2>
+      <p data-zh="点击任一任务，查看模型在实机上自主执行的完整录像。每种策略在每项任务上独立测试 20 次，以任务完成情况统计成功率。">Select a task to watch an autonomous run from start to finish. We measure success over 20 trials per policy and task.</p>
+      <h3 id="videos" data-zh="YAM · 模型自主执行">YAM · Autonomous execution</h3>
+      <p data-zh="YAM 使用 π₀.₅ + OpenLAM 策略。每段录像同步展示同一回合的顶视和双腕视角。">YAM runs π₀.₅ + OpenLAM. Each recording shows synchronized overhead and wrist views of the same run.</p>
+      <div class="recordings">
+        <div class="robot-task">
+          <button data-recording="yam-tube" data-execution>
+            <span class="loop" data-loop="yam-tube-loop"><img src="site/assets/video/yam-tube.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="插入试管">Tube insertion</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="yam-box" data-execution>
+            <span class="loop" data-loop="yam-box-loop"><img src="site/assets/video/yam-box.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="折纸盒">Box folding</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="yam-capping" data-execution>
+            <span class="loop" data-loop="yam-capping-loop"><img src="site/assets/video/yam-capping.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="盖笔帽并放入笔筒">Pen capping and placement</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="yam-socket" data-execution>
+            <span class="loop" data-loop="yam-socket-loop"><img src="site/assets/video/yam-socket.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="插入插头">Plug insertion</strong>
+          </button>
+        </div>
+      </div>
+      <div class="video-tools">
+        <label class="execution-rate"><span data-zh="播放速度">Playback speed</span>
+          <select><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5" selected>1.5×</option><option value="2">2×</option></select>
+        </label>
+        <button class="preview-switch"></button>
+      </div>
+      <p data-zh="在相同演示数据上训练两套 π₀.₅ 策略，其中一套还学习预测 OpenLAM 14B 的动作标签。部署时机器人只执行控制指令，无需运行 OpenLAM 编码器。">Two π₀.₅ policies learn from the same demonstrations. One also learns to predict action labels from OpenLAM 14B. At deployment, the robot executes only the controls and runs without the OpenLAM encoder.</p>
+
+      <h3 id="piper" data-zh="Piper · 模型自主执行">Piper · Autonomous execution</h3>
+      <p data-zh="Piper 使用 π₀.₅ + OpenLAM 策略。">Piper runs π₀.₅ + OpenLAM.</p>
+      <div class="recordings piper">
+        <div class="robot-task">
+          <button data-recording="piper-ducks" data-execution>
+            <span class="loop" data-loop="piper-ducks-loop"><img src="site/assets/video/piper-ducks.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="小鸭分类">Duck sorting</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="piper-blocks" data-execution>
+            <span class="loop" data-loop="piper-blocks-loop"><img src="site/assets/video/piper-blocks.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="堆叠积木">Block stacking</strong>
+          </button>
+        </div>
+      </div>
+      <div class="video-tools">
+        <label class="execution-rate"><span data-zh="播放速度">Playback speed</span>
+          <select><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5" selected>1.5×</option><option value="2">2×</option></select>
+        </label>
+        <button class="preview-switch"></button>
+      </div>
+      <h3 id="yam" data-zh="常规场景成功率">Success in standard scenes</h3>
+      <figure class="paper-figure " id="standard">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Success rates on YAM and Piper in standard scenes" data-label="放大 YAM 和 Piper 在常规场景下的成功率">
+          <img src="site/assets/figures/standard.png" width="3450" height="1090" loading="lazy" decoding="async" alt="Success rates on YAM and Piper in standard scenes">
+        </button>
+        <figcaption><span data-zh="每种策略在每项任务上测试 20 次。按图中任务等权平均，π₀.₅ 的成功率为 54.2%（65/120），π₀.₅ + OpenLAM 为 78.3%（94/120）。">Each policy ran 20 trials per task. The average gives equal weight to the tasks shown. Average success was 54.2% (65/120) for π₀.₅ and 78.3% (94/120) for π₀.₅ + OpenLAM.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <h3 id="scene-shifts" data-zh="光照与操作台变化">Changes in lighting and work surfaces</h3>
+      <figure class="paper-figure " id="ood-scenes">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Standard and out-of-distribution work surfaces" data-label="放大常规与分布外测试场景">
+          <img src="site/assets/figures/ood-scenes.webp" width="3220" height="1004" loading="lazy" decoding="async" alt="Standard and out-of-distribution work surfaces">
+        </button>
+        <figcaption><span data-zh="任务目标保持不变，测试时更换工作台表面，插试管任务还改变了光照。">The task stays the same as the work surface changes. Tube insertion also uses different lighting.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      <figure class="paper-figure benchmark-chart" id="ood">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Out-of-distribution performance on YAM and Piper" data-label="放大分布外场景成功率">
+          <img src="site/assets/figures/ood.png" width="3450" height="1233" loading="lazy" decoding="async" alt="Out-of-distribution performance on YAM and Piper">
+        </button>
+        <figcaption><span data-zh="场景变化后的平均成功率从 27.5% 升至 52.5%。每种策略在每个场景测试 20 次。先对两种插头场景取平均，再对三项任务等权平均。">Average success under scene changes rose from 27.5% to 52.5%. Each policy ran 20 trials per scene. The two plug scenes are averaged before the three tasks receive equal weight.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+      </section>
+      <section id="hardware" class="chapter">
+      <h2><small>05</small><span data-zh="灵巧手 · Wuji">Dexterous hands · Wuji</span></h2>
+      <h3 data-zh="Wuji · 模型自主执行">Wuji · Autonomous execution</h3>
+      <p data-zh="Wuji 使用 OpenWAM + OpenLAM 策略。顶视相机记录了每项任务的完整自主执行过程。">Wuji runs OpenWAM + OpenLAM. The overhead camera records each task from start to finish.</p>
+      <div class="recordings dexterity">
+        <div class="robot-task">
+          <button data-recording="wuji-tube" data-execution>
+            <span class="loop" data-loop="wuji-tube-loop"><img src="site/assets/video/wuji-tube.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="试管归位">Tube return</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="wuji-socket" data-execution>
+            <span class="loop" data-loop="wuji-socket-loop"><img src="site/assets/video/wuji-socket.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="插入插头">Plug insertion</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="wuji-mug" data-execution>
+            <span class="loop" data-loop="wuji-mug-loop"><img src="site/assets/video/wuji-mug.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="挂杯">Mug hanging</strong>
+          </button>
+        </div>
+        <div class="robot-task">
+          <button data-recording="tea" data-execution>
+            <span class="loop" data-loop="tea-loop"><img src="site/assets/video/tea.jpg" loading="lazy" alt=""><i></i></span>
+            <strong data-zh="装奶茶">Milk tea packing</strong>
+          </button>
+        </div>
+      </div>
+      <div class="video-tools">
+        <label class="execution-rate"><span data-zh="播放速度">Playback speed</span>
+          <select><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5" selected>1.5×</option><option value="2">2×</option></select>
+        </label>
+        <button class="preview-switch"></button>
+      </div>
+
+      <article class="replay" id="dexjoco-replays" data-benchmark="DexJoCo-X">
+        <div class="wall-head">
+          <h3 data-zh="DexJoCo-X · 灵巧手仿真">DexJoCo-X · Dexterous manipulation</h3>
+          <button class="preview-switch"></button>
+        </div>
+        <p data-zh="七种灵巧手执行六类任务。OpenWAM + OpenLAM 的平均成功率为 71.67%，OpenWAM 为 70.95%。提桶任务的提升最大，为 8.57 个百分点。">Seven hand designs perform six tasks. Across these tasks, OpenWAM + OpenLAM reaches 71.67% average success, compared with 70.95% for OpenWAM. Bucket lifting shows the largest gain at 8.57 percentage points.</p>
+        <div class="clip-grid episodes">
+          <button data-recording="simulation/D01">
+            <span class="loop" data-loop="simulation/D01-preview"><img src="site/assets/video/simulation/D01.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="双手解锁平板">Unlock a tablet</strong>
+            <small data-zh="Inspire · 22.1 秒">Inspire · 22.1 s</small>
+          </button>
+          <button data-recording="simulation/D02">
+            <span class="loop" data-loop="simulation/D02-preview"><img src="site/assets/video/simulation/D02.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="双手操作微波炉">Cook with a microwave</strong>
+            <small data-zh="LinkerHand L20 · 18.95 秒">LinkerHand L20 · 18.95 s</small>
+          </button>
+          <button data-recording="simulation/D03">
+            <span class="loop" data-loop="simulation/D03-preview"><img src="site/assets/video/simulation/D03.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="双手拍照">Take a photograph</strong>
+            <small data-zh="Sharpa Wave · 9.8 秒">Sharpa Wave · 9.8 s</small>
+          </button>
+          <button data-recording="simulation/D04">
+            <span class="loop" data-loop="simulation/D04-preview"><img src="site/assets/video/simulation/D04.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="钉钉子">Hammer a nail</strong>
+            <small data-zh="XHand · 8.3 秒">XHand · 8.3 s</small>
+          </button>
+          <button data-recording="simulation/D05">
+            <span class="loop" data-loop="simulation/D05-preview"><img src="site/assets/video/simulation/D05.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="提桶">Lift a bucket</strong>
+            <small data-zh="Allegro · 10.6 秒">Allegro · 10.6 s</small>
+          </button>
+          <button data-recording="simulation/D06">
+            <span class="loop" data-loop="simulation/D06-preview"><img src="site/assets/video/simulation/D06.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="单手汉诺塔">Tower of Hanoi</strong>
+            <small data-zh="XHand · 25.15 秒">XHand · 25.15 s</small>
+          </button>
+          <button data-recording="simulation/D07">
+            <span class="loop" data-loop="simulation/D07-preview"><img src="site/assets/video/simulation/D07.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="双手操作微波炉">Cook with a microwave</strong>
+            <small data-zh="Wuji · 21.1 秒">Wuji · 21.1 s</small>
+          </button>
+          <button data-recording="simulation/D08">
+            <span class="loop" data-loop="simulation/D08-preview"><img src="site/assets/video/simulation/D08.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="钉钉子">Hammer a nail</strong>
+            <small data-zh="Wuji · 9.15 秒">Wuji · 9.15 s</small>
+          </button>
+          <button data-recording="simulation/D09">
+            <span class="loop" data-loop="simulation/D09-preview"><img src="site/assets/video/simulation/D09.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="提桶">Lift a bucket</strong>
+            <small data-zh="LEAP · 13.1 秒">LEAP · 13.1 s</small>
+          </button>
+          <button data-recording="simulation/D10">
+            <span class="loop" data-loop="simulation/D10-preview"><img src="site/assets/video/simulation/D10.jpg" loading="lazy" alt=""><i aria-hidden="true"></i></span>
+            <strong data-zh="双手拍照">Take a photograph</strong>
+            <small data-zh="LEAP · 12.75 秒">LEAP · 12.75 s</small>
+          </button>
+        </div>
+      </article>
+
+      </section>
+      <section id="simulation" class="chapter">
+      <h2><small>06</small><span data-zh="仿真与灵巧手任务成功率">Simulation and dexterous hand results</span></h2>
+      <div class="success-pair">
+        <article>
+          <h3 data-zh="仿真基准">Simulation benchmarks</h3>
+          <figure class="paper-figure radar" id="simulation-radar">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Simulation success across seven benchmarks from Figure 1" data-label="放大图 1 仿真成功率雷达图">
+          <img src="site/assets/figures/simulation-radar.png" width="2020" height="1904" loading="lazy" decoding="async" alt="Simulation success across seven benchmarks from Figure 1">
+        </button>
+        <figcaption><span data-zh="蓝线为 OpenWAM + OpenLAM，红线为各基准此前的最佳结果，数字表示成功率（%）。">The blue line shows OpenWAM + OpenLAM. Red marks the previous best result on each benchmark. Values are success rates in percent.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+        </article>
+        <article>
+          <h3 id="wuji-success" data-zh="Wuji · 任务成功率">Wuji · Task success</h3>
+      <figure class="paper-figure narrow-chart" id="wuji">
+        <button class="paper-image" aria-haspopup="dialog" aria-label="Enlarge Wuji success across four physical tasks" data-label="放大Wuji 四项灵巧操作成功率">
+          <img src="site/assets/figures/wuji.png" width="2424" height="1144" loading="lazy" decoding="async" alt="Wuji success across four physical tasks">
+        </button>
+        <figcaption><span data-zh="每种策略在每项任务上自主执行 20 次，四项任务的平均成功率从 40% 升至 60%。插头插入提升 35 个百分点。使用 OpenLAM 的策略也调整了注意力掩码。">Each policy ran 20 autonomous trials per task. Across four tasks, average success rose from 40% to 60%. Plug insertion gained 35 percentage points. The OpenLAM policy also changes the attention mask.</span>
+          <button class="figure-link" aria-haspopup="dialog"><i data-icon="expand"></i><span data-zh="放大">Enlarge</span></button>
+        </figcaption>
+      </figure>
+        </article>
+      </div>
+    </section>
+    <section id="community" class="chapter" aria-labelledby="community-title">
+      <h2 id="community-title"><small>07</small><span data-zh="微信交流群">WeChat community</span></h2>
+      <div class="invitation">
+        <a class="group-code" href="assets/openlam_wechat.jpg" target="_blank" rel="noopener noreferrer"
+           aria-label="Open the full WeChat invitation for OpenLAM group 2">
+          <img width="930" height="1503" alt="OpenLAM交流群-2" src="assets/openlam_wechat.jpg" loading="lazy">
+        </a>
+        <div>
+          <h3 lang="zh-CN">OpenLAM 交流群-2</h3>
+          <p data-zh="使用微信扫码加入讨论。">Scan the QR code with WeChat to join the discussion.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>OpenLAM</span><a href="#top"><span data-zh="返回顶部">Back to top</span><i data-icon="up"></i></a></footer>
+
+  <dialog id="cinema" aria-labelledby="film-name">
+    <button class="close" aria-label="Close" data-label="关闭"><i data-icon="close"></i></button>
+    <h2 id="film-name"></h2>
+    <label class="execution-rate" hidden><span data-zh="播放速度">Playback speed</span>
+          <select><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5" selected>1.5×</option><option value="2">2×</option></select>
+        </label>
+    <div id="recording-views" class="segmented" role="group" aria-label="Recording" data-label="切换录像" hidden>
+      <button value="main"></button><button value="alternate"></button>
+    </div>
+    <video controls playsinline muted preload="none"></video>
+  </dialog>
+  <dialog id="zoom" aria-label="Expanded view" data-label="放大查看">
+    <button class="close" aria-label="Close" data-label="关闭"><i data-icon="close"></i></button>
+    <div id="figure-controls" hidden>
+      <button id="figure-out" aria-label="Zoom out" data-label="缩小">−</button>
+      <button id="figure-fit" data-zh="适应窗口">Fit</button>
+      <button id="figure-in" aria-label="Zoom in" data-label="放大">+</button>
+    </div>
+    <div id="expanded"></div>
+  </dialog>
+</body>
+</html>

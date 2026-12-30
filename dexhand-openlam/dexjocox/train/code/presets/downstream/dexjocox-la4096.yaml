@@ -1,0 +1,29 @@
+defaults:
+- dexjocox-baseline
+- _self_
+downstream:
+  method: la4096
+  nodes: 2
+dataloader:
+  type: dexjocox_faas82_la4096
+training:
+  batch_size: 32
+  save_steps: 1000
+project:
+  wandb:
+    run_name: dexjocox-faas82-la14b50k-concat4096-linear-16gpu-bs512
+la:
+  implementation: native14b_concat4096_linear
+  teacher: null  # Filled from the label manifest at training time.
+  representation: posterior_mean
+  hidden_dim: 4096
+  ffn_dim: 16384
+  projection_type: linear
+  joint_attention_dim: 3072
+  tail_input: repeat_last_transition
+  tokens: 32
+  loss_weight: 0.1
+  independent_timestep: true
+  frame_gap: 1
+  # A platform override may select any ordered subset of the source LA cameras.
+  cameras: [front, wrist_left, wrist_right]

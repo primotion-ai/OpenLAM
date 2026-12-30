@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_mouse_pad",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Grip the rounded top mouse with glossy logo using the left arm and move it to the Cyan mat.",
+        "unseen": "Grab the wireless mouse with left and right buttons and set it on Cyan mat."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Take the the compact oval-shaped mouse and place it on the Black mat.",
+        "unseen": "Grab the flat-bottomed mouse and set it on the Black mat."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Use the left arm to grab the the mouse with buttons and wheel and place it on the Black colored mat.",
+        "unseen": "Pick up the the hand-sized dark gray mouse and set it on the Black mat."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "With the right arm, grab the small mouse with smooth surface and position it on Cyan mat.",
+        "unseen": "Use the right arm to pick up the dark gray wireless mouse and drop it on Cyan mat."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Take hold of the dark gray palm-sized mouse with the left arm and drop it on the Green mat.",
+        "unseen": "Pick the dark gray computer mouse with logo and position it on the Green colored mat."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Pick up the the smooth dark gray computer mouse with the right arm and move it to the Magenta mat.",
+        "unseen": "Pick up the the dark gray computer mouse with logo and set it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Lift the ergonomic mouse up with the right arm and stick it onto the Black mat.",
+        "unseen": "Grab the flat-bottomed mouse and set it on Black mat."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Lift the oval-shaped mouse for computer use and set it down on the Green mat.",
+        "unseen": "Pick the dark gray wireless mouse and position it on the Green colored mat."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Use the left arm to pick the compact oval-shaped mouse up and set it on the Black colored mat.",
+        "unseen": "Pick the hand-sized wireless mouse and position it on the Black colored mat."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Using the right arm, pick the mouse with buttons and wheel and position it on Green colored mat.",
+        "unseen": "Lift the the dark gray computer mouse with logo and drop it on the Green mat."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Use the right arm to lift the the computer mouse and set it on the Red mat.",
+        "unseen": "Pick up the the wireless mouse with left and right buttons and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100011,
+      "instructions": {
+        "seen": "With the right arm, pick up the gray mouse with smooth surface and lay it on Green mat.",
+        "unseen": "Pick up the hand-sized wireless mouse with the right arm and drop it onto the Green mat."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Grab the rounded top mouse with glossy logo and place it firmly on the Blue mat.",
+        "unseen": "Use the right arm to pick up the dark gray wireless mouse and drop it on Blue mat."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Use the right arm to pick the rounded top mouse with glossy logo and place it on the Black mat.",
+        "unseen": "Lift the the dark gray wireless mouse and drop it on the Black mat."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100014,
+      "instructions": {
+        "seen": "With the right arm, pick up the plastic mouse and lay it on Gray mat.",
+        "unseen": "Grab the small rounded plastic mouse and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Lift the the small mouse with smooth surface using the right arm and stick it on the Gray mat.",
+        "unseen": "Grab the hand-sized black-gray mouse and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Lift the the rounded computer mouse using the left arm and stick it on the Green mat.",
+        "unseen": "Pick up the dark gray computer mouse with logo with the left arm and drop it onto the Green mat."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Use the right arm to grab the the dark gray mouse and set it on the Yellow mat.",
+        "unseen": "Grab the flat-bottomed mouse and set it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Lift the computer mouse up with the left arm and stick it onto the Green mat.",
+        "unseen": "Grab the the dark gray wireless mouse and position it on the Green mat."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Lift the small computer mouse and place it onto Yellow mat.",
+        "unseen": "Grab the the flat-bottomed mouse and position it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Hold the the palm-fitting mouse and transfer it to the Blue mat.",
+        "unseen": "Pick up the mouse with scroll wheel with the left arm and drop it onto the Blue mat."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Hold the compact matte gray computer mouse and carefully place it on the Blue mat.",
+        "unseen": "Pick up the the dark gray wireless mouse and set it on the Blue mat."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Lift the plastic mouse with smooth finish and set it down on the Blue mat.",
+        "unseen": "Grab the the wireless mouse with left and right buttons and position it on the Blue mat."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Lift the dark ergonomic mouse for computer navigation with the right arm and place it on the Green mat.",
+        "unseen": "Use the right arm to pick up the wireless mouse with left and right buttons and drop it on Green mat."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100024,
+      "instructions": {
+        "seen": "With the left arm, grab the mouse with scroll wheel in center and position it on Yellow mat.",
+        "unseen": "Grab the wireless mouse with left and right buttons and set it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Grab the the plastic mouse and position it onto the Cyan mat.",
+        "unseen": "Pick up the the small rounded plastic mouse and set it on the Cyan mat."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Using the left arm, grab the the dark gray mouse and set it on the Black mat.",
+        "unseen": "Lift the the flat-bottomed mouse and drop it on the Black mat."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Lift the computer mouse and stick it on Green mat.",
+        "unseen": "Pick up the the dark gray wireless mouse and set it on the Green mat."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Use the left arm to grab the the mouse with two buttons and wheel and set it on the Gray mat.",
+        "unseen": "Grab the flat-bottomed mouse and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Use the left arm to grab the dark gray palm-sized mouse and position it onto the Magenta mat.",
+        "unseen": "Grab the dark gray computer mouse with logo and set it on Magenta mat."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Lift the the dark mouse with logo on top and position it on the Cyan mat.",
+        "unseen": "Grab the the hand-sized wireless mouse and position it on the Cyan mat."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100031,
+      "instructions": {
+        "seen": "With the left arm, pick up the mouse with curved top and lay it on Cyan mat.",
+        "unseen": "Pick up the the hand-sized dark gray mouse and set it on the Cyan mat."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Take the dark mouse with slight textured sides and put it on the Black mat.",
+        "unseen": "Grab the dark gray wireless mouse and set it on the Black mat."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Hold the dark gray mouse with smooth texture and carefully place it on the Black mat.",
+        "unseen": "Pick the hand-sized dark gray mouse and position it on the Black colored mat."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Grip the compact matte gray computer mouse using the left arm and move it to the Red mat.",
+        "unseen": "Grab the dark gray wireless mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Lift the dark gray mouse with the right arm and place it on the Red mat.",
+        "unseen": "Use the right arm to pick up the hand-sized wireless mouse and drop it on Red mat."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Use the right arm to grab the the gray mouse and set it on the Red mat.",
+        "unseen": "Use the right arm to pick up the dark gray wireless mouse and drop it on Red mat."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Use the right arm to grab the the mouse with two buttons and a scroll wheel and set it on the Gray mat.",
+        "unseen": "Grab the wireless mouse with left and right buttons and set it on Gray mat."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Take the dark gray palm-sized mouse and put it onto Blue mat.",
+        "unseen": "Grab the the hand-sized dark gray mouse and position it on the Blue mat."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Grab the dark mouse with slight textured sides and move it onto the Magenta mat.",
+        "unseen": "Grab the dark gray wireless mouse and set it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Hold the mouse for cursor control and carefully place it on the Cyan mat.",
+        "unseen": "Pick the mouse with scroll wheel and position it on the Cyan colored mat."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grab the rounded computer mouse and place it firmly on the Gray mat.",
+        "unseen": "Grab the dark gray computer mouse with logo and set it on Gray mat."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Grab the the compact oval-shaped mouse using the left arm and place it on the Magenta mat.",
+        "unseen": "Pick up the the hand-sized wireless mouse and set it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Use the left arm to lift the the dark mouse with logo on top and set it on the Yellow mat.",
+        "unseen": "Pick up the the hand-sized wireless mouse and set it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Take the ergonomic mouse and place it onto the Black mat.",
+        "unseen": "Pick the hand-sized wireless mouse and position it on the Black colored mat."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Grab the the mouse with two buttons and wheel and position it onto the Cyan mat.",
+        "unseen": "Grab the hand-sized wireless mouse and set it on the Cyan mat."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Pick up the the smooth plastic mouse with the left arm and place it on the Blue mat.",
+        "unseen": "Pick up the the mouse with scroll wheel and set it on the Blue mat."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Lift the dark mouse with logo on top and stick it on Red mat.",
+        "unseen": "Pick up the the flat-bottomed mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Grab the dark gray mouse and place it firmly on the Magenta mat.",
+        "unseen": "Lift the the dark gray computer mouse with logo and drop it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Pick up the small computer mouse and set it on the Gray colored mat.",
+        "unseen": "Grab the mouse with scroll wheel and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100050,
+      "instructions": {
+        "seen": "With the left arm, grab the mouse with ergonomic design and position it on the Black mat.",
+        "unseen": "Use the left arm to pick up the dark gray computer mouse with logo and drop it on Black mat."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Using the left arm, grab the the rounded computer mouse and set it on the Red mat.",
+        "unseen": "Grab the small rounded plastic mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Lift the the dark gray mouse using the right arm and stick it on the Red mat.",
+        "unseen": "Pick up the the mouse with scroll wheel and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Use the right arm to lift the the gray mouse with smooth surface and set it on the Magenta mat.",
+        "unseen": "Pick up the the mouse with scroll wheel and set it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Lift the mouse with two buttons and wheel and set it down on the Green mat.",
+        "unseen": "Grab the hand-sized wireless mouse and set it on the Green mat."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Using the left arm, grab the ergonomic mouse and place it on Yellow colored mat.",
+        "unseen": "Grab the mouse with scroll wheel and set it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Use the left arm to grab the the compact oval-shaped mouse and place it on the Gray colored mat.",
+        "unseen": "Pick up the the mouse with scroll wheel and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Use the left arm to pick the palm-fitting mouse up and set it on the Red colored mat.",
+        "unseen": "Grab the hand-sized wireless mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Grip the the mouse with scroll wheel in center and move it onto the Gray mat.",
+        "unseen": "Pick up the the hand-sized black-gray mouse and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100059,
+      "instructions": {
+        "seen": "With the right arm, pick up the palm-fitting mouse and lay it on Red mat.",
+        "unseen": "Pick up the the flat-bottomed mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Pick up the rounded top mouse with glossy logo and move it to Black mat.",
+        "unseen": "Grab the the hand-sized black-gray mouse and position it on the Black mat."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Grab the small computer mouse with the left arm and lay it onto the Blue colored mat.",
+        "unseen": "Grab the the mouse with scroll wheel and position it on the Blue mat."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Pick up the mouse with two buttons and wheel and set it on the Green colored mat.",
+        "unseen": "Lift the the hand-sized wireless mouse and drop it on the Green mat."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Use the left arm to grab the the plastic mouse with smooth finish and set it on the Red mat.",
+        "unseen": "Pick up the the hand-sized black-gray mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Take the the dark mouse with logo on top and place it on the Yellow mat.",
+        "unseen": "Grab the flat-bottomed mouse and set it on Yellow mat."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Pick up the the mouse for cursor control with the right arm and move it to the Green mat.",
+        "unseen": "Use the right arm to pick up the mouse with scroll wheel and drop it on Green mat."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Pick up the the rounded computer mouse with the right arm and place it on the Red mat.",
+        "unseen": "Grab the hand-sized dark gray mouse and set it on Red mat."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Grab the the mouse with scroll wheel using the right arm and place it on the Black mat.",
+        "unseen": "Grab the the hand-sized dark gray mouse and position it on the Black mat."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Use the right arm to grab the rounded top mouse with glossy logo and position it onto the Yellow mat.",
+        "unseen": "Grab the wireless mouse with left and right buttons and set it on Yellow mat."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Using the right arm, pick the compact matte gray computer mouse and position it on Black colored mat.",
+        "unseen": "Lift the the hand-sized black-gray mouse and drop it on the Black mat."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100070,
+      "instructions": {
+        "seen": "With the right arm, take the mouse with ergonomic design and set it on Red mat.",
+        "unseen": "Pick up the the small rounded plastic mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Grab the smooth dark gray computer mouse and drop it on Red mat.",
+        "unseen": "Grab the small rounded plastic mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Using the left arm, grab the the dark mouse with logo on top and set it on the Cyan mat.",
+        "unseen": "Grab the hand-sized wireless mouse and set it on Cyan mat."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Lift the the wireless dark gray computer mouse using the left arm and stick it on the Magenta mat.",
+        "unseen": "Grab the hand-sized dark gray mouse and set it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Lift the rounded gray mouse using the right arm and drop it on the Black colored mat.",
+        "unseen": "Use the right arm to pick up the hand-sized wireless mouse and drop it on Black mat."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Slide the the mouse with buttons and wheel onto the Black mat gently.",
+        "unseen": "Grab the hand-sized dark gray mouse and set it on Black mat."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Take the smooth dark gray computer mouse and place it on the Green colored mat.",
+        "unseen": "Pick up the the hand-sized dark gray mouse and set it on the Green mat."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Lift the mouse with two buttons and wheel using the right arm and drop it on the Black colored mat.",
+        "unseen": "Use the right arm to pick up the mouse with scroll wheel and drop it on Black mat."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Use the left arm to grab the the rounded top mouse with glossy logo and place it on the Blue colored mat.",
+        "unseen": "Pick up the the hand-sized black-gray mouse and set it on the Blue mat."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Hold the smooth dark gray computer mouse and carefully place it on the Cyan mat.",
+        "unseen": "Lift the the small rounded plastic mouse and drop it on the Cyan mat."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Grab the the small mouse with smooth surface and position it onto the Gray mat.",
+        "unseen": "Pick up the dark gray wireless mouse with the right arm and drop it onto the Gray mat."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Using the right arm, grab the mouse with sleek design and place it on Magenta colored mat.",
+        "unseen": "Lift the the flat-bottomed mouse and drop it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Lift the the dark gray palm-sized mouse and position it on the Gray mat.",
+        "unseen": "Grab the hand-sized dark gray mouse and set it on Gray mat."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100083,
+      "instructions": {
+        "seen": "With the left arm, grab the smooth plastic mouse and position it on Gray mat.",
+        "unseen": "Grab the mouse with scroll wheel and set it on Gray mat."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Pick up the the mouse with ergonomic design with the left arm and place it on the Blue mat.",
+        "unseen": "Pick up the the hand-sized dark gray mouse and set it on the Blue mat."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Pick up the the mouse for cursor control with the left arm and move it to the Gray mat.",
+        "unseen": "Pick up the the flat-bottomed mouse and set it on the Gray mat."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Use the right arm to pick the mouse for cursor control and place it on the Red mat.",
+        "unseen": "Grab the mouse with scroll wheel and set it on Red mat."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Pick the the wireless dark gray computer mouse and place it on the Blue colored mat.",
+        "unseen": "Grab the dark gray computer mouse with logo and set it on Blue mat."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Lift the the wireless dark gray computer mouse and put it down onto the Blue mat.",
+        "unseen": "Grab the dark gray computer mouse with logo and set it on Blue mat."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Position the the dark gray palm-sized mouse on the Black mat by picking it up.",
+        "unseen": "Lift the the dark gray computer mouse with logo and drop it on the Black mat."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Use the right arm to grab the dark gray mouse and position it onto the Yellow mat.",
+        "unseen": "Grab the hand-sized dark gray mouse and set it on the Yellow mat."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Lift the oval-shaped mouse and place it onto Cyan mat.",
+        "unseen": "Pick up the the hand-sized dark gray mouse and set it on the Cyan mat."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Pick up the gray mouse with smooth surface and set it on the Red colored mat.",
+        "unseen": "Pick up the hand-sized wireless mouse with the right arm and drop it onto the Red mat."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Pick up the the mouse with scroll wheel with the right arm and place it on the Gray mat.",
+        "unseen": "Grab the the hand-sized dark gray mouse and position it on the Gray mat."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Lift the gray mouse and place it onto Magenta mat.",
+        "unseen": "Pick up the the wireless mouse with left and right buttons and set it on the Magenta mat."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Take hold of the compact matte gray computer mouse with the left arm and drop it on the Red mat.",
+        "unseen": "Pick up the the hand-sized black-gray mouse and set it on the Red mat."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Use the left arm to lift the the dark ergonomic mouse for computer navigation and set it on the Magenta mat.",
+        "unseen": "Grab the dark gray wireless mouse and set it on Magenta mat."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Using the right arm, grab the smooth plastic mouse and place it on Magenta colored mat.",
+        "unseen": "Pick the mouse with scroll wheel and position it on the Magenta colored mat."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Grip the the small mouse with smooth surface and move it onto the Blue mat.",
+        "unseen": "Pick up the the dark gray wireless mouse and set it on the Blue mat."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Grab the rounded gray mouse and place it firmly on the Magenta mat.",
+        "unseen": "Pick up the the hand-sized wireless mouse and set it on the Magenta mat."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+platform,task,adapter,views,horizon,reference_update,la_mode,la_width,la_weight
+YAM,socket,pi05,3,50,3000,independent,2048,0.1
+YAM,tube,pi05,3,50,3000,independent,2048,0.1
+YAM,paperbox,pi05,3,50,3000,independent,2048,0.1
+YAM,pen,pi05,3,50,3000,independent,2048,0.1
+Piper,blocks,pi05,3,50,6000,independent,2048,0.1
+Piper,ducks,pi05,3,50,6000,independent,2048,0.1
+Wuji,cup_rack,wuji_three,3,32,5000,per_view,4096,0.1
+Wuji,milk_tea_bag,wuji_three,3,32,5000,per_view,4096,0.1
+Wuji,socket,wuji_three,3,32,5000,per_view,4096,0.1
+Wuji,tube,wuji_three,3,32,5000,per_view,4096,0.1

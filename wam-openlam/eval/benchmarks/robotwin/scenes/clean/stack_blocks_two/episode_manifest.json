@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "stack_blocks_two",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "the left arm moves red block to the center, the right arm stacks green block onto red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Use the left arm to place red block in the center; stack green block on it with the right arm.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Use the left arm to move red block, then the left arm to stack green block on red block at the center.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Use the right arm to center red block, then stack green block with the left arm.",
+        "unseen": "Use the right arm to move red block to the center, then set the left arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Pick up red block with the left arm and green block with the right arm, move both to the table's center and stack green block over red block.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Set red block and green block at the table's center, then stack green block on red block.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "the right arm moves red block to the center, the left arm stacks green block onto red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Place red block in the center, then move green block there and stack green block on red block.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Use the right arm to center red block, then stack green block with the left arm.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Bring red block to the center, then stack green block over it.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100010,
+      "instructions": {
+        "seen": "the right arm grabs red block, places it in the center, the left arm stacks green block on red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Move red block to the middle and put green block on top of it.",
+        "unseen": "Grab red block, place it at the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Shift red block and green block to the middle, then stack green block over red block.",
+        "unseen": "Use the right arm to move red block to the center, then set the right arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Relocate red block and green block to the center, then layer green block over red block.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Grab red block, set it in the center, then stack green block over it.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Utilize the right arm to grab red block and the left arm to grab green block, move them to the middle, and stack green block above red block.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Move red block and green block to the center, using the left arm and the right arm, and stack green block on top of red block.",
+        "unseen": "Grab red block, place it at the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Grab red block using the right arm, position it at the center, and do the same for green block using the left arm, stacking green block on red block.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Move red block and green block to the center, then stack green block above red block.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Use the right arm to move red block and the left arm to position green block.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Place red block and green block in the center, then stack green block above red block.",
+        "unseen": "Grab red block, place it at the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Use the left arm to place red block in the center; stack green block on it with the left arm.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Move red block and green block to the center; stack green block on top of red block.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Grab red block, set it in the center, then stack green block over it.",
+        "unseen": "Use the right arm to move red block to the center, then set the right arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Move red block to the center using the left arm, then stack green block on red block using the right arm.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Use the left arm to move red block and the right arm to position green block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Pick up red block with the left arm and green block with the right arm, move both to the table's center and stack green block over red block.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Set red block at the center, then stack green block over red block after placing it alongside.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Use the left arm to move red block and the right arm to position green block.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100029,
+      "instructions": {
+        "seen": "the left arm relocates red block and the right arm moves green block, then stacks green block on red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Put red block in the center, then add green block above it.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Place red block and green block in the center, then stack green block above red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Relocate red block and green block to the table's midpoint, and stack green block on top of red block.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Place red block in the center, then move green block there and stack green block on red block.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100034,
+      "instructions": {
+        "seen": "the right arm relocates red block and the left arm moves green block, then stacks green block on red block.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Grab red block using the left arm, position it at the center, and do the same for green block using the right arm, stacking green block on red block.",
+        "unseen": "Use the left arm to move red block to the center, then set the right arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Use the right arm to center red block, then stack green block with the left arm.",
+        "unseen": "Use the right arm to move red block to the center, then set the left arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Set red block in the center, then position green block on top of it.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Move red block to the center using the left arm, then stack green block on red block using the right arm.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Bring red block to the center, then stack green block over it.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Shift red block and green block to the center, then position green block on red block.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Place red block and green block at the center and then put green block on red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100042,
+      "instructions": {
+        "seen": "the left arm moves red block to the center, the right arm stacks green block onto red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Position red block at the center and stack green block above it.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Move red block and green block to the center, using the right arm and the left arm, and stack green block on top of red block.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Grab red block, set it in the center, then stack green block over it.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Move red block and green block to the center, using the left arm and the right arm, and stack green block on top of red block.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Move red block with the right arm, then stack green block on it using the left arm.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100048,
+      "instructions": {
+        "seen": "the right arm moves red block to the center, the left arm stacks green block onto red block.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100049,
+      "instructions": {
+        "seen": "the right arm takes red block, sets it in the center, the left arm places green block on red block.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Use the right arm to place red block in the center; stack green block on it with the left arm.",
+        "unseen": "Use the right arm to move red block to the center, then set the left arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Move red block and green block to the center, then stack green block above red block.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Place red block in the center, then move green block there and stack green block on red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Set red block in the center, then position green block on top of it.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Place red block and green block at the center and then put green block on red block.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Position red block at the center and stack green block above it.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Move red block with the left arm, then stack green block on it using the right arm.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Bring red block to the center, then stack green block over it.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Place red block and green block together at the center, then stack green block on top.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Use the right arm for red block, place it in the center, then use the left arm to stack green block above red block.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Bring red block to the center, then stack green block over it.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Shift red block and green block to the middle, then stack green block over red block.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Relocate red block to the middle and place green block on it.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Move red block and green block to the center, using the right arm and the right arm, and stack green block on top of red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Position red block at the center and stack green block above it.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Move red block to the middle and put green block on top of it.",
+        "unseen": "Use the left arm to move red block to the center, then set the right arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Place red block in the center, then move green block there and stack green block on red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Pick up red block and green block, set them at the center, then position green block above red block.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Utilize the right arm to grab red block and the left arm to grab green block, move them to the middle, and stack green block above red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Relocate red block and green block to the center, then layer green block over red block.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Place red block and green block in the center, then stack green block above red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Use the right arm to place red block in the center; stack green block on it with the left arm.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Position red block at the center and stack green block above it.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Grab red block, set it in the center, then stack green block over it.",
+        "unseen": "Take red block and green block, move them to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Set red block and green block at the table's center, then stack green block on red block.",
+        "unseen": "Use the right arm to move red block to the center, then set the left arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100075,
+      "instructions": {
+        "seen": "the right arm grabs red block, places it in the center, the left arm stacks green block on red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Set red block at the center, then stack green block over red block after placing it alongside.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use the right arm for red block, place it in the center, then use the left arm to stack green block above red block.",
+        "unseen": "Use the right arm to move red block to the center, then set the left arm and stack green block on red block."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Place red block and green block at the center and then put green block on red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Position red block at the center and stack green block above it.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Set red block at the center, then stack green block over red block after placing it alongside.",
+        "unseen": "Grab red block, place it at the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Move red block and green block to the center, using the right arm and the right arm, and stack green block on top of red block.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Place red block and green block in the center, then stack green block above red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Use the left arm for red block, place it in the center, then use the right arm to stack green block above red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Place red block and green block in the center, then stack green block above red block.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100085,
+      "instructions": {
+        "seen": "the right arm takes red block, sets it in the center, the left arm places green block on red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Shift red block and green block to the center and stack green block on red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Use the left arm to move red block and the right arm to move green block to the center, then place green block onto red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Shift red block and green block to the center, then position green block on red block.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Place red block and green block at the center and then put green block on red block.",
+        "unseen": "Move red block to the center, then put green block on top."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Grab red block, set it in the center, then stack green block over it.",
+        "unseen": "Move red block and green block to the table's center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Move red block with the right arm, then stack green block on it using the right arm.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Use the right arm to move red block and the left arm to stack green block.",
+        "unseen": "Grab red block, place it at the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Place red block and green block in the center, then stack green block above red block.",
+        "unseen": "Bring red block and green block to the center, then position green block above red block."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100094,
+      "instructions": {
+        "seen": "the right arm takes red block, sets it in the center, the left arm places green block on red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Center red block using the left arm, then stack green block with the right arm on top.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Put red block in the center, then add green block above it.",
+        "unseen": "Place red block in the center, then stack green block on it."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Use the right arm to move red block and the left arm to move green block to the center, then place green block onto red block.",
+        "unseen": "Move red block and green block to the center and place green block atop red block."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Set red block and green block at the center, stacking green block atop red block.",
+        "unseen": "Move red block and green block to the center, then stack green block on red block."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100099,
+      "instructions": {
+        "seen": "the left arm takes red block, sets it in the center, the right arm places green block on red block.",
+        "unseen": "Place red block in the middle, then stack green block on it."
+      }
+    }
+  ]
+}

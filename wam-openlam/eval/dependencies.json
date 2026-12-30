@@ -1,0 +1,36 @@
+{
+  "OpenWAM": {
+    "upstream_revision": "1e103e1c61905c230dab6b0f99980370cf2f9e3c",
+    "note": "Policy runtimes contain downstream and evaluation changes. Use the packaged copies."
+  },
+  "VPP2_ROOT": {
+    "revision": "a103a1e1784d3e45014549a82238894d3ed85959"
+  },
+  "LIBERO_ROOT": {
+    "revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+  },
+  "LIBERO_PLUS_PATH": {
+    "revision": "4976dc30028e805ff8094b55501d532c48fec182"
+  },
+  "LIBERO_PRO_ROOT": {
+    "revision": "c86fc3b8293185a6f373677018ff3e37f8391602"
+  },
+  "LIBERO_OOD_ROOT": {
+    "revision": "587a6cbf64f16c7b87fa5805dc0ed934192239a4"
+  },
+  "VLABENCH_REPO": {
+    "repository": "https://github.com/OpenMOSS/VLABench",
+    "commit": "cf588fe60c0c7282174fe979f5913170cfe69017"
+  },
+  "ROBOTWIN_PATH": {
+    "revision": "0aeea2d669c0f8516f4d5785f0aa33ba812c14b4"
+  },
+  "DEXJOCOX_ROOT": {
+    "required_files": [
+      "RELEASE_MANIFEST.json",
+      "evaluation/execution_contract.py",
+      "evaluation/runtime.py",
+      "evaluation/serve80.py"
+    ]
+  }
+}

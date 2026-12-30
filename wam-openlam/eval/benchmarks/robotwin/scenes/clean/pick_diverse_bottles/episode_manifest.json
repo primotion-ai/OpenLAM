@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "pick_diverse_bottles",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Catch both the plastic bottle and the red bottle with narrow neck quickly.",
+        "unseen": "Grab the liquid container dark brown plastic and grab the bottle with yellow Chinese characters at once."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Pick up the drink bottle with rounded yellow lid, then pick up the bottle with white cap.",
+        "unseen": "Grab the plastic bottle with blue label and the hand-sized yellow plastic bottle at the same time."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Lift the bottle with a smooth plastic body and the curved bottle with white top with separate arms.",
+        "unseen": "Lift the yellow rectangular bottle using one arm and lift the cylindrical bottle with curved sides using the other."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Catch the rectangular-shaped bottle with round cap in one arm and the long thin bottle in the other arm.",
+        "unseen": "Use each arm to lift a bottle: the liquid container dark brown plastic, then the brown bottle."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Assign one arm to each of the green bottle with indented base and the curved orange soda bottle.",
+        "unseen": "Pick up the green plastic bottle with ridged bottom and take the bottle with ridged orange grip together."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Grab the long thin bottle, pick up the medium plastic bottle.",
+        "unseen": "Use each arm to lift a bottle: the bottle with red screw cap, then the lightweight plastic brown bottle."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Catch the smooth green and yellow bottle with one arm, the plastic bottle with colorful label with another arm.",
+        "unseen": "Grab the bottle with green base and black prints with one arm, grab the plastic bottle with blue label with the other."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Pick up both the dark brown bottle with a squared body and the black plastic bottle with Pepsi logo together.",
+        "unseen": "Grab the bottle with green label and white lid with one arm, grab the plastic bottle with blue label with the other."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Pick up both the yellow bottle and the orange and white bottle with cap together.",
+        "unseen": "Pick up the yellow rectangular bottle and the curvy orange bottle with white section together."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Lift the bottle with white cap and the black cylindrical bottle with ridges with separate arms.",
+        "unseen": "Pick up both the yellow rectangular bottle and the hand-sized bottle with ridged bottom together."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Hold the plastic bottle with one arm, hold the bottle with red cap with the other.",
+        "unseen": "Pick up the medium-sized drink bottle and take the bottle with yellow Chinese characters together."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Grab the hand-sized soda bottle with one arm, the blue bottle with the other.",
+        "unseen": "Use each arm to lift a bottle: the brown bottle, then the blue-capped plastic bottle."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Use both arms to pick up the smooth plastic bottle with white cap and the smooth black bottle with ridges.",
+        "unseen": "Pick up the liquid container dark brown plastic with one arm, grab the bottle with ridges near base with the other."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Collect the cylindrical orange plastic bottle, then pick up the bottle with orange cap.",
+        "unseen": "Grab the white capped orange plastic bottle and grab the curvy orange bottle with white section at once."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Secure both the medium plastic bottle and the cylindrical orange bottle with smooth surface quickly.",
+        "unseen": "Pick up the lightweight plastic brown bottle and take the medium bottle for liquids together."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Grab the bottle for liquid using one arm and the bottle with flat sides and logo using the other.",
+        "unseen": "Grab the yellow bottle with white cap and the medium-sized plastic bottle with capped top at the same time."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100045,
+      "instructions": {
+        "seen": "One arm grabs the milk-bottle shape design; the other arm grabs the plastic bottle.",
+        "unseen": "Use each arm to grab the light gray bottle and the green bottle with white label."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Hold onto the brown bottle with white printed label, then pick up the small bottle with bright yellow lid.",
+        "unseen": "Pick up the bottle with coffee-colored body with one arm, grab the medium plastic bottle with the other."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Secure the handheld bottle, then secure the liquid container with orange body.",
+        "unseen": "Grab the blue-capped plastic bottle with one arm, grab the medium plastic bottle with the other."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Hold the dark brown bottle with a squared body in one arm, the white-capped brown cylindrical bottle in the other.",
+        "unseen": "Pick up the liquid container dark brown plastic and take the brown cylindrical bottle with label together."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Lift the smooth bottle with rounded edges and the handheld bottle with separate arms.",
+        "unseen": "Grab the hand-sized yellow plastic bottle with one arm, grab the bottle with ridged neck with the other."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Use one arm for the green bottle, the other for the plastic bottle for liquids.",
+        "unseen": "Pick up the medium-sized drink bottle with one arm, grab the brown bottle with the other."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Catch the yellow bottle with a green design with one arm, the plastic bottle with another arm.",
+        "unseen": "Pick up the yellow rectangular bottle with one arm, grab the bottle with curved neck design with the other."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Secure the bottle with ridges on bottom, then secure the plastic bottle.",
+        "unseen": "Use each arm to lift a bottle: the plastic soda bottle, then the yellow bottle for liquid storage."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Lift the handheld bottle and also take hold of the yellow-capped bottle for beverages.",
+        "unseen": "Grab the blue-capped plastic bottle and grab the medium bottle for liquids at once."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Each arm should pick up one: the narrow-necked bottle, then the long thin bottle.",
+        "unseen": "Pick up the brown bottle and take the plastic soda bottle together."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Grab the plastic bottle for liquids using one arm and the medium dark brown bottle using the other.",
+        "unseen": "Pick up both the brown bottle and the plastic soda bottle together."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Collect the yellow-capped cylindrical bottle, then pick up the orange drink bottle with label.",
+        "unseen": "Grab the hand-sized bottle with ridged bottom and grab the white capped orange plastic bottle at once."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Catch the bottle with ribbed orange bottom in one arm and the yellow-capped orange plastic bottle in the other arm.",
+        "unseen": "Use each arm to lift a bottle: the bottle with curved body, then the medium bottle for liquids."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Use both arms to pick up the bottle with green label and the medium orange bottle.",
+        "unseen": "Pick up the yellow bottle for liquid storage and take the bottle with yellow sticker label together."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Pick up the hand-sized bottle with grooves, then pick up the rounded bottle with printed details.",
+        "unseen": "Grab the bottle with Starbucks logo on label and the brown cylindrical bottle with label at the same time."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100080,
+      "instructions": {
+        "seen": "One arm grabs the plastic bottle with bright red color; the other arm grabs the bottle with white cap.",
+        "unseen": "Pick up the bottle with white and yellow label and the bottle with rounded edges together."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Take hold of the bottle with ridges near base and the red bottle with narrow neck.",
+        "unseen": "Use each arm to lift a bottle: the green plastic bottle with ridged bottom, then the bottle with yellow Chinese characters."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Hold both the bottle with white printed label and the bottle with green cap.",
+        "unseen": "Grab the green plastic bottle with ridged bottom and grab the plastic Starbucks bottle at once."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Each arm should pick up one: the orange bottle, then the bottle with blue and yellow print.",
+        "unseen": "Grab the curvy orange bottle with white section and the hand-sized bottle with ridged bottom at the same time."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Grab the red bottle with white bottom text, pick up the bottle with green cap.",
+        "unseen": "Grab the bottle with white and yellow label and grab the bottle with green label and white lid at once."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100087,
+      "instructions": {
+        "seen": "With two arms, catch both the red bottle with screw cap and the round-bottom bottle with white cap.",
+        "unseen": "Grab the shiny red bottle and grab the bottle with ridged orange grip at once."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Collect the bottle with white neck and red top, then pick up the yellow-capped cylindrical bottle.",
+        "unseen": "Use each arm to grab the plastic soda bottle and the plastic bottle with blue label."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Lift both the cylindrical bottle with white label and the cylindrical bottle simultaneously.",
+        "unseen": "Grab the bottle with Starbucks logo on label and the blue-capped plastic bottle at the same time."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Collect the smooth green and yellow bottle, then pick up the red bottle with screw cap.",
+        "unseen": "Pick up the yellow-capped bottle with smooth surface and take the bottle with white and yellow label together."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Grab the medium bottle with green body using an arm and the grooved orange drink bottle with the other arm.",
+        "unseen": "Grab the bottle with green base and black prints and the white capped orange plastic bottle at the same time."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Hold the yellow container with rounded edges in one arm, catch the smooth green plastic bottle with the other arm.",
+        "unseen": "Pick up the yellow bottle for liquid storage and the green bottle with white label together."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Lift both bottles, the smooth plastic bottle with one arm, the dark drink bottle with logo with the other.",
+        "unseen": "Grab the bottle with curved neck design and the plastic soda bottle at the same time."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Catch the dark drink bottle with logo in one arm and the brown bottle with red label in the other arm.",
+        "unseen": "Pick up the brown bottle and the bottle with red screw cap together."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Catch the yellow label bottle in one arm and the small curved plastic bottle in the other arm.",
+        "unseen": "Use each arm to grab the curvy orange bottle with white section and the glossy brown bottle."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Pick both the brown bottle with rounded rectangular shape and the red bottle with curved grooves one after another.",
+        "unseen": "Grab the bottle with green label and white lid and the bottle with white and yellow label at the same time."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Pick up both the cylindrical orange plastic bottle and the medium-size plastic bottle together.",
+        "unseen": "Use each arm to grab the bottle with ridged orange grip and the bottle with yellow Chinese characters."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100124,
+      "instructions": {
+        "seen": "One arm grabs the orange bottle; the other arm grabs the red-capped bottle.",
+        "unseen": "Use each arm to lift a bottle: the bottle with curved body, then the plastic soda bottle."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Each arm should pick up one: the beverage bottle with black body, then the bottle for liquids.",
+        "unseen": "Grab the bottle with ridges near base and the bottle with rounded edges at the same time."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Secure the plastic bottle and the orange bottle in succession.",
+        "unseen": "Pick up the green plastic bottle with ridged bottom with one arm, grab the curvy orange bottle with white section with the other."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Use one arm for the rounded bottle with printed details, another for the smooth orange bottle.",
+        "unseen": "Use each arm to grab the lightweight plastic brown bottle and the bottle with ridged orange grip."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Take hold of the orange drink bottle with label and the plastic drink bottle.",
+        "unseen": "Lift the white capped orange plastic bottle using one arm and lift the plastic soda bottle using the other."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Use one arm for the plastic bottle, another for the bottle with white cap.",
+        "unseen": "Grab the label-covered orange bottle and the brown cylindrical bottle with label at the same time."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100148,
+      "instructions": {
+        "seen": "Secure the bottle with white cap and the handheld plastic bottle in succession.",
+        "unseen": "Grab the bottle with printed label and grab the bottle with yellow Chinese characters at once."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100149,
+      "instructions": {
+        "seen": "Grab the bottle with brown and white patterns with one arm, the smooth plastic bottle with the other.",
+        "unseen": "Grab the glossy brown bottle with one arm, grab the bottle with ridged neck with the other."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100153,
+      "instructions": {
+        "seen": "Pick both the gray bottle with slight shine and the plastic bottle one after another.",
+        "unseen": "Grab the light gray bottle and the bottle with yellow sticker label at the same time."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100160,
+      "instructions": {
+        "seen": "Each arm should pick up one: the smooth plastic bottle with white cap, then the orange drink bottle with label.",
+        "unseen": "Use each arm to lift a bottle: the liquid container dark brown plastic, then the white capped orange plastic bottle."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100166,
+      "instructions": {
+        "seen": "Pick up both the brown bottle with red label and the cylindrical orange bottle with smooth surface.",
+        "unseen": "Pick up both the bottle with red screw cap and the medium plastic bottle together."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100169,
+      "instructions": {
+        "seen": "Grab the yellow capped drink bottle with one arm, the red bottle with screw cap with the other.",
+        "unseen": "Lift the hand-sized bottle with ridged bottom using one arm and lift the bottle with white and yellow label using the other."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100173,
+      "instructions": {
+        "seen": "Grab the bottle for holding drinks with one arm, the medium-sized green bottle with the other.",
+        "unseen": "Grab the white capped orange plastic bottle and grab the green bottle at once."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100174,
+      "instructions": {
+        "seen": "Hold the smooth bottle with red lid in one arm, the rounded bottle with printed details in the other.",
+        "unseen": "Grab the plastic soda bottle with one arm, grab the brown bottle with the other."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100176,
+      "instructions": {
+        "seen": "Secure the plastic drink bottle, then secure the light and medium-sized bottle.",
+        "unseen": "Pick up both the brown bottle and the bottle with ridged orange grip together."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100177,
+      "instructions": {
+        "seen": "Grab and hold the smooth green and yellow bottle, then grab the smooth brown bottle with green label.",
+        "unseen": "Pick up both the medium-sized drink bottle and the liquid container dark brown plastic together."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100179,
+      "instructions": {
+        "seen": "Grab the rounded bottom orange plastic bottle using one arm and the black cylindrical bottle with ridges using the other.",
+        "unseen": "Pick up the plastic orange bottle with rounded base and the hand-sized bottle with ridged bottom together."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100180,
+      "instructions": {
+        "seen": "With two arms, catch both the plastic bottle and the cylindrical orange and white bottle.",
+        "unseen": "Grab the shiny red bottle with one arm, grab the bottle with yellow sticker label with the other."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100184,
+      "instructions": {
+        "seen": "With both arms, pick up the ridged orange bottle with grooves, then the red bottle with screw cap.",
+        "unseen": "Use each arm to grab the bottle with ridged orange grip and the bottle with white and yellow label."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100187,
+      "instructions": {
+        "seen": "Pick up the plastic bottle, then pick up the smooth brown and white patterned bottle.",
+        "unseen": "Lift the glossy brown bottle using one arm and lift the glossy brown bottle using the other."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100188,
+      "instructions": {
+        "seen": "Grab the plastic bottle with one arm, the cylindrical bottle with the other.",
+        "unseen": "Pick up both the medium-sized drink bottle and the bottle with curved neck design together."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100191,
+      "instructions": {
+        "seen": "Use both arms to pick up the bottle with rounded neck and the orange cylindrical bottle.",
+        "unseen": "Use each arm to grab the green bottle and the orange bottle with smooth texture."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100196,
+      "instructions": {
+        "seen": "Grab the cylindrical orange and white bottle with one arm, the bottle with ridges on bottom with the other.",
+        "unseen": "Pick up the bottle with yellow sticker label with one arm, grab the bottle with red screw cap with the other."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100200,
+      "instructions": {
+        "seen": "Pick up both the medium orange bottle and the cylindrical bottle with narrow neck.",
+        "unseen": "Use each arm to lift a bottle: the curvy orange bottle with white section, then the lightweight plastic brown bottle."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100205,
+      "instructions": {
+        "seen": "Use both arms to pick up the medium-sized bottle and the brown bottle with red label.",
+        "unseen": "Pick up the smooth bottle with blue text and the brown bottle together."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100206,
+      "instructions": {
+        "seen": "Pick up the orange drink bottle with label and then pick up the red bottle with white bottom text.",
+        "unseen": "Pick up the bottle with ridged orange grip with one arm, grab the shiny red bottle with the other."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100207,
+      "instructions": {
+        "seen": "Hold onto the ridged orange bottle with grooves, then pick up the long thin bottle.",
+        "unseen": "Use each arm to lift a bottle: the white capped orange plastic bottle, then the brown bottle."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100209,
+      "instructions": {
+        "seen": "Grasp the medium-sized plastic bottle first, then take the medium plastic bottle.",
+        "unseen": "Use each arm to grab the light gray bottle and the lightweight plastic brown bottle."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100210,
+      "instructions": {
+        "seen": "Use one arm for the medium-sized brown plastic bottle, another for the yellow-capped orange plastic bottle.",
+        "unseen": "Pick up both the bottle with green label and white lid and the medium plastic bottle together."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100211,
+      "instructions": {
+        "seen": "Lift the medium green bottle, continue and pick up the yellow bottle with cylindrical cap.",
+        "unseen": "Use each arm to grab the green bottle with white label and the bottle with printed label."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100216,
+      "instructions": {
+        "seen": "Use one arm for the medium plastic bottle and the other for the orange bottle.",
+        "unseen": "Grab the brown bottle and the plastic orange bottle with rounded base at the same time."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100217,
+      "instructions": {
+        "seen": "Pick up both the bottle with flat sides and logo and the bottle with blue cap together.",
+        "unseen": "Pick up both the medium-sized plastic bottle with capped top and the bottle with curved neck design together."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100219,
+      "instructions": {
+        "seen": "Take hold of the smooth yellow plastic bottle and the smooth bottle with rounded edges.",
+        "unseen": "Use each arm to lift a bottle: the bottle with printed label, then the hand-sized yellow plastic bottle."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100225,
+      "instructions": {
+        "seen": "Pick up both the drinking bottle with yellow label and the yellow text bottle together.",
+        "unseen": "Pick up the bottle with yellow sticker label with one arm, grab the bottle with white and yellow label with the other."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100226,
+      "instructions": {
+        "seen": "Grab and hold the medium green bottle, then grab the medium-size plastic bottle.",
+        "unseen": "Grab the green plastic bottle with ridged bottom and grab the shiny red bottle at once."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100228,
+      "instructions": {
+        "seen": "Hold the medium plastic bottle in one arm, the bottle for holding drinks in the other.",
+        "unseen": "Use each arm to grab the lightweight plastic brown bottle and the white capped orange plastic bottle."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100233,
+      "instructions": {
+        "seen": "Collect the liquid container with orange body, then pick up the bottle for liquids.",
+        "unseen": "Grab the medium bottle for liquids and the blue-capped plastic bottle at the same time."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100239,
+      "instructions": {
+        "seen": "Each arm should pick up one: the liquid container with orange body, then the grooved orange drink bottle.",
+        "unseen": "Use each arm to lift a bottle: the medium bottle for liquids, then the bottle with white cap."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100240,
+      "instructions": {
+        "seen": "Lift the plastic bottle with printed label and also take hold of the handheld green bottle.",
+        "unseen": "Use each arm to grab the lightweight plastic brown bottle and the green bottle."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100242,
+      "instructions": {
+        "seen": "Grab the smooth red cylindrical bottle using an arm and the smooth plastic bottle with the other arm.",
+        "unseen": "Pick up the shiny red bottle and take the smooth bottle with blue text together."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100244,
+      "instructions": {
+        "seen": "Collect the medium cylinder-shaped bottle, then pick up the cylindrical orange bottle with smooth surface.",
+        "unseen": "Grab the light gray bottle and the medium bottle for liquids at the same time."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100245,
+      "instructions": {
+        "seen": "Grab the bottle with a smooth plastic body with one arm, the yellow-capped cylindrical bottle with the other.",
+        "unseen": "Use each arm to lift a bottle: the yellow rectangular bottle, then the bottle with ridges near base."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100248,
+      "instructions": {
+        "seen": "Pick up both the red bottle with screw cap and the medium black bottle with printed label.",
+        "unseen": "Use each arm to grab the bottle with white and yellow label and the plastic bottle with blue label."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100254,
+      "instructions": {
+        "seen": "Hold the rounded bottle with printed details in one arm, catch the bottle with brown body and white top with the other arm.",
+        "unseen": "Grab the brown cylindrical bottle with label and the lightweight plastic brown bottle at the same time."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100256,
+      "instructions": {
+        "seen": "Catch the orange bottle, then take hold of the medium-size plastic bottle.",
+        "unseen": "Grab the bottle with white cap and grab the bottle with yellow Chinese characters at once."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100258,
+      "instructions": {
+        "seen": "Pick up the yellow-capped bottle for beverages, then pick up the cylindrical bottle with narrow neck.",
+        "unseen": "Grab the medium plastic bottle and the brown cylindrical bottle with label at the same time."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100259,
+      "instructions": {
+        "seen": "Use both arms to pick up the white-capped brown cylindrical bottle and the light gray colored container bottle.",
+        "unseen": "Lift the lightweight plastic brown bottle using one arm and lift the gray bottle for holding drinks using the other."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100260,
+      "instructions": {
+        "seen": "Catch the blue bottle, then take hold of the rectangular brown body with white top.",
+        "unseen": "Grab the bottle with curved neck design and the liquid container dark brown plastic at the same time."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100270,
+      "instructions": {
+        "seen": "Catch the red-capped bottle, then catch the bottle for holding drinks.",
+        "unseen": "Grab the bottle with red screw cap and grab the white capped orange plastic bottle at once."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100271,
+      "instructions": {
+        "seen": "Grab the Coca-Cola bottle using an arm and the cylindrical bottle with the other arm.",
+        "unseen": "Grab the plastic soda bottle with one arm, grab the bottle with ridged neck with the other."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100274,
+      "instructions": {
+        "seen": "With two arms, catch both the bottle with white cap and the white bottle with blue accents.",
+        "unseen": "Pick up the brown bottle with one arm, grab the blue-capped plastic bottle with the other."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100275,
+      "instructions": {
+        "seen": "Grab the medium-sized bottle, pick up the rectangular bottle.",
+        "unseen": "Use each arm to grab the curvy yellow plastic bottle and the bottle with rounded edges."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100276,
+      "instructions": {
+        "seen": "Use both arms to lift the yellow bottle and the medium bottle with smooth texture.",
+        "unseen": "Grab the yellow rectangular bottle and grab the brown cylindrical bottle with label at once."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""OpenWAM objectives integration."""

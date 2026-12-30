@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_dual_shoes",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Grab two the rubber sole shoe, tips left, place them carefully in the orange Nike shoe-box with logo.",
+        "unseen": "Use both arms to move two the shoe with adjustable laces to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Place two the shoe for walking with rubber grip inside the shoe-box with Nike printed logo, make tips face left.",
+        "unseen": "Use both arms to move two the casual brown shoe to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Lay down two the canvas shoe with grooved sole in the smooth bright orange box, tips oriented left.",
+        "unseen": "Put a pair of the white shoe with tongue logo in the the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Move a pair of the classic sneaker design shoe into the orange shoe-box, left tips first.",
+        "unseen": "Use both arms to move two the walking shoe with grip sole to the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Pick up two the shoe for everyday wear, tips left, and set them in the rectangular orange shoe-box.",
+        "unseen": "Pick up two the brown footwear with smooth texture, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Use hands to grab two the footwear with padded heel, tips left, drop into the bright orange shoe-box.",
+        "unseen": "Pick up two the beige-soled walking sneaker, tips left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Pick up two the shoe made of rubber and leather, tips left, and set them in the rectangular shoe-box with orange lid.",
+        "unseen": "Grab a pair of the black shoe with curved white sole, place left tips in the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Arrange the two the rounded shoe with visible straps, tips left, inside the orange cardboard shoe-box.",
+        "unseen": "Place two the brown shoe with green red stripes into the orange box for keeping shoes, tips left."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Lift two the light brown shoe, position them in the smooth bright orange box, tips to the left.",
+        "unseen": "Pick up two the brown shoe with green red stripes, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Put two the white bottom sports shoe, tips to the left, into the shoe-box with Nike printed logo.",
+        "unseen": "Pick up two the synthetic shoe upper, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Position two the white shoe into the medium-sized box with Nike swoosh, shoe tips leftward.",
+        "unseen": "Place two the shoe with rubber bottom into the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Set two the shoe with flat rubber sole in the shoe-box with Nike printed logo with tips left.",
+        "unseen": "Use both arms to move two the red shoe to the medium cardboard shoe-box, tips pointing left."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Grab a pair of the white shoe, tips left, put them into the orange Nike shoe-box with logo.",
+        "unseen": "Lift two the shoe with ribbed sole, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Lay down two the rubber sole shoe in the smooth orange box for shoes, tips oriented left.",
+        "unseen": "Put a pair of the white shoe in the the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Grasp two the medium-sized green walking shoe, tips aligned left, and place them in the orange shoe-box.",
+        "unseen": "Pick up two the running shoe with laces, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Drop a pair of the white and green shoe into the orange shoe-box, tips align left.",
+        "unseen": "Grab two the running shoe with laces, point tips left, place in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Grab both the medium red shoe and put them into the rectangular shoe-box with orange lid, tips left.",
+        "unseen": "Pick up two the red shoe, tips left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Grab both the shoe with thick ribbed sole, ensure tips left, place in the orange shoe-box.",
+        "unseen": "Pick up two the green shoe, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Set two the shoe for walking into the the shoe-box with Nike printed logo, align tips to the left.",
+        "unseen": "Grab a pair of the white shoe, place left tips in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Lift two the lace-up red sports shoe, ensure left tips, drop in the rectangular shoe-box with orange lid.",
+        "unseen": "Grab two the synthetic shoe upper, point tips left, place in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Take two the brown sole shoe, ensure tips left, place in the shoe-box with Nike printed logo.",
+        "unseen": "Pick up two the shoe with black stripes, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Grab a pair of the shoe with thick rubber sole, tips left, put them into the Nike-branded orange shoe-box.",
+        "unseen": "Grab two the brown footwear with smooth texture and set them in the orange box for keeping shoes, tips left."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Grab a pair of the medium-sized brown shoe, tips left, put them into the Nike-branded orange shoe-box.",
+        "unseen": "Pick up two the brown shoe with green red stripes, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Make sure tips point left, then place the smooth leather shoe in the medium orange box with smooth surface.",
+        "unseen": "Lift two the brown shoe with sturdy sole, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Slide both the green lace-up sneaker into the smooth orange box for shoes with tips pointing left.",
+        "unseen": "Put a pair of the green shoe in the the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Pick up two the brown shoe with strap loops together and place in the medium-sized box with Nike swoosh, tips left.",
+        "unseen": "Pick up two the shoe model with ribbed sole, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grasp two the grooved sole red shoe, tips aligned left, and place them in the rectangular shoe-box with orange lid.",
+        "unseen": "Put a pair of the red sneaker medium sized in the the medium cardboard shoe-box, tips pointing left."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Put two the medium white shoe in the orange cardboard shoe-box with tips facing left.",
+        "unseen": "Grab two the rounded white shoe and set them in the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Hold two the rubber-soled black-striped shoe, tips left, and place in the orange cardboard shoe-box.",
+        "unseen": "Use both arms to move two the black-striped white shoe to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100044,
+      "instructions": {
+        "seen": "With both arms, move two the shoe with flat rubber sole into the medium orange box with smooth surface, tips facing left.",
+        "unseen": "Grab two the walking shoe with grip sole and set them in the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Hold two the synthetic leather white shoe, tips left, and place in the medium orange box with smooth surface.",
+        "unseen": "Pick up two the shoe with ribbed sole, tips left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Retrieve two the white shoe with black accents, orienting tips left, and place in the orange cardboard shoe-box.",
+        "unseen": "Use both arms to move two the white leather shoe with gum sole to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Pick up two the medium red shoe together and place in the orange Nike shoe-box with logo, tips left.",
+        "unseen": "Pick up two the red sneaker medium sized, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Pick up two the footwear with red top white sole, tips left, drop them into the bright orange shoe-box.",
+        "unseen": "Use both arms to move two the synthetic shoe upper to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Put two the rubber sole shoe in the orange cardboard shoe-box with tips facing left.",
+        "unseen": "Grab two the white shoe, point tips left, place in the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Set two the shoe with curved sole in the bright orange shoe-box with tips left.",
+        "unseen": "Pick up two the white shoe, tips left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Grab both the wearable foot protector shoe and put them into the orange shoe-box, tips left.",
+        "unseen": "Put a pair of the black shoe with curved white sole in the the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Transfer two the white shoe with flat sole, tips left-aligned, into the orange cardboard shoe-box.",
+        "unseen": "Put a pair of the walking shoe with grip sole in the the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Use hands to grab two the medium-sized casual shoe, tips left, drop into the Nike-branded orange shoe-box.",
+        "unseen": "Grab a pair of the shoe with rubber bottom, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Place two the comfortable shoe for walking into the orange Nike shoe-box with logo, ensure shoe tips face left.",
+        "unseen": "Grab two the shoe with padded collar and tongue, point tips left, place in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Put two the white bottom sports shoe in the Nike-branded orange shoe-box with tips facing left.",
+        "unseen": "Lift two the red shoe, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Grab both the sleek white walking shoe, ensure tips left, place in the smooth bright orange box.",
+        "unseen": "Grab two the smooth white shoe with laces, point tips left, place in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Grasp two the rubber-soled black-striped shoe, tips aligned left, and place them in the smooth bright orange box.",
+        "unseen": "Use both arms to move two the shoe with ribbed sole to the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Slide both the single red shoe into the rectangular orange shoe-box with tips pointing left.",
+        "unseen": "Grab two the synthetic shoe upper and set them in the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Place two the white and black combination shoe inside the smooth orange box for shoes, make tips face left.",
+        "unseen": "Pick up two the black-accented white shoe, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Grab two the shoe with lace holes, tips left, place them carefully in the shoe-box with Nike printed logo.",
+        "unseen": "Lift two the rounded white shoe, tips pointing left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Place two the rounded shoe with visible straps in the Nike-branded orange shoe-box, tip left when set.",
+        "unseen": "Grab two the smooth plastic shoe, point tips left, place in the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Transfer two the medium-sized walking shoe, tips left-aligned, into the orange Nike shoe-box with logo.",
+        "unseen": "Put a pair of the brown footwear with smooth texture in the the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Put two the medium red shoe in the rectangular shoe-box with orange lid with tips facing left.",
+        "unseen": "Place two the red sneaker medium sized into the orange box for keeping shoes, tips left."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Lift two the light brown shoe with white sole, ensure left tips, drop in the smooth bright orange box.",
+        "unseen": "Grab two the brown shoe with green red stripes, point tips left, place in the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Grab and place two the medium shoe with synthetic material in the medium-sized box with Nike swoosh, tips left.",
+        "unseen": "Pick up two the shoe with ribbed sole, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Use hands to grab two the light brown shoe, tips left, drop into the Nike-branded orange shoe-box.",
+        "unseen": "Grab a pair of the brown shoe with green red stripes, place left tips in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Lift two the shoe with synthetic fabric body, ensure left tips, drop in the smooth bright orange box.",
+        "unseen": "Grab a pair of the running shoe with laces, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Pick two the medium-sized adult shoe, ensure tips facing left, and position in the medium orange box with smooth surface.",
+        "unseen": "Lift two the shoe with adjustable laces, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Grab and place two the white-laced green running shoe in the rectangular shoe-box with orange lid, tips left.",
+        "unseen": "Grab two the green shoe and set them in the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Ensure two the medium-sized rounded white shoe are in the smooth orange box for shoes, tips facing left.",
+        "unseen": "Grab two the medium adult shoe and set them in the orange box for keeping shoes, tips left."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Collect two the shoe with flat rubber sole, tips facing left, and put in the orange cardboard shoe-box.",
+        "unseen": "Pick up two the walking shoe with grip sole, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Pick up two the shoe with flat rubber sole, tips left, and set them in the bright orange shoe-box.",
+        "unseen": "Pick up two the synthetic shoe upper, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Set two the white shoe in the the bright orange shoe-box, tips pointing left.",
+        "unseen": "Grab two the shoe with black stripes, point tips left, place in the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Move a pair of the medium red shoe into the bright orange shoe-box, left tips first.",
+        "unseen": "Pick up two the red sneaker medium sized, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Grab both the medium red shoe and put them into the bright orange shoe-box, tips left.",
+        "unseen": "Pick up two the red shoe, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Place two the plastic brown shoe tips leftward into the the medium orange box with smooth surface.",
+        "unseen": "Lift two the smooth plastic shoe, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Ensure two the shoe with curved sole are in the smooth orange box for shoes, tips facing left.",
+        "unseen": "Grab a pair of the rounded white shoe, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Use both arms to set two the rubber-soled green sneaker in the smooth orange box for shoes, tips left.",
+        "unseen": "Grab two the running shoe with laces and set them in the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Lay down two the shoe with patterned bottom in the smooth bright orange box, tips oriented left.",
+        "unseen": "Use both arms to move two the medium adult shoe to the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Arrange the two the canvas shoe with grooved sole, tips left, inside the orange Nike shoe-box with logo.",
+        "unseen": "Grab a pair of the walking shoe with grip sole, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Set two the dual-tone shoe with sleek design in the shoe-box with Nike printed logo with tips left.",
+        "unseen": "Lift two the shoe with padded collar and tongue, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Put two the black shoe with white accents, tips to the left, into the medium-sized box with Nike swoosh.",
+        "unseen": "Pick up two the shoe with padded collar and tongue, tips left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Arrange the two the shoe with beige sole, tips left, inside the medium-sized box with Nike swoosh.",
+        "unseen": "Grab a pair of the running shoe with laces, place left tips in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Lift two the medium-sized walking shoe, position them in the medium-sized box with Nike swoosh, tips to the left.",
+        "unseen": "Lift two the casual brown shoe, tips pointing left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Put two the shoe with textured bottom, tips to the left, into the shoe-box with Nike printed logo.",
+        "unseen": "Lift two the brown shoe with green red stripes, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Grasp two the sports shoe white and black, tips aligned left, and place them in the medium orange box with smooth surface.",
+        "unseen": "Grab a pair of the shoe with ribbed sole, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Arrange the two the shoe with curved sole, tips left, inside the orange shoe-box.",
+        "unseen": "Pick up two the shoe with padded collar and tongue, tips left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Grab two the rounded front shoe, tip left, place them in the bright orange shoe-box.",
+        "unseen": "Grab two the white shoe with tongue logo and set them in the rectangular Nike box for shoes, tips left."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Handle two the white shoe, tips directed left, and drop them into the orange Nike shoe-box with logo.",
+        "unseen": "Grab two the shoe with ribbed sole, point tips left, place in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Set two the medium-sized adult shoe in the the orange Nike shoe-box with logo, tips pointing left.",
+        "unseen": "Put a pair of the walking shoe with grip sole in the the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Move two the shoe with textured bottom, tip ends left, and set them in the rectangular shoe-box with orange lid.",
+        "unseen": "Grab a pair of the shoe model with ribbed sole, place left tips in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Place two the dark shoe with grooves on sole tips leftward into the the Nike-branded orange shoe-box.",
+        "unseen": "Lift two the brown shoe with sturdy sole, tips pointing left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Handle two the shoe with curved sole, tips directed left, and drop them into the rectangular orange shoe-box.",
+        "unseen": "Lift two the medium adult shoe, tips pointing left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Transfer two the rounded-top white shoe, tips left-aligned, into the smooth orange box for shoes.",
+        "unseen": "Put a pair of the shoe with ribbed sole in the the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Move two the rounded-top white shoe, tip ends left, and set them in the orange Nike shoe-box with logo.",
+        "unseen": "Lift two the shoe with ribbed sole, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Put two the wearable foot protector shoe in the smooth orange box for shoes with tips facing left.",
+        "unseen": "Use both arms to move two the black shoe with white midsole to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Use both arms to place two the average adult-sized shoe into the rectangular shoe-box with orange lid, tips left.",
+        "unseen": "Lift two the black shoe with curved white sole, tips pointing left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Position two the shoe with flat rubber sole into the bright orange shoe-box, shoe tips leftward.",
+        "unseen": "Put a pair of the red sneaker medium sized in the the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Transfer two the synthetic leather white shoe, tips left-aligned, into the orange cardboard shoe-box.",
+        "unseen": "Pick up two the black-striped white shoe, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100138,
+      "instructions": {
+        "seen": "With both arms, move two the rounded front shoe into the rectangular shoe-box with orange lid, tips facing left.",
+        "unseen": "Pick up two the brown footwear with smooth texture, tips left, into the medium cardboard shoe-box."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Stick both the dark brown leather shoe in the orange cardboard shoe-box, shoe tips pointing left.",
+        "unseen": "Lift two the brown footwear with smooth texture, tips pointing left, into the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Hold two the shoe with black back detail, drop them in the smooth bright orange box, tips pointing left.",
+        "unseen": "Grab a pair of the black-accented white shoe, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Pick up two the synthetic leather shoe, tips left, drop them into the orange cardboard shoe-box.",
+        "unseen": "Grab two the rounded white shoe, point tips left, place in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Pick up two the white and green shoe together and place in the smooth bright orange box, tips left.",
+        "unseen": "Pick up two the running shoe with laces, tips left, into the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Move two the lace-up canvas shoe into the rectangular orange shoe-box, ensure tips point left.",
+        "unseen": "Grab two the walking shoe with grip sole and set them in the medium cardboard shoe-box, tips left."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Retrieve two the medium-sized shoe, orienting tips left, and place in the bright orange shoe-box.",
+        "unseen": "Grab a pair of the black-striped white shoe, place left tips in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100148,
+      "instructions": {
+        "seen": "Set two the white shoe with flat sole into the the rectangular orange shoe-box, align tips to the left.",
+        "unseen": "Use both arms to move two the white shoe with tongue logo to the rectangular Nike box for shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100149,
+      "instructions": {
+        "seen": "Pick up two the rubber-soled black-striped shoe, tips left, and set them in the shoe-box with Nike printed logo.",
+        "unseen": "Put a pair of the shoe with ribbed sole in the the medium cardboard shoe-box, tips pointing left."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100151,
+      "instructions": {
+        "seen": "Put two the wearable foot protector shoe, tips to the left, into the orange cardboard shoe-box.",
+        "unseen": "Grab a pair of the black shoe with white midsole, place left tips in the orange box for keeping shoes."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100152,
+      "instructions": {
+        "seen": "Use arms to lift two the white shoe with black accents, tips left, and set in the smooth bright orange box.",
+        "unseen": "Use both arms to move two the shoe with black stripes to the orange box for keeping shoes, tips pointing left."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100153,
+      "instructions": {
+        "seen": "Pick up two the wearable foot protector shoe, tips left, drop them into the bright orange shoe-box.",
+        "unseen": "Place two the black shoe with white midsole into the orange box for keeping shoes, tips left."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100154,
+      "instructions": {
+        "seen": "Place two the brown shoe in the medium orange box with smooth surface, tip left when set.",
+        "unseen": "Grab two the brown shoe with sturdy sole, point tips left, place in the rectangular Nike box for shoes."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100157,
+      "instructions": {
+        "seen": "Slide both the white shoe with flat sole into the bright orange shoe-box with tips pointing left.",
+        "unseen": "Place two the white shoe with tongue logo into the orange box for keeping shoes, tips left."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100158,
+      "instructions": {
+        "seen": "With both arms, move two the shoe with lace-up front into the bright orange shoe-box, tips facing left.",
+        "unseen": "Grab two the smooth white shoe with laces and set them in the rectangular Nike box for shoes, tips left."
+      }
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "lift_pot",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Lift the medium kitchenpot made of metal up together",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Grab the cylindrical kitchenpot and lift it up",
+        "unseen": "Use both arms to lift the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Lift the gray cylindrical metal kitchenpot carefully using both arms.",
+        "unseen": "Use both arms for the gray kitchenpot with rounded edges"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Hold the kitchenpot with smooth exterior firmly and lift it",
+        "unseen": "Lift the gray kitchenpot with rounded edges using both arms"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Lift the medium kitchenpot made of metal steadily using arms",
+        "unseen": "Use both arms to lift the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Use arms to lift the gray kitchenpot upward",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Raise the medium-sized kitchenpot together using arms",
+        "unseen": "Lift the dark gray cooking kitchenpot upward using arms."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Lift the smooth gray kitchenpot using both arms now.",
+        "unseen": "Together lift the kitchenpot with two side handles up"
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Hold the smooth gray kitchenpot with both arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Secure the kitchenpot for boiling and cooking and lift upward.",
+        "unseen": "Lift the dark gray cooking kitchenpot using both arms"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Bring the round kitchenpot with handles up together",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100030,
+      "instructions": {
+        "seen": "With arms, raise the gray cylindrical metal kitchenpot upward slowly.",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Raise the gray cylindrical metal kitchenpot steadily using arms",
+        "unseen": "Lift the dark gray cooking kitchenpot with both arms"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Secure the cooking kitchenpot with side grips and lift upward.",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Pick up the gray cylindrical metal kitchenpot with careful lifting",
+        "unseen": "Lift the dark gray cooking kitchenpot using both arms"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Lift the metal kitchenpot up using your arms",
+        "unseen": "Hold the gray kitchenpot with rounded edges firmly and lift it"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Pick up the gray cylindrical metal kitchenpot with both arms",
+        "unseen": "Grab the dark gray cooking kitchenpot with both arms."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Lift the metal kitchenpot steadily using arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges using both arms"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Take hold of the medium-sized kitchenpot and lift up",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Lift the medium kitchenpot made of metal upward with both arms",
+        "unseen": "Use both arms to lift the gray kitchenpot with rounded edges"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Hold the medium-sized kitchenpot firmly and move upward.",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Securely lift the cooking kitchenpot with side grips together",
+        "unseen": "Use both arms for the kitchenpot with two side handles"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Grasp the round kitchenpot with handles and elevate together.",
+        "unseen": "Use both arms for the kitchenpot with two side handles"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Hold the gray cylindrical metal kitchenpot firmly, then lift.",
+        "unseen": "Lift the dark gray cooking kitchenpot with both arms"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Bring the medium kitchenpot made of metal up together",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Lift the gray cylindrical metal kitchenpot upward and hold it",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Raise the gray cylindrical metal kitchenpot using both arms",
+        "unseen": "Use both arms for the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Raise the gray cylindrical metal kitchenpot evenly with arms",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Raise the cylindrical kitchenpot with strong support",
+        "unseen": "Together lift the dark gray cooking kitchenpot up"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Lift the round kitchenpot with handles upwards with care",
+        "unseen": "Lift the dark gray cooking kitchenpot using both arms"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Grab the dark gray stove kitchenpot and lift it up",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Place hands on the dark gray stove kitchenpot, then lift.",
+        "unseen": "Lift the dark gray cooking kitchenpot upward using arms."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Both arms lift the dark gray stove kitchenpot upright",
+        "unseen": "Use both arms for the kitchenpot with two side handles"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Securely lift the kitchenpot for boiling and cooking together",
+        "unseen": "Lift the dark gray cooking kitchenpot with both arms"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Lift the cylindrical kitchenpot steadily using arms",
+        "unseen": "Use both arms for the gray kitchenpot with rounded edges"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Grab the metal kitchenpot and lift it up",
+        "unseen": "Grab the dark gray cooking kitchenpot with both arms."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Bring the kitchenpot for boiling and cooking up together",
+        "unseen": "Use both arms to lift the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Raise the smooth gray kitchenpot together with arms",
+        "unseen": "Grab the kitchenpot with two side handles with both arms."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Lift the metal kitchenpot carefully using arms",
+        "unseen": "Together lift the dark gray cooking kitchenpot up"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Hold the kitchenpot with smooth exterior firmly and lift it",
+        "unseen": "Together lift the dark gray cooking kitchenpot up"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Raise and hold the metal kitchenpot together",
+        "unseen": "Hold the kitchenpot with two side handles firmly and lift it"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Grab the kitchenpot for boiling and cooking and lift together",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100125,
+      "instructions": {
+        "seen": "With arms, raise the cylindrical kitchenpot upward slowly.",
+        "unseen": "Hold the gray kitchenpot with rounded edges firmly and lift it"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Hold the dark gray stove kitchenpot and lift upward",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Raise the cooking kitchenpot with side grips with strong support",
+        "unseen": "Use both arms to lift the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Lift the metal kitchenpot carefully using both arms.",
+        "unseen": "Grab the kitchenpot with two side handles with both arms."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Hold the gray cylindrical metal kitchenpot firmly, then lift.",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Raise the cooking kitchenpot with side grips together with arms",
+        "unseen": "Hold the kitchenpot with two side handles firmly and lift it"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Lift the metal kitchenpot upwards with care",
+        "unseen": "Hold the kitchenpot with two side handles firmly and lift it"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100144,
+      "instructions": {
+        "seen": "Lift the dark gray stove kitchenpot carefully using arms",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Lift the kitchenpot with smooth exterior upward with both arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Lift the gray kitchenpot up together",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Raise the medium kitchenpot made of metal evenly with arms",
+        "unseen": "Grab the gray kitchenpot with rounded edges with both arms."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100153,
+      "instructions": {
+        "seen": "Raise and hold the round kitchenpot with handles together",
+        "unseen": "Grab the kitchenpot with two side handles with both arms."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100156,
+      "instructions": {
+        "seen": "Lift the kitchenpot with smooth exterior up using your arms",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100160,
+      "instructions": {
+        "seen": "Lift the metal kitchenpot carefully using both arms.",
+        "unseen": "Lift the gray kitchenpot with rounded edges using both arms"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100162,
+      "instructions": {
+        "seen": "Hold the kitchenpot for boiling and cooking firmly and lift it",
+        "unseen": "Use both arms to lift the kitchenpot with two side handles"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100169,
+      "instructions": {
+        "seen": "Raise the kitchenpot for boiling and cooking using both arms",
+        "unseen": "Hold the kitchenpot with two side handles firmly and lift it"
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100172,
+      "instructions": {
+        "seen": "Raise the kitchenpot for boiling and cooking upward with both hands",
+        "unseen": "Lift the kitchenpot with two side handles upward using arms."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100177,
+      "instructions": {
+        "seen": "Both arms lift the kitchenpot with smooth exterior upright",
+        "unseen": "Lift the dark gray cooking kitchenpot upward using arms."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100180,
+      "instructions": {
+        "seen": "Carry the gray cylindrical metal kitchenpot securely using arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges using both arms"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100182,
+      "instructions": {
+        "seen": "Lift the medium-sized kitchenpot up using your arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100183,
+      "instructions": {
+        "seen": "Support the kitchenpot for boiling and cooking and raise it upward",
+        "unseen": "Together lift the gray kitchenpot with rounded edges up"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100184,
+      "instructions": {
+        "seen": "Grip the gray cylindrical metal kitchenpot firmly and lift",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100186,
+      "instructions": {
+        "seen": "Pick up the dark gray stove kitchenpot with careful lifting",
+        "unseen": "Use both arms for the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100187,
+      "instructions": {
+        "seen": "Hold and raise the metal kitchenpot together",
+        "unseen": "Hold the dark gray cooking kitchenpot firmly and lift it"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100188,
+      "instructions": {
+        "seen": "Raise the cylindrical kitchenpot using both arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100191,
+      "instructions": {
+        "seen": "Pick up the gray kitchenpot with both arms",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100196,
+      "instructions": {
+        "seen": "Hold the cylindrical kitchenpot firmly and move upward.",
+        "unseen": "Use both arms for the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100197,
+      "instructions": {
+        "seen": "Both arms lift the kitchenpot for boiling and cooking upright",
+        "unseen": "Hold the dark gray cooking kitchenpot firmly and lift it"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100201,
+      "instructions": {
+        "seen": "Lift the cooking kitchenpot with side grips upward with both arms",
+        "unseen": "Use both arms for the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100204,
+      "instructions": {
+        "seen": "Hold the round kitchenpot with handles with both arms",
+        "unseen": "Lift the dark gray cooking kitchenpot with both arms"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100209,
+      "instructions": {
+        "seen": "Hold and raise the gray cylindrical metal kitchenpot together",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100210,
+      "instructions": {
+        "seen": "Raise the cylindrical kitchenpot evenly with arms",
+        "unseen": "Lift the dark gray cooking kitchenpot upward using arms."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100212,
+      "instructions": {
+        "seen": "Grab the cylindrical kitchenpot and lift it up",
+        "unseen": "Use both arms for the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100214,
+      "instructions": {
+        "seen": "Both arms lift the cooking kitchenpot with side grips upright",
+        "unseen": "Lift the dark gray cooking kitchenpot using both arms"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100215,
+      "instructions": {
+        "seen": "Raise the cylindrical kitchenpot using both arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100217,
+      "instructions": {
+        "seen": "Grab the medium-sized kitchenpot and lift together",
+        "unseen": "Lift the kitchenpot with two side handles upward using arms."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100223,
+      "instructions": {
+        "seen": "Place hands on the medium kitchenpot made of metal, then lift.",
+        "unseen": "Lift the gray kitchenpot with rounded edges using both arms"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100226,
+      "instructions": {
+        "seen": "Both arms lift the dark gray stove kitchenpot upright",
+        "unseen": "Lift the gray kitchenpot with rounded edges with both arms"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100227,
+      "instructions": {
+        "seen": "Hold the kitchenpot for boiling and cooking firmly and lift it",
+        "unseen": "Lift the kitchenpot with two side handles with both arms"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100231,
+      "instructions": {
+        "seen": "Lift the gray kitchenpot carefully using arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges using both arms"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100232,
+      "instructions": {
+        "seen": "Lift the kitchenpot for boiling and cooking carefully using arms",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100233,
+      "instructions": {
+        "seen": "Bring the kitchenpot with smooth exterior up together",
+        "unseen": "Grab the kitchenpot with two side handles with both arms."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100236,
+      "instructions": {
+        "seen": "Raise the cooking kitchenpot with side grips upward with both hands",
+        "unseen": "Use both arms for the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100237,
+      "instructions": {
+        "seen": "Secure the kitchenpot with smooth exterior and lift it up",
+        "unseen": "Use both arms to lift the gray kitchenpot with rounded edges"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100238,
+      "instructions": {
+        "seen": "Grab the medium kitchenpot made of metal and lift it upwards",
+        "unseen": "Lift the dark gray cooking kitchenpot upward using arms."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100250,
+      "instructions": {
+        "seen": "Grasp the round kitchenpot with handles and elevate together.",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100253,
+      "instructions": {
+        "seen": "Bring the medium kitchenpot made of metal up together",
+        "unseen": "Hold the kitchenpot with two side handles firmly and lift it"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100255,
+      "instructions": {
+        "seen": "Hold and raise the kitchenpot with smooth exterior together",
+        "unseen": "Lift the dark gray cooking kitchenpot with both arms"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100256,
+      "instructions": {
+        "seen": "Lift the cylindrical kitchenpot carefully using arms",
+        "unseen": "Lift the dark gray cooking kitchenpot with both arms"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100257,
+      "instructions": {
+        "seen": "Hold the medium kitchenpot made of metal with both arms",
+        "unseen": "Use both arms for the gray kitchenpot with rounded edges"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100260,
+      "instructions": {
+        "seen": "Lift the gray cylindrical metal kitchenpot carefully using arms",
+        "unseen": "Grab the kitchenpot with two side handles with both arms."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100262,
+      "instructions": {
+        "seen": "Raise the gray kitchenpot using both arms",
+        "unseen": "Together lift the gray kitchenpot with rounded edges up"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100263,
+      "instructions": {
+        "seen": "Lift the medium-sized kitchenpot carefully using arms",
+        "unseen": "Use both arms to lift the gray kitchenpot with rounded edges"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100264,
+      "instructions": {
+        "seen": "Raise the smooth gray kitchenpot evenly with arms",
+        "unseen": "Lift the gray kitchenpot with rounded edges upward using arms."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100266,
+      "instructions": {
+        "seen": "Lift the medium-sized kitchenpot using both arms now.",
+        "unseen": "Together lift the kitchenpot with two side handles up"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100272,
+      "instructions": {
+        "seen": "Lift the round kitchenpot with handles upward with both arms",
+        "unseen": "Hold the kitchenpot with two side handles firmly and lift it"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100277,
+      "instructions": {
+        "seen": "Hold the gray kitchenpot firmly with arms",
+        "unseen": "Use both arms to lift the dark gray cooking kitchenpot"
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100279,
+      "instructions": {
+        "seen": "Pick up the cylindrical kitchenpot with careful lifting",
+        "unseen": "Lift the kitchenpot with two side handles using both arms"
+      }
+    }
+  ]
+}

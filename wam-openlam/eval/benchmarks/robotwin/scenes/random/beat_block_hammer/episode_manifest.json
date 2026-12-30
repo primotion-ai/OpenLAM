@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "beat_block_hammer",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Take the hammer with two-tone handle and hammer the block",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Pick the plastic handle metal hammer and strike the block.",
+        "unseen": "Use the left arm to grab the hammer with black handle, beat the block."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Use the right arm to grab the plastic handle metal hammer and beat block",
+        "unseen": "Grab the hammer with black handle and beat the block."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Grab the nail-driving hammer using the right arm and hit the block",
+        "unseen": "Pick the hammer with black handle up and hit the block"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Lift the hammer with claw-shaped end with the right arm then strike block",
+        "unseen": "Grab the hammer with claw and smooth head and hit the block."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Make the left arm grab the handheld medium claw hammer and strike the block.",
+        "unseen": "Grab the hammer with claw and smooth head and hit the block"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Take the hammer for nails and beat the block",
+        "unseen": "Grab the hammer with black handle and strike the block"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Grab the plastic handle metal hammer using the left arm, then beat the block",
+        "unseen": "Grab the hammer with black handle and hit the block."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Grab the hammer for nails with the right arm and strike block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Grab the yellow and black hammer grip and use it to hit",
+        "unseen": "Use the hammer with claw and smooth head to strike the block"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Grab the hammer with two-tone handle using the left arm and strike the block",
+        "unseen": "Pick the hammer with black handle up and hit the block"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Pick the nail-driving hammer and smash the block",
+        "unseen": "Use the left arm to grab the silver hammer head and claw, beat the block."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Take the hammer for nails and beat the block",
+        "unseen": "Use the right arm to pick up the hammer with black handle."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Utilize the right arm to hold the grippy handle hammer and strike.",
+        "unseen": "Use the silver hammer head and claw to strike the block"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Lift the black and yellow hammer grip, then beat the block.",
+        "unseen": "Pick the hammer with claw and smooth head up and hit the block"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Hold the silver hammer then hit the block",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Grip the silver hammer firmly and hit the block.",
+        "unseen": "Use the left arm to grab the hammer with black handle then beat block"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Use the right arm to take the hammer for nails and strike",
+        "unseen": "Grab the hammer with black handle and hit the block"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Take the black and yellow hammer grip and smash the block.",
+        "unseen": "Use the right arm to grab the hammer with black handle, beat the block."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Grab the grippy handle hammer and use it to hit",
+        "unseen": "Grab the hammer with black handle and beat the block."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100032,
+      "instructions": {
+        "seen": "With the left arm, grab the handheld medium claw hammer and beat the block.",
+        "unseen": "Grab the hammer with black handle and beat the block"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Take the silver hammer and smash the block.",
+        "unseen": "Pick the hammer with black handle up and hit the block"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Take the yellow and black hammer grip and smash the block.",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Take the hammer with claw-shaped end and strike the block",
+        "unseen": "Use the left arm to pick up the hammer with black handle."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Grab the hammer with two-tone handle with the right arm and hit the block",
+        "unseen": "Grab the silver hammer head and claw and hit the block."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grab the medium-sized metal hammer using the right arm and strike the block",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the handheld medium claw hammer with the right arm and strike block",
+        "unseen": "Grab the hammer with claw and smooth head and hit the block"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick up the hammer for nails using the right arm, hammer the block.",
+        "unseen": "Grab the hammer with claw and smooth head and hit the block."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Employ the right arm to grab the silver curved hammer head and hit.",
+        "unseen": "Grab the silver hammer head and claw and hit the block"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Grab the hammer for nails using the right arm and strike the block",
+        "unseen": "Use the right arm to grab the hammer with claw and smooth head then beat block"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Use the hammer with two-tone handle to hammer the block.",
+        "unseen": "Pick the hammer with claw and smooth head up and hit the block"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Grip the medium-sized metal hammer firmly and hit the block.",
+        "unseen": "Grab the silver hammer head and claw and beat the block"
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Pick the silver hammer and smash the block",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Grab the yellow and black hammer grip with the right arm and strike block",
+        "unseen": "Grab the silver hammer head and claw and hit the block"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Grab the black and yellow hammer grip using the right arm, then beat the block",
+        "unseen": "Use the right arm to grab the hammer with claw and smooth head, beat the block."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Use the left arm to grab the plastic handle metal hammer and beat block",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Lift the grippy handle hammer and hit the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Hold the hammer with claw-shaped end and pound the block.",
+        "unseen": "Grab the silver hammer head and claw and hit the block"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Grab the grippy handle hammer and use it to hit",
+        "unseen": "Grab the hammer with black handle and hit the block"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100062,
+      "instructions": {
+        "seen": "With the right arm, pick up the black and yellow hammer grip and strike the block.",
+        "unseen": "Use the right arm to grab the hammer with claw and smooth head then beat block"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Take the grippy handle hammer and smash the block.",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Pick the handheld medium claw hammer and strike the block.",
+        "unseen": "Grab the hammer with black handle and strike the block"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Make the right arm grab the hammer with two-tone handle and strike the block.",
+        "unseen": "Pick the silver hammer head and claw up and hit the block"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Employ the right arm to grab the medium-sized metal hammer and hit.",
+        "unseen": "Grab the hammer with black handle and strike the block"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Beat the block after grabbing the silver curved hammer head",
+        "unseen": "Use the left arm to pick up the hammer with black handle."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Pick up the hammer with two-tone handle and strike the block",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Pick the hammer with two-tone handle from the table and strike",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Take the handheld medium claw hammer and beat the block",
+        "unseen": "Grab the silver hammer head and claw and beat the block"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100076,
+      "instructions": {
+        "seen": "With the right arm, grab the handheld medium claw hammer and hit the block",
+        "unseen": "Grab the hammer with black handle and hit the block"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Grab the black and yellow hammer grip to beat the block.",
+        "unseen": "Pick the silver hammer head and claw up and hit the block"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Grab the handheld medium claw hammer with the right arm and hit the block",
+        "unseen": "Use the right arm to grab the silver hammer head and claw then beat block"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Pick up the hammer with claw-shaped end using the right arm then beat",
+        "unseen": "Use the right arm to grab the hammer with black handle then beat block"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Grab the hammer with claw-shaped end with the right arm and beat the block.",
+        "unseen": "Grab the hammer with black handle and strike the block"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Grab the silver curved hammer head using the left arm and hit the block",
+        "unseen": "Grab the silver hammer head and claw and strike the block"
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Grab the yellow and black hammer grip using the right arm then pound block",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Grab the yellow and black hammer grip with the left arm and hit block",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Take the hammer with claw-shaped end and strike the block",
+        "unseen": "Use the right arm to grab the hammer with claw and smooth head then beat block"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Pick up the hammer for nails and strike the block",
+        "unseen": "Grab the hammer with black handle and beat the block"
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Employ the right arm to grab the silver curved hammer head and hit.",
+        "unseen": "Use the right arm to pick up the hammer with black handle."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Use the left arm to grab the silver hammer and beat",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Lift the silver curved hammer head with the right arm then strike block",
+        "unseen": "Grab the silver hammer head and claw and hit the block"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Grab the black and yellow hammer grip with the right arm and strike block",
+        "unseen": "Grab the hammer with black handle and strike the block"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Hold the nail-driving hammer and pound the block.",
+        "unseen": "Grab the hammer with black handle and beat the block."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Grab the nail-driving hammer using the right arm and strike the block",
+        "unseen": "Grab the hammer with claw and smooth head and hit the block"
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Employ the right arm to grab the grippy handle hammer and hit.",
+        "unseen": "Grab the hammer with black handle and hit the block."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Pick up the black and yellow hammer grip and strike the block",
+        "unseen": "Pick the hammer with black handle up and hit the block"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Take the black and yellow hammer grip and beat the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Pick the grippy handle hammer from the table and strike",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Lift the black and yellow hammer grip and hit the block",
+        "unseen": "Use the right arm to grab the hammer with black handle then beat block"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Take the grippy handle hammer and beat the block",
+        "unseen": "Use the hammer with claw and smooth head to strike the block"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Utilize the left arm to hold the yellow and black hammer grip and strike.",
+        "unseen": "Grab the hammer with black handle and strike the block"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Grab the hammer for nails, then hit the block",
+        "unseen": "Use the hammer with black handle to strike the block"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Pick the plastic handle metal hammer with the right arm and hit the block",
+        "unseen": "Use the hammer with black handle to strike the block"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100112,
+      "instructions": {
+        "seen": "With the left arm, pick up the hammer with two-tone handle and strike the block.",
+        "unseen": "Use the left arm to pick up the hammer with black handle."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Make the right arm grab the plastic handle metal hammer and strike the block.",
+        "unseen": "Grab the hammer with claw and smooth head and strike the block"
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Pick up the medium-sized metal hammer with the left arm, strike the block.",
+        "unseen": "Grab the hammer with black handle and beat the block."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Pick the medium-sized metal hammer with the right arm and hit the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Lift the hammer for nails and hit the block",
+        "unseen": "Grab the silver hammer head and claw and hit the block."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Lift the silver hammer and hit the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Lift the hammer for nails with the right arm then strike block",
+        "unseen": "Grab the hammer with black handle and hit the block"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Pick the black and yellow hammer grip and smash the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Hold the hammer with claw-shaped end then hit the block",
+        "unseen": "Use the left arm to grab the silver hammer head and claw then beat block"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Grab the handheld medium claw hammer with the left arm and hit the block",
+        "unseen": "Pick the hammer with claw and smooth head up and hit the block"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Pick up the nail-driving hammer and use it on the block",
+        "unseen": "Grab the silver hammer head and claw and beat the block"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Hold the yellow and black hammer grip then hit the block",
+        "unseen": "Pick the hammer with black handle up and hit the block"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Make the left arm grab the hammer for nails and strike the block.",
+        "unseen": "Grab the silver hammer head and claw and beat the block."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100133,
+      "instructions": {
+        "seen": "Lift the yellow and black hammer grip and hit the block",
+        "unseen": "Use the right arm to grab the hammer with claw and smooth head then beat block"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Pick up the silver curved hammer head and use it on the block",
+        "unseen": "Grab the silver hammer head and claw and hit the block"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Pick the handheld medium claw hammer and strike the block.",
+        "unseen": "Grab the silver hammer head and claw and strike the block"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Take the grippy handle hammer and strike the block",
+        "unseen": "Grab the hammer with black handle and beat the block"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Pick up the silver hammer using the right arm, hammer the block.",
+        "unseen": "Use the hammer with black handle to strike the block"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Pick the yellow and black hammer grip from the table and strike",
+        "unseen": "Grab the silver hammer head and claw and hit the block."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Grab the silver curved hammer head with the right arm and hit the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Pick up the hammer for nails using the right arm then beat",
+        "unseen": "Grab the silver hammer head and claw and hit the block."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Lift the handheld medium claw hammer with the left arm then strike block",
+        "unseen": "Grab the silver hammer head and claw and hit the block"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Grab the silver curved hammer head using the right arm then pound block",
+        "unseen": "Grab the hammer with black handle and beat the block"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100144,
+      "instructions": {
+        "seen": "Grab the silver curved hammer head, then hit the block",
+        "unseen": "Use the right arm to grab the silver hammer head and claw, beat the block."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Grab the hammer with two-tone handle with the right arm and hit the block",
+        "unseen": "Grab the hammer with claw and smooth head and beat the block."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100149,
+      "instructions": {
+        "seen": "Grip the plastic handle metal hammer firmly and hit the block.",
+        "unseen": "Use the right arm to grab the hammer with claw and smooth head, beat the block."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100151,
+      "instructions": {
+        "seen": "Pick up the hammer with two-tone handle with the right arm, strike the block.",
+        "unseen": "Pick the hammer with black handle up and hit the block"
+      }
+    }
+  ]
+}

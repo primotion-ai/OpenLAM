@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "click_bell",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Use the left arm to press the white and black colored bell's top section.",
+        "unseen": "Use the left arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Tap the rounded bell with flat black part's top center with the left arm.",
+        "unseen": "Use the left arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Tap the rounded bell with flat black part's top center with the right arm.",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Direct the right arm to click the top of the compact tabletop bell.",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Locate the blue dome-shaped bell and click its top center.",
+        "unseen": "Direct the right arm to click the blue bell with glossy finish's top."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Activate the bell with protruding knob by pressing its top center.",
+        "unseen": "Direct the left arm to click the blue bell with glossy finish's top."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Click the white dome bell's <top center> using the right arm",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Push the rounded bell with flat black part's <top center> on the table",
+        "unseen": "Click the medium-sized bell's top center on the table."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Use the left arm to touch the rounded bell with flat black part's top center.",
+        "unseen": "Find the lightweight bell with smooth surface and click its top center."
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Tap the rounded bell with flat black part's top center with the left arm.",
+        "unseen": "Use the left arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Use the right arm to press the round bell's top section.",
+        "unseen": "Use the right arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Press the center of the compact bell with round base using the left arm.",
+        "unseen": "Use the left arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Make the left arm interact with the bell with circular body's top center.",
+        "unseen": "Find the palm-sized bell and click its top center."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Guide the left arm to click the white and black colored bell's top center.",
+        "unseen": "Click the top center of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Tap the blue bell's top center with the left arm.",
+        "unseen": "Use the left arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Tap the compact tabletop bell's top center with the left arm.",
+        "unseen": "Use the left arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Guide the left arm to click the bell with black flat base's top center.",
+        "unseen": "Use the left arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Tap the white bell's top center with the left arm.",
+        "unseen": "Use the left arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Push the center of the white dome bell using the right arm.",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Locate the brown-bottomed bell and click its top center.",
+        "unseen": "Click the palm-sized bell's top center on the table."
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Direct the right arm to click the top of the plastic and metal bell.",
+        "unseen": "Use the right arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Have the left arm click at the small desk bell for tapping's top center.",
+        "unseen": "Use the left arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Click the plastic and metal bell's top center using the left arm.",
+        "unseen": "Direct the left arm to click the lightweight bell with smooth surface's top."
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Activate the bell with metallic top and plastic base by pressing its top center.",
+        "unseen": "Use the left arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Guide the left arm to click the white bell with black bottom's top center.",
+        "unseen": "Direct the left arm to click the lightweight bell with smooth surface's top."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Push the white bell's <top center> on the table",
+        "unseen": "Use the right arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Press the top center of the round bell on table.",
+        "unseen": "Click the palm-sized bell's top center on the table."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Press the specified top area of the metal bell with plastic parts.",
+        "unseen": "Use the right arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Click the white bell with black bottom's top center using the left arm.",
+        "unseen": "Use the left arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Click the bell shaped like half-circle dome's <top center> using the right arm",
+        "unseen": "Use the right arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Locate the plastic and metal bell and click its top center.",
+        "unseen": "Use the left arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Use the left arm to touch the bell shaped like half-circle dome's top center.",
+        "unseen": "Click the medium-sized bell's top center on the table."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Tap the metal bell with plastic parts's top center with the left arm.",
+        "unseen": "Find the palm-sized bell and click its top center."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Press the center of the bell with brown base using the left arm.",
+        "unseen": "Use the left arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Press the center of the blue bell using the left arm.",
+        "unseen": "Use the left arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Click the white bell at its top center on table.",
+        "unseen": "Click the top center of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Locate the compact bell with round base and click its top center.",
+        "unseen": "Use the left arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Use the left arm to touch the white bell with black bottom's top center.",
+        "unseen": "Use the left arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Make the right arm interact with the bell shaped like half-circle dome's top center.",
+        "unseen": "Click the top center of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Push the bell with circular body's <top center> on the table",
+        "unseen": "Click the bell with raised round top's top center on the table."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Activate the bell with black flat base by pressing its top center.",
+        "unseen": "Use the right arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Press the rounded bell with flat black part's top center on the table.",
+        "unseen": "Click the top center of the lightweight bell with smooth surface."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Press the center of the bell with protruding knob using the right arm.",
+        "unseen": "Click the blue bell with glossy finish's top center on the table."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Use the right arm to press the white dome bell's top section.",
+        "unseen": "Use the right arm to press the lightweight bell with smooth surface's top center."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Guide the left arm to click the bell with metallic top and plastic base's top center.",
+        "unseen": "Find the lightweight bell with smooth surface and click its top center."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Push the bell with brown base's <top center> on the table",
+        "unseen": "Use the left arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Click the round bell's <top center> using the right arm",
+        "unseen": "Use the right arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Press the center top of the brown-bottomed bell.",
+        "unseen": "Find the bell with raised round top and click its top center."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Direct the right arm to click the top of the white and black colored bell.",
+        "unseen": "Find the lightweight bell with smooth surface and click its top center."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Press the bell with black flat base's top center with the right arm firmly.",
+        "unseen": "Use the right arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Click the top center of the blue bell on table.",
+        "unseen": "Find the bell with raised round top and click its top center."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Have the right arm click at the compact bell with round base's top center.",
+        "unseen": "Use the right arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Pinpoint the metal bell with plastic parts and click its top center.",
+        "unseen": "Use the right arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Press the center of the round bell using the right arm.",
+        "unseen": "Click the bell with raised round top's top center on the table."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Press the center top of the small blue and brown bell.",
+        "unseen": "Direct the left arm to click the bell with raised round top's top."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Tap the flat-topped bell's top center with the right arm.",
+        "unseen": "Direct the right arm to click the blue bell with glossy finish's top."
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Use the right arm to touch the blue dome-shaped bell's top center.",
+        "unseen": "Find the bell with raised round top and click its top center."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Press the plastic and metal bell's top center with the right arm firmly.",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Activate the white and black colored bell by pressing its top center.",
+        "unseen": "Use the left arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Click the bell with black flat base at its top center on table.",
+        "unseen": "Click the smooth metal bell's top center on the table."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Press the center of the metal bell with plastic parts using the right arm.",
+        "unseen": "Use the right arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Make the right arm interact with the flat-topped bell's top center.",
+        "unseen": "Use the right arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Direct the right arm to click the top of the bell with protruding knob.",
+        "unseen": "Click the top center of the palm-sized bell."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Press the bell with circular body's top center with the right arm firmly.",
+        "unseen": "Use the right arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Direct the right arm to click the top of the brown-bottomed bell.",
+        "unseen": "Use the right arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Direct the right arm to touch the bell with brown base's top.",
+        "unseen": "Find the palm-sized bell and click its top center."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Click the white and black colored bell's top center using the right arm.",
+        "unseen": "Direct the right arm to click the lightweight bell with smooth surface's top."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Press the center of the small desk bell for tapping using the left arm.",
+        "unseen": "Use the left arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Command the left arm to press the bell with circular body's top.",
+        "unseen": "Direct the left arm to click the bell with raised round top's top."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Use the right arm to press the bell shaped like half-circle dome's top section.",
+        "unseen": "Use the right arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Click the designated center of the bell with protruding knob.",
+        "unseen": "Direct the right arm to click the blue bell with glossy finish's top."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Have the left arm click at the smooth blue bell's top center.",
+        "unseen": "Use the left arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Click the small blue and brown bell's top center using the left arm.",
+        "unseen": "Use the left arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Tap the bell with protruding knob's top center with the right arm.",
+        "unseen": "Use the right arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Click using the left arm on the bell with metallic top and plastic base's center.",
+        "unseen": "Use the left arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Ask the right arm to interact with the bell with circular body's top.",
+        "unseen": "Use the right arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Ask the right arm to interact with the bell shaped like half-circle dome's top.",
+        "unseen": "Find the smooth metal bell and click its top center."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Press down the compact tabletop bell's top center gently.",
+        "unseen": "Click the medium-sized bell's top center on the table."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Push the blue dome-shaped bell's <top center> on the table",
+        "unseen": "Use the right arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Click using the right arm on the white bell with black bottom's center.",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Use the left arm to press the bell with brown base's top section.",
+        "unseen": "Click the top center of the bell with raised round top."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Have the right arm click at the white and black colored bell's top center.",
+        "unseen": "Click the top center of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Have the left arm click at the white and black colored bell's top center.",
+        "unseen": "Click the top center of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Press the bell with circular body's top center with the right arm firmly.",
+        "unseen": "Click the bell with raised round top's top center on the table."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Ask the right arm to interact with the compact bell with round base's top.",
+        "unseen": "Use the right arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Click the compact bell with round base's <top center> using the left arm",
+        "unseen": "Find the blue bell with glossy finish and click its top center."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Ask the right arm to interact with the white bell with black bottom's top.",
+        "unseen": "Find the lightweight bell with smooth surface and click its top center."
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Direct the left arm to click the top of the smooth blue bell.",
+        "unseen": "Use the left arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Pinpoint the compact bell with round base and click its top center.",
+        "unseen": "Click the top center of the blue bell with glossy finish."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Have the right arm click at the bell with brown base's top center.",
+        "unseen": "Use the right arm to press the palm-sized bell's top center."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Press the center top of the blue bell.",
+        "unseen": "Use the left arm to press the blue bell with glossy finish's top center."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Click the designated center of the bell with brown base.",
+        "unseen": "Use the right arm to press the bell with raised round top's top center."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Press the center top of the bell with metallic top and plastic base.",
+        "unseen": "Click the top center of the medium-sized bell."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Pinpoint the small desk bell for tapping and click its top center.",
+        "unseen": "Use the right arm to press the smooth metal bell's top center."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Command the left arm to press the compact tabletop bell's top.",
+        "unseen": "Find the medium-sized bell and click its top center."
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Click the top center of the compact tabletop bell on table.",
+        "unseen": "Find the lightweight bell with smooth surface and click its top center."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Click the top center of the plastic and metal bell on table.",
+        "unseen": "Use the right arm to press the medium-sized bell's top center."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Click the round bell's top center using the left arm.",
+        "unseen": "Direct the left arm to click the palm-sized bell's top."
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Push the center of the metal bell with plastic parts using the right arm.",
+        "unseen": "Find the palm-sized bell and click its top center."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Press down the top of the metal bell with plastic parts using the left arm.",
+        "unseen": "Use the left arm to press the blue bell with glossy finish's top center."
+      }
+    }
+  ]
+}

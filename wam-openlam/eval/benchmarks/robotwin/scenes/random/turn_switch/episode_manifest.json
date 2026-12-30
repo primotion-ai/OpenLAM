@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "turn_switch",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Activate the control switch with red lever directly",
+        "unseen": "Move and click the the hand-sized square electrical switch"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Press the compact switch with flat base using the left arm.",
+        "unseen": "Click the flat square gray switch using the left arm"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Click on the compact switch with flat base precisely",
+        "unseen": "Click the flat square gray switch with the left arm."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Activate the the light gray square switch using the right arm",
+        "unseen": "Use the right arm to press the flat square gray switch"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Engage the plastic switch with metal prongs using the right arm.",
+        "unseen": "Click the red ON OFF labeled toggle switch with the right arm"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Use the left arm to engage the light plastic switch",
+        "unseen": "Move and click the the beige switch with darker brown top"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Click the rectangular switch with slanted sides with robotic precision",
+        "unseen": "Activate the switch at the small flat switch tan top"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Operate the compact rectangular black switch with the left arm",
+        "unseen": "Activate the switch at the matte black plastic switch"
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Locate and press the rectangular switch with slanted sides",
+        "unseen": "Press the lightweight plastic switch angled edges using the right arm"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Trigger the smooth gray switch with precision",
+        "unseen": "Click the switch with circular black buttons with the left arm."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Engage with the toggle switch with brown rectangle button manually",
+        "unseen": "Click the rectangular button switch on beige base with the right arm"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Set the right arm to press the gray base with black buttons",
+        "unseen": "Use the right arm to press the gray switch"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Trigger the control switch with red lever without referencing the right arm",
+        "unseen": "Press the flat square gray switch using the right arm"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Initiate the switch with a smooth top by clicking",
+        "unseen": "Click the rectangular button switch on beige base with the right arm"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Directly interact with the black switch with slim profile",
+        "unseen": "Use the left arm to press the smooth black switch."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Press the small switch with red lever via automation",
+        "unseen": "Click the red toggle switch with the left arm."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Press the light tan rectangular switch smooth finish directly",
+        "unseen": "Use the left arm to press the lightweight plastic switch angled edges"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Activate the the black switch with matte coating using the left arm",
+        "unseen": "Direct the left arm to click the matte black plastic switch"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Tap the black base switch to engage it",
+        "unseen": "Click the curved toggle switch with the right arm."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Toggle the handheld switch with the right arm.",
+        "unseen": "Press the gray switch using the right arm"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Trigger the small switch using the right arm",
+        "unseen": "Click the simple toggle switch with the right arm"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Move to the rectangular switch with smooth surface and click it.",
+        "unseen": "Click the smooth black switch using the left arm"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Press the switch with thin red toggle using robotic control",
+        "unseen": "Move and click the the hand-sized square electrical switch"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Push the rectangular switch with curved lever via the right arm.",
+        "unseen": "Use the right arm to press the smooth black switch with red lever."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Engage with the switch with darker rectangle manually",
+        "unseen": "Click the small flat switch tan top with the left arm."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Press the switch with smooth light gray finish via automation",
+        "unseen": "Activate the switch at the flat gray switch"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Activate the hand-sized light beige switch directly",
+        "unseen": "Direct the right arm to click the beige switch with darker brown top"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Press the black switch directly",
+        "unseen": "Use the left arm to press the matte black plastic switch"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Move to the smooth gray switch and click it.",
+        "unseen": "Use the left arm to press the flat gray switch"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Use the right arm to interact with the gray switch with black buttons",
+        "unseen": "Click the gray switch using the right arm"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Set the left arm to press the square switch with red bar",
+        "unseen": "Move and click the the hand-sized square electrical switch"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Tap the rectangular switch with smooth surface to engage it",
+        "unseen": "Direct the right arm to click the matte black plastic switch"
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Trigger the plastic switch with metal prongs using the left arm",
+        "unseen": "Click the red toggle switch with the left arm."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Set the right arm to press the red bar switch",
+        "unseen": "Press the hand-sized square electrical switch using the right arm"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Activate the two-button gray switch with robotic precision",
+        "unseen": "Click the gray switch medium size using the left arm"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Set the switch at the black rectangular control switch",
+        "unseen": "Use the right arm to press the matte black plastic switch"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Trigger the switch with rectangular raised area with precision",
+        "unseen": "Click the switch with angled edges with the right arm"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Click the electrical switch with protruding toggle with robotic precision",
+        "unseen": "Click the hand-sized square electrical switch using the left arm"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Click the small switch to activate it",
+        "unseen": "Click the switch with two metal prongs using the right arm"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Click on the red and black electrical switch precisely",
+        "unseen": "Click the curved toggle switch with the left arm."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Press the gray smooth surface switch to activate.",
+        "unseen": "Click the gray switch medium size with the right arm"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Operate the right arm to engage the beige switch with smooth finish",
+        "unseen": "Use the right arm to press the small beige switch with angular sides."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Click the switch with curved red toggle using automated tools",
+        "unseen": "Use the right arm to press the switch with two metal prongs."
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Activate the switch with smooth light gray finish with robotic precision",
+        "unseen": "Press the gray switch with slanted sides using the right arm"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Move to the switch with darker rectangle and click it.",
+        "unseen": "Click the switch flat tan top brown rectangle with the right arm."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Press the small square switch made of plastic using the left arm.",
+        "unseen": "Move and click the the flat gray switch"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Engage the beige switch with smooth finish using the right arm.",
+        "unseen": "Use the right arm to press the small beige switch with angular sides"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Click the square switch with red bar directly.",
+        "unseen": "Move and click the the flat square gray switch"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Activate the hand-sized light beige switch via the left arm",
+        "unseen": "Use the left arm to press the beige switch with darker brown top."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Toggle the rectangular switch with curved lever with the right arm.",
+        "unseen": "Move and click the the smooth black switch with red lever"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Initiate the medium-sized black rectangular switch by clicking",
+        "unseen": "Click the smooth black switch using the left arm"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Approach and tap the switch with trapezoidal base via the right arm",
+        "unseen": "Move and click the the gray switch"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Engage the switch with rectangular dark button using the robotic arm",
+        "unseen": "Click the beige switch with darker brown top with the left arm"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Click on the beige switch with smooth finish precisely",
+        "unseen": "Click the small beige switch with angular sides with the right arm."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Press the toggle switch light gray base via automation",
+        "unseen": "Press the smooth gray base switch using the right arm"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Tap the small trapezoid switch to engage it",
+        "unseen": "Click the beige switch with darker brown top with the right arm"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Activate the the small switch with red lever using the left arm",
+        "unseen": "Move and click the the curved toggle switch"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Engage the control switch with red lever using the right arm.",
+        "unseen": "Click the flat square gray switch with the right arm."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Trigger the angled-edge gray square switch without referencing the left arm",
+        "unseen": "Move and click the the switch with angled edges"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Press the toggle switch with brown rectangle button carefully with the left arm",
+        "unseen": "Move and click the the rectangular button switch on beige base"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Press the smooth gray switch using robotic control",
+        "unseen": "Direct the left arm to click the gray switch"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Directly interact with the light gray square switch",
+        "unseen": "Click the flat square gray switch with the right arm."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Click the gray switch with red toggle directly.",
+        "unseen": "Use the left arm to press the flat square gray switch."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Directly interact with the tan switch",
+        "unseen": "Click the lightweight plastic switch angled edges with the left arm."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Engage the trapezoidal base switch using the left arm",
+        "unseen": "Click the gray switch medium size with the left arm"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Trigger the switch for turning circuits on off with precision",
+        "unseen": "Move and click the the red toggle switch"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Click the rectangular black plastic switch to activate it",
+        "unseen": "Activate the switch at the switch with two metal prongs"
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Press the square gray switch panel to activate.",
+        "unseen": "Click the flat gray switch with the left arm."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Click the two-tone red black switch directly.",
+        "unseen": "Activate the switch at the red toggle switch"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Press the switch with smooth light gray finish using robotic control",
+        "unseen": "Use the right arm to press the flat gray switch"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Use the right arm for switching the switch with smooth light gray finish",
+        "unseen": "Click the gray switch with slanted sides with the right arm."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Activate the plastic gray body switch by pressing it",
+        "unseen": "Click the smooth gray base switch with the right arm."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Trigger the red-top black switch with precision",
+        "unseen": "Click the simple toggle switch with the left arm."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Activate the red-top black switch with robotic precision",
+        "unseen": "Move and click the the switch with two metal prongs"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Approach and tap the red bar switch via the left arm",
+        "unseen": "Click the flat square gray switch with the left arm"
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Locate and press the square switch with smooth surface",
+        "unseen": "Click the flat gray switch with the left arm"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Locate and press the two-button gray switch",
+        "unseen": "Direct the right arm to click the switch with circular black buttons"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Operate the tan switch with the left arm",
+        "unseen": "Click the lightweight plastic switch angled edges with the left arm."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100120,
+      "instructions": {
+        "seen": "Click the plastic gray body switch directly.",
+        "unseen": "Use the left arm to press the hand-sized square electrical switch."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Engage the small square switch using the left arm",
+        "unseen": "Click the flat gray switch with the left arm"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Tap the switch with three metal pins to engage it",
+        "unseen": "Press the curved toggle switch using the left arm"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Press the plastic switch with angled edges with the left arm",
+        "unseen": "Use the left arm to press the lightweight plastic switch angled edges."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Press the small square switch made of plastic via automation",
+        "unseen": "Use the left arm to press the gray switch with slanted sides"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100128,
+      "instructions": {
+        "seen": "Click the tiny rectangular switch using automated tools",
+        "unseen": "Direct the right arm to click the curved toggle switch"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Switch the smooth tan switch with textured sides to its active state",
+        "unseen": "Activate the switch at the small flat switch tan top"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Engage the small switch using the right arm.",
+        "unseen": "Click the switch with two metal prongs with the right arm."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Use the left arm to engage the smooth red switch with labels",
+        "unseen": "Click the red ON OFF labeled toggle switch using the left arm"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Trigger the switch with smooth light gray finish using the left arm",
+        "unseen": "Click the gray switch with slanted sides with the left arm"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Click the small switch with red lever using automated tools",
+        "unseen": "Click the curved toggle switch with the left arm"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Press the switch with rectangular dark button using the left arm.",
+        "unseen": "Move and click the the small beige switch with angular sides"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100138,
+      "instructions": {
+        "seen": "Switch the black base switch to its active state",
+        "unseen": "Click the red toggle switch with the right arm"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100139,
+      "instructions": {
+        "seen": "Activate the switch with rectangular raised area by pressing it",
+        "unseen": "Activate the switch at the switch with angled edges"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100140,
+      "instructions": {
+        "seen": "Press the switch for electrical control via automation",
+        "unseen": "Direct the right arm to click the gray switch with slanted sides"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100141,
+      "instructions": {
+        "seen": "Click the red bar switch to activate it",
+        "unseen": "Activate the switch at the smooth gray base switch"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100142,
+      "instructions": {
+        "seen": "Engage the plastic switch with metal prongs using the left arm",
+        "unseen": "Click the curved toggle switch with the left arm"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100143,
+      "instructions": {
+        "seen": "Locate and press the hand-sized light beige switch",
+        "unseen": "Direct the right arm to click the beige switch with darker brown top"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100144,
+      "instructions": {
+        "seen": "Approach and tap the rectangular black plastic switch via the left arm",
+        "unseen": "Click the switch with two metal prongs using the left arm"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100145,
+      "instructions": {
+        "seen": "Set the switch at the plastic switch with metal terminals",
+        "unseen": "Direct the left arm to click the smooth black switch with red lever"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100146,
+      "instructions": {
+        "seen": "Activate the switch directly",
+        "unseen": "Use the left arm to press the hand-sized square electrical switch."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100147,
+      "instructions": {
+        "seen": "Press the black rectangular control switch via automation",
+        "unseen": "Click the matte black plastic switch with the left arm."
+      }
+    }
+  ]
+}

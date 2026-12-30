@@ -1,0 +1,19 @@
+defaults:
+- dexjocox-la4096
+- _self_
+dataloader:
+  type: dexjocox_faas82_la4096_clean50k
+training:
+  batch_size: 64
+  gradient_accumulation_steps: 1
+  num_epochs: null
+  max_steps: 5000
+  save_steps: 1000
+  save_at_epoch_ends: [5]
+  keep_last_k_ckpts: 6
+  retain_full_states_on_completion: true
+la:
+  teacher: null  # Filled from the label manifest at training time.
+project:
+  wandb:
+    run_name: dexjocox-faas82-clean14b50k-la4096-linear-16gpu-bs1024

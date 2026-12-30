@@ -1,0 +1,6731 @@
+{
+  "requests": [
+    {
+      "id": "allegro__bimanual_microwave_cook__000",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__000",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__000",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__000",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__000",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__000",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__000",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 0,
+      "scene_seed": 10000000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "allegro__bimanual_photograph__000",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "inspire__bimanual_photograph__000",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "leap__bimanual_photograph__000",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__000",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__000",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "wuji__bimanual_photograph__000",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "xhand__bimanual_photograph__000",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 0,
+      "scene_seed": 10001000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__000",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__000",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__000",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__000",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__000",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__000",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__000",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 0,
+      "scene_seed": 10002000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "allegro__hammer_nail__000",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "inspire__hammer_nail__000",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "leap__hammer_nail__000",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__000",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__000",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "wuji__hammer_nail__000",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "xhand__hammer_nail__000",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 0,
+      "scene_seed": 10003000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "allegro__pick_bucket__000",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "inspire__pick_bucket__000",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "leap__pick_bucket__000",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__000",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__000",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "wuji__pick_bucket__000",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "xhand__pick_bucket__000",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 0,
+      "scene_seed": 10004000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "allegro__single_hand_hanoi__000",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "inspire__single_hand_hanoi__000",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "leap__single_hand_hanoi__000",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__000",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__000",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "wuji__single_hand_hanoi__000",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "xhand__single_hand_hanoi__000",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 0,
+      "scene_seed": 10005000,
+      "policy_seed": 2026122101
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__001",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__001",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__001",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__001",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__001",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__001",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__001",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 1,
+      "scene_seed": 10000001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "allegro__bimanual_photograph__001",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "inspire__bimanual_photograph__001",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "leap__bimanual_photograph__001",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__001",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__001",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "wuji__bimanual_photograph__001",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "xhand__bimanual_photograph__001",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 1,
+      "scene_seed": 10001001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__001",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__001",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__001",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__001",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__001",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__001",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__001",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 1,
+      "scene_seed": 10002001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "allegro__hammer_nail__001",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "inspire__hammer_nail__001",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "leap__hammer_nail__001",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__001",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__001",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "wuji__hammer_nail__001",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "xhand__hammer_nail__001",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 1,
+      "scene_seed": 10003001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "allegro__pick_bucket__001",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "inspire__pick_bucket__001",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "leap__pick_bucket__001",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__001",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__001",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "wuji__pick_bucket__001",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "xhand__pick_bucket__001",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 1,
+      "scene_seed": 10004001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "allegro__single_hand_hanoi__001",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "inspire__single_hand_hanoi__001",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "leap__single_hand_hanoi__001",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__001",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__001",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "wuji__single_hand_hanoi__001",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "xhand__single_hand_hanoi__001",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 1,
+      "scene_seed": 10005001,
+      "policy_seed": 2026122102
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__002",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__002",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__002",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__002",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__002",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__002",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__002",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 2,
+      "scene_seed": 10000002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "allegro__bimanual_photograph__002",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "inspire__bimanual_photograph__002",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "leap__bimanual_photograph__002",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__002",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__002",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "wuji__bimanual_photograph__002",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "xhand__bimanual_photograph__002",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 2,
+      "scene_seed": 10001002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__002",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__002",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__002",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__002",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__002",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__002",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__002",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 2,
+      "scene_seed": 10002002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "allegro__hammer_nail__002",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "inspire__hammer_nail__002",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "leap__hammer_nail__002",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__002",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__002",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "wuji__hammer_nail__002",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "xhand__hammer_nail__002",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 2,
+      "scene_seed": 10003002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "allegro__pick_bucket__002",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "inspire__pick_bucket__002",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "leap__pick_bucket__002",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__002",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__002",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "wuji__pick_bucket__002",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "xhand__pick_bucket__002",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 2,
+      "scene_seed": 10004002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "allegro__single_hand_hanoi__002",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "inspire__single_hand_hanoi__002",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "leap__single_hand_hanoi__002",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__002",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__002",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "wuji__single_hand_hanoi__002",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "xhand__single_hand_hanoi__002",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 2,
+      "scene_seed": 10005002,
+      "policy_seed": 2026122103
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__003",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__003",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__003",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__003",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__003",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__003",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__003",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 3,
+      "scene_seed": 10000003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "allegro__bimanual_photograph__003",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "inspire__bimanual_photograph__003",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "leap__bimanual_photograph__003",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__003",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__003",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "wuji__bimanual_photograph__003",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "xhand__bimanual_photograph__003",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 3,
+      "scene_seed": 10001003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__003",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__003",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__003",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__003",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__003",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__003",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__003",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 3,
+      "scene_seed": 10002003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "allegro__hammer_nail__003",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "inspire__hammer_nail__003",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "leap__hammer_nail__003",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__003",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__003",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "wuji__hammer_nail__003",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "xhand__hammer_nail__003",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 3,
+      "scene_seed": 10003003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "allegro__pick_bucket__003",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "inspire__pick_bucket__003",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "leap__pick_bucket__003",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__003",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__003",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "wuji__pick_bucket__003",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "xhand__pick_bucket__003",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 3,
+      "scene_seed": 10004003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "allegro__single_hand_hanoi__003",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "inspire__single_hand_hanoi__003",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "leap__single_hand_hanoi__003",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__003",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__003",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "wuji__single_hand_hanoi__003",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "xhand__single_hand_hanoi__003",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 3,
+      "scene_seed": 10005003,
+      "policy_seed": 2026122104
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__004",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__004",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__004",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__004",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__004",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__004",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__004",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 4,
+      "scene_seed": 10000004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "allegro__bimanual_photograph__004",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "inspire__bimanual_photograph__004",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "leap__bimanual_photograph__004",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__004",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__004",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "wuji__bimanual_photograph__004",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "xhand__bimanual_photograph__004",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 4,
+      "scene_seed": 10001004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__004",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__004",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__004",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__004",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__004",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__004",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__004",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 4,
+      "scene_seed": 10002004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "allegro__hammer_nail__004",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "inspire__hammer_nail__004",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "leap__hammer_nail__004",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__004",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__004",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "wuji__hammer_nail__004",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "xhand__hammer_nail__004",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 4,
+      "scene_seed": 10003004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "allegro__pick_bucket__004",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "inspire__pick_bucket__004",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "leap__pick_bucket__004",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__004",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__004",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "wuji__pick_bucket__004",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "xhand__pick_bucket__004",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 4,
+      "scene_seed": 10004004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "allegro__single_hand_hanoi__004",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "inspire__single_hand_hanoi__004",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "leap__single_hand_hanoi__004",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__004",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__004",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "wuji__single_hand_hanoi__004",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "xhand__single_hand_hanoi__004",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 4,
+      "scene_seed": 10005004,
+      "policy_seed": 2026122105
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__005",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__005",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__005",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__005",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__005",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__005",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__005",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 5,
+      "scene_seed": 10000005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "allegro__bimanual_photograph__005",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "inspire__bimanual_photograph__005",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "leap__bimanual_photograph__005",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__005",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__005",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "wuji__bimanual_photograph__005",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "xhand__bimanual_photograph__005",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 5,
+      "scene_seed": 10001005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__005",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__005",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__005",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__005",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__005",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__005",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__005",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 5,
+      "scene_seed": 10002005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "allegro__hammer_nail__005",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "inspire__hammer_nail__005",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "leap__hammer_nail__005",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__005",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__005",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "wuji__hammer_nail__005",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "xhand__hammer_nail__005",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 5,
+      "scene_seed": 10003005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "allegro__pick_bucket__005",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "inspire__pick_bucket__005",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "leap__pick_bucket__005",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__005",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__005",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "wuji__pick_bucket__005",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "xhand__pick_bucket__005",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 5,
+      "scene_seed": 10004005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "allegro__single_hand_hanoi__005",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "inspire__single_hand_hanoi__005",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "leap__single_hand_hanoi__005",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__005",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__005",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "wuji__single_hand_hanoi__005",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "xhand__single_hand_hanoi__005",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 5,
+      "scene_seed": 10005005,
+      "policy_seed": 2026122106
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__006",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__006",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__006",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__006",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__006",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__006",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__006",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 6,
+      "scene_seed": 10000006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "allegro__bimanual_photograph__006",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "inspire__bimanual_photograph__006",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "leap__bimanual_photograph__006",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__006",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__006",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "wuji__bimanual_photograph__006",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "xhand__bimanual_photograph__006",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 6,
+      "scene_seed": 10001006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__006",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__006",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__006",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__006",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__006",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__006",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__006",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 6,
+      "scene_seed": 10002006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "allegro__hammer_nail__006",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "inspire__hammer_nail__006",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "leap__hammer_nail__006",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__006",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__006",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "wuji__hammer_nail__006",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "xhand__hammer_nail__006",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 6,
+      "scene_seed": 10003006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "allegro__pick_bucket__006",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "inspire__pick_bucket__006",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "leap__pick_bucket__006",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__006",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__006",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "wuji__pick_bucket__006",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "xhand__pick_bucket__006",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 6,
+      "scene_seed": 10004006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "allegro__single_hand_hanoi__006",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "inspire__single_hand_hanoi__006",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "leap__single_hand_hanoi__006",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__006",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__006",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "wuji__single_hand_hanoi__006",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "xhand__single_hand_hanoi__006",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 6,
+      "scene_seed": 10005006,
+      "policy_seed": 2026122107
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__007",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__007",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__007",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__007",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__007",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__007",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__007",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 7,
+      "scene_seed": 10000007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "allegro__bimanual_photograph__007",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "inspire__bimanual_photograph__007",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "leap__bimanual_photograph__007",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__007",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__007",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "wuji__bimanual_photograph__007",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "xhand__bimanual_photograph__007",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 7,
+      "scene_seed": 10001007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__007",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__007",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__007",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__007",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__007",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__007",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__007",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 7,
+      "scene_seed": 10002007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "allegro__hammer_nail__007",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "inspire__hammer_nail__007",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "leap__hammer_nail__007",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__007",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__007",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "wuji__hammer_nail__007",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "xhand__hammer_nail__007",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 7,
+      "scene_seed": 10003007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "allegro__pick_bucket__007",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "inspire__pick_bucket__007",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "leap__pick_bucket__007",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__007",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__007",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "wuji__pick_bucket__007",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "xhand__pick_bucket__007",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 7,
+      "scene_seed": 10004007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "allegro__single_hand_hanoi__007",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "inspire__single_hand_hanoi__007",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "leap__single_hand_hanoi__007",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__007",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__007",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "wuji__single_hand_hanoi__007",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "xhand__single_hand_hanoi__007",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 7,
+      "scene_seed": 10005007,
+      "policy_seed": 2026122108
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__008",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__008",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__008",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__008",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__008",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__008",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__008",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 8,
+      "scene_seed": 10000008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "allegro__bimanual_photograph__008",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "inspire__bimanual_photograph__008",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "leap__bimanual_photograph__008",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__008",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__008",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "wuji__bimanual_photograph__008",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "xhand__bimanual_photograph__008",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 8,
+      "scene_seed": 10001008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__008",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__008",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__008",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__008",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__008",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__008",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__008",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 8,
+      "scene_seed": 10002008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "allegro__hammer_nail__008",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "inspire__hammer_nail__008",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "leap__hammer_nail__008",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__008",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__008",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "wuji__hammer_nail__008",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "xhand__hammer_nail__008",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 8,
+      "scene_seed": 10003008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "allegro__pick_bucket__008",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "inspire__pick_bucket__008",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "leap__pick_bucket__008",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__008",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__008",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "wuji__pick_bucket__008",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "xhand__pick_bucket__008",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 8,
+      "scene_seed": 10004008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "allegro__single_hand_hanoi__008",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "inspire__single_hand_hanoi__008",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "leap__single_hand_hanoi__008",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__008",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__008",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "wuji__single_hand_hanoi__008",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "xhand__single_hand_hanoi__008",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 8,
+      "scene_seed": 10005008,
+      "policy_seed": 2026122109
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__009",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__009",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__009",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__009",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__009",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__009",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__009",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 9,
+      "scene_seed": 10000009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "allegro__bimanual_photograph__009",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "inspire__bimanual_photograph__009",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "leap__bimanual_photograph__009",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__009",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__009",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "wuji__bimanual_photograph__009",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "xhand__bimanual_photograph__009",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 9,
+      "scene_seed": 10001009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__009",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__009",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__009",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__009",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__009",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__009",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__009",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 9,
+      "scene_seed": 10002009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "allegro__hammer_nail__009",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "inspire__hammer_nail__009",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "leap__hammer_nail__009",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__009",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__009",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "wuji__hammer_nail__009",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "xhand__hammer_nail__009",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 9,
+      "scene_seed": 10003009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "allegro__pick_bucket__009",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "inspire__pick_bucket__009",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "leap__pick_bucket__009",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__009",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__009",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "wuji__pick_bucket__009",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "xhand__pick_bucket__009",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 9,
+      "scene_seed": 10004009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "allegro__single_hand_hanoi__009",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "inspire__single_hand_hanoi__009",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "leap__single_hand_hanoi__009",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__009",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__009",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "wuji__single_hand_hanoi__009",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "xhand__single_hand_hanoi__009",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 9,
+      "scene_seed": 10005009,
+      "policy_seed": 2026122110
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__010",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__010",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__010",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__010",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__010",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__010",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__010",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 10,
+      "scene_seed": 10000010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "allegro__bimanual_photograph__010",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "inspire__bimanual_photograph__010",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "leap__bimanual_photograph__010",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__010",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__010",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "wuji__bimanual_photograph__010",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "xhand__bimanual_photograph__010",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 10,
+      "scene_seed": 10001010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__010",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__010",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__010",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__010",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__010",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__010",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__010",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 10,
+      "scene_seed": 10002010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "allegro__hammer_nail__010",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "inspire__hammer_nail__010",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "leap__hammer_nail__010",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__010",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__010",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "wuji__hammer_nail__010",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "xhand__hammer_nail__010",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 10,
+      "scene_seed": 10003010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "allegro__pick_bucket__010",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "inspire__pick_bucket__010",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "leap__pick_bucket__010",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__010",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__010",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "wuji__pick_bucket__010",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "xhand__pick_bucket__010",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 10,
+      "scene_seed": 10004010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "allegro__single_hand_hanoi__010",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "inspire__single_hand_hanoi__010",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "leap__single_hand_hanoi__010",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__010",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__010",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "wuji__single_hand_hanoi__010",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "xhand__single_hand_hanoi__010",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 10,
+      "scene_seed": 10005010,
+      "policy_seed": 2026122111
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__011",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__011",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__011",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__011",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__011",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__011",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__011",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 11,
+      "scene_seed": 10000011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "allegro__bimanual_photograph__011",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "inspire__bimanual_photograph__011",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "leap__bimanual_photograph__011",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__011",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__011",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "wuji__bimanual_photograph__011",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "xhand__bimanual_photograph__011",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 11,
+      "scene_seed": 10001011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__011",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__011",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__011",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__011",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__011",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__011",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__011",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 11,
+      "scene_seed": 10002011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "allegro__hammer_nail__011",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "inspire__hammer_nail__011",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "leap__hammer_nail__011",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__011",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__011",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "wuji__hammer_nail__011",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "xhand__hammer_nail__011",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 11,
+      "scene_seed": 10003011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "allegro__pick_bucket__011",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "inspire__pick_bucket__011",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "leap__pick_bucket__011",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__011",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__011",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "wuji__pick_bucket__011",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "xhand__pick_bucket__011",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 11,
+      "scene_seed": 10004011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "allegro__single_hand_hanoi__011",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "inspire__single_hand_hanoi__011",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "leap__single_hand_hanoi__011",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__011",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__011",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "wuji__single_hand_hanoi__011",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "xhand__single_hand_hanoi__011",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 11,
+      "scene_seed": 10005011,
+      "policy_seed": 2026122112
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__012",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__012",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__012",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__012",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__012",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__012",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__012",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 12,
+      "scene_seed": 10000012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "allegro__bimanual_photograph__012",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "inspire__bimanual_photograph__012",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "leap__bimanual_photograph__012",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__012",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__012",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "wuji__bimanual_photograph__012",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "xhand__bimanual_photograph__012",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 12,
+      "scene_seed": 10001012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__012",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__012",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__012",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__012",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__012",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__012",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__012",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 12,
+      "scene_seed": 10002012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "allegro__hammer_nail__012",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "inspire__hammer_nail__012",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "leap__hammer_nail__012",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__012",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__012",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "wuji__hammer_nail__012",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "xhand__hammer_nail__012",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 12,
+      "scene_seed": 10003012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "allegro__pick_bucket__012",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "inspire__pick_bucket__012",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "leap__pick_bucket__012",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__012",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__012",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "wuji__pick_bucket__012",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "xhand__pick_bucket__012",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 12,
+      "scene_seed": 10004012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "allegro__single_hand_hanoi__012",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "inspire__single_hand_hanoi__012",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "leap__single_hand_hanoi__012",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__012",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__012",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "wuji__single_hand_hanoi__012",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "xhand__single_hand_hanoi__012",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 12,
+      "scene_seed": 10005012,
+      "policy_seed": 2026122113
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__013",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__013",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__013",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__013",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__013",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__013",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__013",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 13,
+      "scene_seed": 10000013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "allegro__bimanual_photograph__013",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "inspire__bimanual_photograph__013",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "leap__bimanual_photograph__013",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__013",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__013",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "wuji__bimanual_photograph__013",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "xhand__bimanual_photograph__013",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 13,
+      "scene_seed": 10001013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__013",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__013",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__013",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__013",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__013",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__013",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__013",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 13,
+      "scene_seed": 10002013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "allegro__hammer_nail__013",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "inspire__hammer_nail__013",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "leap__hammer_nail__013",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__013",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__013",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "wuji__hammer_nail__013",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "xhand__hammer_nail__013",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 13,
+      "scene_seed": 10003013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "allegro__pick_bucket__013",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "inspire__pick_bucket__013",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "leap__pick_bucket__013",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__013",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__013",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "wuji__pick_bucket__013",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "xhand__pick_bucket__013",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 13,
+      "scene_seed": 10004013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "allegro__single_hand_hanoi__013",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "inspire__single_hand_hanoi__013",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "leap__single_hand_hanoi__013",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__013",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__013",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "wuji__single_hand_hanoi__013",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "xhand__single_hand_hanoi__013",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 13,
+      "scene_seed": 10005013,
+      "policy_seed": 2026122114
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__014",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__014",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__014",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__014",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__014",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__014",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__014",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 14,
+      "scene_seed": 10000014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "allegro__bimanual_photograph__014",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "inspire__bimanual_photograph__014",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "leap__bimanual_photograph__014",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__014",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__014",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "wuji__bimanual_photograph__014",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "xhand__bimanual_photograph__014",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 14,
+      "scene_seed": 10001014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__014",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__014",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__014",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__014",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__014",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__014",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__014",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 14,
+      "scene_seed": 10002014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "allegro__hammer_nail__014",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "inspire__hammer_nail__014",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "leap__hammer_nail__014",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__014",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__014",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "wuji__hammer_nail__014",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "xhand__hammer_nail__014",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 14,
+      "scene_seed": 10003014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "allegro__pick_bucket__014",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "inspire__pick_bucket__014",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "leap__pick_bucket__014",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__014",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__014",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "wuji__pick_bucket__014",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "xhand__pick_bucket__014",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 14,
+      "scene_seed": 10004014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "allegro__single_hand_hanoi__014",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "inspire__single_hand_hanoi__014",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "leap__single_hand_hanoi__014",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__014",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__014",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "wuji__single_hand_hanoi__014",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "xhand__single_hand_hanoi__014",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 14,
+      "scene_seed": 10005014,
+      "policy_seed": 2026122115
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__015",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__015",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__015",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__015",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__015",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__015",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__015",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 15,
+      "scene_seed": 10000015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "allegro__bimanual_photograph__015",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "inspire__bimanual_photograph__015",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "leap__bimanual_photograph__015",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__015",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__015",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "wuji__bimanual_photograph__015",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "xhand__bimanual_photograph__015",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 15,
+      "scene_seed": 10001015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__015",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__015",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__015",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__015",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__015",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__015",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__015",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 15,
+      "scene_seed": 10002015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "allegro__hammer_nail__015",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "inspire__hammer_nail__015",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "leap__hammer_nail__015",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__015",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__015",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "wuji__hammer_nail__015",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "xhand__hammer_nail__015",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 15,
+      "scene_seed": 10003015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "allegro__pick_bucket__015",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "inspire__pick_bucket__015",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "leap__pick_bucket__015",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__015",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__015",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "wuji__pick_bucket__015",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "xhand__pick_bucket__015",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 15,
+      "scene_seed": 10004015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "allegro__single_hand_hanoi__015",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "inspire__single_hand_hanoi__015",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "leap__single_hand_hanoi__015",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__015",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__015",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "wuji__single_hand_hanoi__015",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "xhand__single_hand_hanoi__015",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 15,
+      "scene_seed": 10005015,
+      "policy_seed": 2026122116
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__016",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__016",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__016",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__016",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__016",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__016",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__016",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 16,
+      "scene_seed": 10000016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "allegro__bimanual_photograph__016",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "inspire__bimanual_photograph__016",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "leap__bimanual_photograph__016",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__016",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__016",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "wuji__bimanual_photograph__016",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "xhand__bimanual_photograph__016",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 16,
+      "scene_seed": 10001016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__016",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__016",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__016",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__016",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__016",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__016",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__016",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 16,
+      "scene_seed": 10002016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "allegro__hammer_nail__016",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "inspire__hammer_nail__016",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "leap__hammer_nail__016",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__016",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__016",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "wuji__hammer_nail__016",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "xhand__hammer_nail__016",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 16,
+      "scene_seed": 10003016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "allegro__pick_bucket__016",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "inspire__pick_bucket__016",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "leap__pick_bucket__016",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__016",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__016",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "wuji__pick_bucket__016",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "xhand__pick_bucket__016",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 16,
+      "scene_seed": 10004016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "allegro__single_hand_hanoi__016",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "inspire__single_hand_hanoi__016",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "leap__single_hand_hanoi__016",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__016",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__016",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "wuji__single_hand_hanoi__016",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "xhand__single_hand_hanoi__016",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 16,
+      "scene_seed": 10005016,
+      "policy_seed": 2026122117
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__017",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__017",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__017",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__017",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__017",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__017",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__017",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 17,
+      "scene_seed": 10000017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "allegro__bimanual_photograph__017",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "inspire__bimanual_photograph__017",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "leap__bimanual_photograph__017",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__017",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__017",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "wuji__bimanual_photograph__017",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "xhand__bimanual_photograph__017",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 17,
+      "scene_seed": 10001017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__017",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__017",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__017",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__017",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__017",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__017",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__017",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 17,
+      "scene_seed": 10002017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "allegro__hammer_nail__017",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "inspire__hammer_nail__017",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "leap__hammer_nail__017",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__017",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__017",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "wuji__hammer_nail__017",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "xhand__hammer_nail__017",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 17,
+      "scene_seed": 10003017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "allegro__pick_bucket__017",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "inspire__pick_bucket__017",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "leap__pick_bucket__017",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__017",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__017",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "wuji__pick_bucket__017",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "xhand__pick_bucket__017",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 17,
+      "scene_seed": 10004017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "allegro__single_hand_hanoi__017",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "inspire__single_hand_hanoi__017",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "leap__single_hand_hanoi__017",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__017",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__017",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "wuji__single_hand_hanoi__017",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "xhand__single_hand_hanoi__017",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 17,
+      "scene_seed": 10005017,
+      "policy_seed": 2026122118
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__018",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__018",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__018",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__018",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__018",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__018",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__018",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 18,
+      "scene_seed": 10000018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "allegro__bimanual_photograph__018",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "inspire__bimanual_photograph__018",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "leap__bimanual_photograph__018",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__018",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__018",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "wuji__bimanual_photograph__018",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "xhand__bimanual_photograph__018",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 18,
+      "scene_seed": 10001018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__018",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__018",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__018",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__018",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__018",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__018",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__018",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 18,
+      "scene_seed": 10002018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "allegro__hammer_nail__018",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "inspire__hammer_nail__018",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "leap__hammer_nail__018",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__018",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__018",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "wuji__hammer_nail__018",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "xhand__hammer_nail__018",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 18,
+      "scene_seed": 10003018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "allegro__pick_bucket__018",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "inspire__pick_bucket__018",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "leap__pick_bucket__018",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__018",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__018",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "wuji__pick_bucket__018",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "xhand__pick_bucket__018",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 18,
+      "scene_seed": 10004018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "allegro__single_hand_hanoi__018",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "inspire__single_hand_hanoi__018",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "leap__single_hand_hanoi__018",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__018",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__018",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "wuji__single_hand_hanoi__018",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "xhand__single_hand_hanoi__018",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 18,
+      "scene_seed": 10005018,
+      "policy_seed": 2026122119
+    },
+    {
+      "id": "allegro__bimanual_microwave_cook__019",
+      "hand": "allegro",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "inspire__bimanual_microwave_cook__019",
+      "hand": "inspire",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "leap__bimanual_microwave_cook__019",
+      "hand": "leap",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "linkerhand_l20__bimanual_microwave_cook__019",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "sharpa_wave__bimanual_microwave_cook__019",
+      "hand": "sharpa_wave",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "wuji__bimanual_microwave_cook__019",
+      "hand": "wuji",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "xhand__bimanual_microwave_cook__019",
+      "hand": "xhand",
+      "task": "bimanual_microwave_cook",
+      "seed": 19,
+      "scene_seed": 10000019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "allegro__bimanual_photograph__019",
+      "hand": "allegro",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "inspire__bimanual_photograph__019",
+      "hand": "inspire",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "leap__bimanual_photograph__019",
+      "hand": "leap",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "linkerhand_l20__bimanual_photograph__019",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "sharpa_wave__bimanual_photograph__019",
+      "hand": "sharpa_wave",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "wuji__bimanual_photograph__019",
+      "hand": "wuji",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "xhand__bimanual_photograph__019",
+      "hand": "xhand",
+      "task": "bimanual_photograph",
+      "seed": 19,
+      "scene_seed": 10001019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "allegro__bimanual_unlock_ipad__019",
+      "hand": "allegro",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "inspire__bimanual_unlock_ipad__019",
+      "hand": "inspire",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "leap__bimanual_unlock_ipad__019",
+      "hand": "leap",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "linkerhand_l20__bimanual_unlock_ipad__019",
+      "hand": "linkerhand_l20",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "sharpa_wave__bimanual_unlock_ipad__019",
+      "hand": "sharpa_wave",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "wuji__bimanual_unlock_ipad__019",
+      "hand": "wuji",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "xhand__bimanual_unlock_ipad__019",
+      "hand": "xhand",
+      "task": "bimanual_unlock_ipad",
+      "seed": 19,
+      "scene_seed": 10002019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "allegro__hammer_nail__019",
+      "hand": "allegro",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "inspire__hammer_nail__019",
+      "hand": "inspire",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "leap__hammer_nail__019",
+      "hand": "leap",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "linkerhand_l20__hammer_nail__019",
+      "hand": "linkerhand_l20",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "sharpa_wave__hammer_nail__019",
+      "hand": "sharpa_wave",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "wuji__hammer_nail__019",
+      "hand": "wuji",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "xhand__hammer_nail__019",
+      "hand": "xhand",
+      "task": "hammer_nail",
+      "seed": 19,
+      "scene_seed": 10003019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "allegro__pick_bucket__019",
+      "hand": "allegro",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "inspire__pick_bucket__019",
+      "hand": "inspire",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "leap__pick_bucket__019",
+      "hand": "leap",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "linkerhand_l20__pick_bucket__019",
+      "hand": "linkerhand_l20",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "sharpa_wave__pick_bucket__019",
+      "hand": "sharpa_wave",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "wuji__pick_bucket__019",
+      "hand": "wuji",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "xhand__pick_bucket__019",
+      "hand": "xhand",
+      "task": "pick_bucket",
+      "seed": 19,
+      "scene_seed": 10004019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "allegro__single_hand_hanoi__019",
+      "hand": "allegro",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "inspire__single_hand_hanoi__019",
+      "hand": "inspire",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "leap__single_hand_hanoi__019",
+      "hand": "leap",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "linkerhand_l20__single_hand_hanoi__019",
+      "hand": "linkerhand_l20",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "sharpa_wave__single_hand_hanoi__019",
+      "hand": "sharpa_wave",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "wuji__single_hand_hanoi__019",
+      "hand": "wuji",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    },
+    {
+      "id": "xhand__single_hand_hanoi__019",
+      "hand": "xhand",
+      "task": "single_hand_hanoi",
+      "seed": 19,
+      "scene_seed": 10005019,
+      "policy_seed": 2026122120
+    }
+  ],
+  "seed_field": "index into official task-specific tables",
+  "flow_steps": 10,
+  "prediction_horizon": 32,
+  "execution_horizon": 8,
+  "base_seed": 10000000,
+  "policy_seed_base": 2026122101,
+  "seed_rule": "Original task-specific test_scene_seeds; policy_seed = 2026122101 + index"
+}

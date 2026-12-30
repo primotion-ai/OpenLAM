@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_shoe",
+  "mode": "demo_randomized",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Use the left arm to grab the the shoe with textured sole and put it on the mat",
+        "unseen": "Pick up the white shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Grab the synthetic leather white shoe using the right arm and drop it on the mat",
+        "unseen": "Grab the the shoe with ribbed sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Lift the rounded-top white shoe off the table using the right arm and drop it on the mat",
+        "unseen": "Use the right arm to grab the shoe with ribbed sole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Use the right arm to pick the shoe with grooved bottom and position it on the mat",
+        "unseen": "Grab the brown footwear with smooth texture off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Pick the the medium-sized black and white shoe from the table and place it gently on the mat",
+        "unseen": "Grab the shoe with padded collar and tongue and set it on the mat"
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Move the shoe with lace-up front from the table and place it down on the mat",
+        "unseen": "Pick up the shoe with rubber bottom from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Pick the dual-tone shoe with sleek design up from the table and put it on the mat",
+        "unseen": "Grab the shoe with padded collar and tongue off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Pick up the white shoe with rubber bottom with the left arm, move it from the table, and set it on the mat",
+        "unseen": "Use the left arm to lift the white leather shoe with gum sole and drop it on the mat"
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Grab the plastic brown shoe from the table with the right arm and place it on the mat",
+        "unseen": "Grab the the brown shoe with green red stripes from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Use the left arm to lift the sports shoe white and black from the table and set it on the mat",
+        "unseen": "Use the left arm to grab the shoe with ribbed sole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Lift the white shoe with curved sole from the table and gently place it onto the mat",
+        "unseen": "Use the left arm to lift the shoe with rubber bottom and drop it on the mat"
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Using the right arm, grasp the lace-up sneaker from the table and place it onto the mat",
+        "unseen": "Pick up the white shoe with tongue logo from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Lift the synthetic leather shoe and place it on the mat",
+        "unseen": "Pick up the black shoe with curved white sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Lift the smooth surface white shoe and place it on the mat",
+        "unseen": "Pick up the shoe with black stripe design from the table and set it down on the mat"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Lift the the black and white shoe from the table using the left arm and place it on the mat",
+        "unseen": "Grab the black shoe with white midsole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Move the shoe with lace-up front from the table and place it down on the mat",
+        "unseen": "Pick up the the shoe with rubber bottom from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Move the rubber-soled green sneaker from the table to the mat",
+        "unseen": "Pick up the the green shoe from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Use the left arm to pick up the dark brown leather shoe from the table and drop it on the mat",
+        "unseen": "Grab the the casual brown shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100022,
+      "instructions": {
+        "seen": "Pick up the lace-up canvas shoe with the left arm from the table and place it on the mat",
+        "unseen": "Pick up the the walking shoe with grip sole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Lift the shoe with curved sole off the table using the right arm and drop it on the mat",
+        "unseen": "Grab the rounded white shoe from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Use the left arm to grab the the brown shoe from the table and set it on the mat",
+        "unseen": "Use the left arm to lift the casual brown shoe and drop it on the mat"
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Remove the plastic brown shoe from the table and lay it on the mat",
+        "unseen": "Grab the smooth plastic shoe and set it on the mat"
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Lift the the shoe for walking with rubber grip from the table using the left arm and place it on the mat",
+        "unseen": "Pick up the casual brown shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Lift the black shoe with white accents from the table and place it carefully on the mat",
+        "unseen": "Pick up the shoe with padded collar and tongue from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Lift the the shoe with thick rubber sole from the table and place it onto the mat",
+        "unseen": "Pick up the the brown footwear with smooth texture from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Using the left arm, grasp the smooth white shoe from the table and place it onto the mat",
+        "unseen": "Grab the the white shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Use the left arm to lift the medium-sized green walking shoe from the table and set it on the mat",
+        "unseen": "Grab the green shoe from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Use the right arm to pick up the shoe with smooth leather upper from the table and drop it on the mat",
+        "unseen": "Grab the shoe with black stripes off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Retrieve the comfortable shoe for walking from the table and set it on the mat",
+        "unseen": "Grab the black shoe with white midsole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Use the right arm to pick the white shoe off the table and move it onto the mat",
+        "unseen": "Use the right arm to grab the smooth white shoe with laces from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Lift the the white shoe with black accents from the table using the left arm and place it on the mat",
+        "unseen": "Pick up the white leather shoe with gum sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Grab the white shoe with rounded toe from the table and place it on the mat",
+        "unseen": "Pick up the the shoe with rubber bottom from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100039,
+      "instructions": {
+        "seen": "With the right arm, grab the shoe with textured brown sole from the table and place it on the mat",
+        "unseen": "Pick up the shoe with black stripes from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Use the right arm to pick up the synthetic leather shoe from the table and drop it on the mat",
+        "unseen": "Grab the medium adult shoe off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Pick up the classic sneaker design shoe and move it to the mat",
+        "unseen": "Grab the the walking shoe with grip sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Grab the rounded shoe with visible straps from the table with the right arm and place it on the mat",
+        "unseen": "Grab the brown shoe with green red stripes and set it on the mat"
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Pick the shoe for walking up from the table and drop it directly on the mat",
+        "unseen": "Grab the rounded white shoe off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Take the shoe with red green white pattern and put it on the mat",
+        "unseen": "Grab the brown shoe with green red stripes from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Use the right arm to lift the red sneaker from the table and set it on the mat",
+        "unseen": "Use the right arm to lift the red sneaker medium sized and drop it on the mat"
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Grab the white shoe with red tag using the left arm, move it from the table to the mat",
+        "unseen": "Pick up the white shoe with tongue logo from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Use the left arm to grab the the shoe for everyday wear from the table and set it on the mat",
+        "unseen": "Grab the brown shoe with sturdy sole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Grab the white shoe with black accents from the table with the left arm and place it on the mat",
+        "unseen": "Grab the shoe with striped design and set it on the mat"
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Grab the classic sneaker design shoe using the right arm and drop it on the mat",
+        "unseen": "Grab the the white shoe with tongue logo from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Use the left arm to lift the the shoe with curved sole from the table and set it on the mat",
+        "unseen": "Grab the medium adult shoe and set it on the mat"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Using the left arm, grasp the lace-up canvas shoe from the table and place it onto the mat",
+        "unseen": "Grab the shoe with adjustable laces and set it on the mat"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Take the white shoe with curved sole from the table and position it on the mat",
+        "unseen": "Pick up the the black-accented white shoe from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Take the rounded-toe gym shoe from the table and put it on the mat",
+        "unseen": "Pick up the the shoe with striped design from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Use the right arm to grab the the medium-sized black and white shoe and put it on the mat",
+        "unseen": "Pick up the black shoe with white midsole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Pick the the synthetic leather shoe from the table and place it gently on the mat",
+        "unseen": "Use the left arm to grab the medium adult shoe from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Pick up the comfortable shoe for walking and move it to the mat",
+        "unseen": "Pick up the the black shoe with white midsole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Transfer the shoe with thick rubber sole from the table to the mat",
+        "unseen": "Grab the brown shoe with sturdy sole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Use the right arm to grab the the canvas shoe with grooved sole from the table and set it on the mat",
+        "unseen": "Pick up the walking shoe with grip sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Lift the green lace-up sneaker using the left arm from the table and place it on the mat",
+        "unseen": "Use the left arm to grab the beige-soled walking sneaker from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Pick up the classic sneaker design shoe from the table and set it on the mat",
+        "unseen": "Pick up the shoe with adjustable laces from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use the right arm to grab the red shoe rounded at front from the table and move it to the mat",
+        "unseen": "Grab the red shoe and set it on the mat"
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Grab the white shoe with curved sole using the right arm and drop it on the mat",
+        "unseen": "Grab the the black-accented white shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Use the left arm to pick up the rounded shoe with visible straps from the table and drop it on the mat",
+        "unseen": "Use the left arm to lift the shoe model with ribbed sole and drop it on the mat"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Take the rounded front shoe and put it on the mat",
+        "unseen": "Pick up the shoe with adjustable laces from the table and set it down on the mat"
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Lift the the shoe with grooved bottom from the table and place it onto the mat",
+        "unseen": "Pick up the casual brown shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Pick the the sports shoe white and black off the table and position it on the mat",
+        "unseen": "Grab the shoe with ribbed sole and set it on the mat"
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Pick the the sports shoe white and black from the table and place it gently on the mat",
+        "unseen": "Grab the the shoe with ribbed sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Lift the small brown footwear replica from the table and gently place it onto the mat",
+        "unseen": "Pick up the shoe model with ribbed sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Take the shoe with flat rubber sole with the right arm and place it carefully on the mat",
+        "unseen": "Pick up the red sneaker medium sized from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Move the shoe with grooved bottom from the table to the mat",
+        "unseen": "Use the right arm to lift the brown footwear with smooth texture and drop it on the mat"
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Lift the rubber sole shoe from the table and place it carefully on the mat",
+        "unseen": "Grab the shoe with adjustable laces from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Pick the the medium-sized adult shoe off the table and position it on the mat",
+        "unseen": "Pick up the the shoe with adjustable laces from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Move the brown shoe from the table to the mat",
+        "unseen": "Grab the the brown footwear with smooth texture from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Grab the shoe with smooth top and grippy sole from the table with the left arm and place it on the mat",
+        "unseen": "Pick up the black shoe with white midsole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100097,
+      "instructions": {
+        "seen": "With the right arm, pick the shoe with lace holes up from the table and put it on the mat",
+        "unseen": "Grab the medium adult shoe off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Use the left arm to lift the the green lace-up sneaker from the table and set it on the mat",
+        "unseen": "Grab the the green shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Lift the medium-sized shoe off the table using the right arm and drop it on the mat",
+        "unseen": "Grab the the shoe with ribbed sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Lift the footwear with red top white sole from the table and place it carefully on the mat",
+        "unseen": "Use the right arm to grab the red shoe from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Using the left arm, lift the shoe with lace holes from the table and place it onto the mat",
+        "unseen": "Grab the the brown shoe with sturdy sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Transfer the lace-up canvas shoe from the table to the mat",
+        "unseen": "Pick up the walking shoe with grip sole from the table and set it down on the mat"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Grab the medium-sized brown shoe from the table with the right arm and place it on the mat",
+        "unseen": "Grab the the smooth plastic shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Grab the smooth white shoe using the left arm, move it from the table to the mat",
+        "unseen": "Pick up the medium adult shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Grab the the shoe with synthetic fabric body on the table and move it to the mat",
+        "unseen": "Pick up the green shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Pick up the medium-sized shoe from the table and set it on the mat",
+        "unseen": "Pick up the shoe with ribbed sole from the table and set it down on the mat"
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100111,
+      "instructions": {
+        "seen": "Pick up the medium-sized walking shoe with the left arm, move it from the table, and set it on the mat",
+        "unseen": "Pick up the casual brown shoe from the table and set it down on the mat"
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Grab the white shoe with curved sole using the left arm, move it from the table to the mat",
+        "unseen": "Pick up the the shoe with rubber bottom from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Pick the the medium-sized walking shoe from the table and place it gently on the mat",
+        "unseen": "Pick up the brown footwear with smooth texture from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Take the shoe with textured bottom from the table and place it on the mat",
+        "unseen": "Grab the the smooth plastic shoe from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Pick up the smooth surface white shoe with the left arm, move it from the table, and set it on the mat",
+        "unseen": "Grab the shoe with black stripe design from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100118,
+      "instructions": {
+        "seen": "Pick the plastic brown shoe up from the table and put it on the mat",
+        "unseen": "Grab the shoe model with ribbed sole off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100119,
+      "instructions": {
+        "seen": "Pick the light brown shoe up from the table and put it on the mat",
+        "unseen": "Grab the the brown shoe with green red stripes from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100121,
+      "instructions": {
+        "seen": "Pick the the shoe for everyday wear from the table and place it gently on the mat",
+        "unseen": "Pick up the the brown shoe with sturdy sole from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100122,
+      "instructions": {
+        "seen": "Use the left arm to pick the red sneaker and position it on the mat",
+        "unseen": "Grab the red shoe and set it on the mat"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100123,
+      "instructions": {
+        "seen": "Lift the shoe with smooth top and grippy sole and place it on the mat",
+        "unseen": "Grab the shoe with padded collar and tongue from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100124,
+      "instructions": {
+        "seen": "Take the shoe with curved sole and put it on the mat",
+        "unseen": "Use the left arm to lift the medium adult shoe and drop it on the mat"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100125,
+      "instructions": {
+        "seen": "Lift the the green lace-up sneaker from the table and place it onto the mat",
+        "unseen": "Grab the beige-soled walking sneaker off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100126,
+      "instructions": {
+        "seen": "Grab the lace-up red sports shoe from the table and place it on the mat",
+        "unseen": "Pick up the the red sneaker medium sized from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100127,
+      "instructions": {
+        "seen": "Use the left arm to pick up the medium-sized green walking shoe from the table and drop it on the mat",
+        "unseen": "Use the left arm to grab the beige-soled walking sneaker from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100129,
+      "instructions": {
+        "seen": "Pick the medium-sized black and white shoe up from the table and drop it directly on the mat",
+        "unseen": "Grab the black shoe with white midsole off the table and drop it on the mat"
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100130,
+      "instructions": {
+        "seen": "Take the soft rubber-soled white shoe and put it on the mat",
+        "unseen": "Use the right arm to grab the shoe with rubber bottom from the table and place it on the mat"
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100131,
+      "instructions": {
+        "seen": "Pick the the rubber sole shoe from the table and place it gently on the mat",
+        "unseen": "Grab the the white shoe with tongue logo from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100132,
+      "instructions": {
+        "seen": "Move the shoe made of rubber and leather from the table and place it down on the mat",
+        "unseen": "Pick up the shoe with padded collar and tongue from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100134,
+      "instructions": {
+        "seen": "Remove the white and black combination shoe from the table and lay it on the mat",
+        "unseen": "Grab the smooth white shoe with laces and set it on the mat"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100135,
+      "instructions": {
+        "seen": "Take the white shoe with curved top from the table and put it on the mat",
+        "unseen": "Grab the black-striped white shoe and set it on the mat"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100136,
+      "instructions": {
+        "seen": "Use the right arm to grab the the shoe with thick rubber sole and put it on the mat",
+        "unseen": "Pick up the brown shoe with sturdy sole from the table and set it on the mat"
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100137,
+      "instructions": {
+        "seen": "Move the lace-up canvas shoe from the table to the mat",
+        "unseen": "Grab the shoe with adjustable laces from the table and place it on the mat"
+      }
+    }
+  ]
+}

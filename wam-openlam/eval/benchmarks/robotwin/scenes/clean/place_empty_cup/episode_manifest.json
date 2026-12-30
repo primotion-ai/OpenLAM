@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "place_empty_cup",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Move the light blue plastic cup to the light gray round grainy coaster using the arm.",
+        "unseen": "Set the blue cup down on the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100001,
+      "instructions": {
+        "seen": "Move the cup with smooth plastic surface to the small coaster with grain texture",
+        "unseen": "Place the blue cup carefully onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Direct the smooth blue cup for liquids to the grainy texture coaster and let it rest.",
+        "unseen": "Place the small smooth cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Stick the blue rounded-bottom cup onto the coaster with circular shape carefully.",
+        "unseen": "Pick the handheld round blue cup and position it on the light gray coaster"
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Drop the cup for holding liquids firmly on the wooden coaster using arm",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster gently."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Grab the cylindrical light blue cup, then place it onto the small coaster with grain texture.",
+        "unseen": "Pick the blue cup and position it on the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100008,
+      "instructions": {
+        "seen": "Set the cylindrical light blue cup on the round coaster with light streaks using the arm.",
+        "unseen": "Pick the small smooth cup and position it on the light gray coaster"
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Use the arm to position the medium-sized plastic blue cup onto the round coaster.",
+        "unseen": "Set the blue cup on top of the light gray coaster."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Using the arm, drop the rounded base blue cup onto the coaster with circular shape.",
+        "unseen": "Place the small smooth cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Make sure the cup with light blue color ends up on the flat surface gray wooden coaster.",
+        "unseen": "Set the handheld round blue cup on top of the light gray coaster."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Grab the smooth blue cup for liquids and set it onto the flat round wooden coaster.",
+        "unseen": "Place the handheld round blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Align the rounded base blue cup and set it down on the grainy texture coaster",
+        "unseen": "Set the handheld round blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Make sure the cup with light blue color ends up on the light gray round grainy coaster.",
+        "unseen": "Place the small smooth cup carefully onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Use the arm to position the medium blue cylindrical cup on the small coaster with grain texture.",
+        "unseen": "Place the small smooth cup carefully onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Use the arm to position the rounded base blue cup on the flat surface gray wooden coaster.",
+        "unseen": "Set the blue cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Slide the medium-sized plastic blue cup onto the small coaster with grain texture",
+        "unseen": "Place the blue cup onto the light gray coaster."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Use the arm to slide the rounded base blue cup onto the light gray round grainy coaster.",
+        "unseen": "Use arm to set the blue cup on the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Use an arm to drop the rounded base blue cup on the coaster made of smooth wood.",
+        "unseen": "Use arm to set the blue cup on the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Stick the smooth blue cup for liquids onto the round coaster using the arm",
+        "unseen": "Set the small smooth cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Stick the rounded base blue cup onto the round coaster using the arm.",
+        "unseen": "Place the small smooth cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Lift the light blue plastic cup and place it over the flat round wooden coaster",
+        "unseen": "Place the blue cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Lift the medium blue cylindrical cup and stick it onto the coaster made of smooth wood.",
+        "unseen": "Place the small smooth cup onto the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Grab the plastic cup for drinks and place it on the small coaster with grain texture.",
+        "unseen": "Place the small smooth cup onto the light gray coaster"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Set the smooth blue drinking cup carefully onto the round coaster",
+        "unseen": "Set the blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Slide the light blue plastic cup onto the small coaster with grain texture",
+        "unseen": "Place the blue cup carefully onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Pick the medium-sized plastic blue cup up and drop it on the coaster made of smooth wood.",
+        "unseen": "Set the handheld round blue cup down on the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Use arm to place the smooth blue drinking cup on the round coaster with light streaks",
+        "unseen": "Use arm to set the small smooth cup on the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100032,
+      "instructions": {
+        "seen": "Use an arm to place the smooth blue cup for liquids on the smooth round palm-sized coaster",
+        "unseen": "Place the handheld round blue cup onto the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Stick the cup for holding liquids onto the smooth round palm-sized coaster using the arm.",
+        "unseen": "Pick the handheld round blue cup and position it on the light gray coaster"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Move the medium-sized plastic blue cup to the light gray streaked wooden coaster using the arm.",
+        "unseen": "Place the blue cup onto the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Lift the cup with light blue color and place it over the coaster with circular shape",
+        "unseen": "Place the small smooth cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Slide the plastic cup for drinks onto the light gray streaked wooden coaster",
+        "unseen": "Place the small smooth cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Slide the medium blue cylindrical cup onto the grainy texture coaster",
+        "unseen": "Set the small smooth cup down on the light gray coaster."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Grab the plastic cup for drinks and place it over the coaster made of smooth wood.",
+        "unseen": "Use arm to set the blue cup on the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100040,
+      "instructions": {
+        "seen": "Stick the cylindrical light blue cup onto the flat surface gray wooden coaster using the arm.",
+        "unseen": "Pick the small smooth cup and position it on the light gray coaster"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Grab the blue rounded-bottom cup and set it onto the round coaster with light streaks.",
+        "unseen": "Set the handheld round blue cup down on the light gray coaster."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Move the plastic cup for drinks to the flat round wooden coaster and set it down.",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Relocate the cylindrical light blue cup precisely onto the light gray streaked wooden coaster with arm",
+        "unseen": "Pick the handheld round blue cup and position it on the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Set the cup with smooth plastic surface down on the small coaster with grain texture",
+        "unseen": "Place the small smooth cup onto the light gray coaster gently."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Position the plastic cup for drinks above and drop it on the coaster with circular shape",
+        "unseen": "Place the small smooth cup carefully onto the light gray coaster"
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Grab the medium blue cylindrical cup and lower it onto the light gray streaked wooden coaster",
+        "unseen": "Place the blue cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Set the medium-sized plastic blue cup carefully onto the flat round wooden coaster",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Use the arm to position the cup with smooth plastic surface on the flat surface gray wooden coaster.",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Grab the blue rounded-bottom cup, then place it onto the grainy texture coaster.",
+        "unseen": "Place the small smooth cup carefully onto the light gray coaster"
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Direct the blue rounded-bottom cup to the flat surface gray wooden coaster and let it rest.",
+        "unseen": "Place the small smooth cup onto the light gray coaster"
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Set the cup with smooth plastic surface on the wooden coaster using the arm.",
+        "unseen": "Place the small smooth cup onto the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Use an arm to drop the rounded base blue cup on the flat round wooden coaster",
+        "unseen": "Place the blue cup onto the light gray coaster gently."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Make sure the cup with light blue color ends up on the wooden coaster.",
+        "unseen": "Place the blue cup onto the small drink-protecting wooden coaster gently."
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Slide the plastic cup for drinks gently onto the round coaster with light streaks via the arm.",
+        "unseen": "Use arm to set the handheld round blue cup on the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Drop the blue rounded-bottom cup on top of the round coaster.",
+        "unseen": "Use arm to set the small smooth cup on the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Position the medium-sized plastic blue cup above and drop it on the wooden coaster",
+        "unseen": "Set the small smooth cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Slide the smooth blue cup for liquids onto the coaster with circular shape",
+        "unseen": "Place the blue cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Move the plastic cup for drinks to the coaster made of smooth wood",
+        "unseen": "Set the small smooth cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Drop the blue rounded-bottom cup firmly on the round coaster using arm",
+        "unseen": "Place the blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Set the cup with light blue color down on the flat round wooden coaster",
+        "unseen": "Set the handheld round blue cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Move the cup for holding liquids to the smooth round palm-sized coaster and set it down.",
+        "unseen": "Use arm to set the blue cup on the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Pick the smooth blue drinking cup up and drop it on the light gray round grainy coaster.",
+        "unseen": "Set the handheld round blue cup down on the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Use the arm to position the medium blue cylindrical cup onto the smooth round palm-sized coaster.",
+        "unseen": "Set the blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Set the plastic cup for drinks onto the grainy texture coaster using the arm.",
+        "unseen": "Place the handheld round blue cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Lift the medium-sized plastic blue cup up and drop it on the grainy texture coaster.",
+        "unseen": "Place the blue cup onto the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Set the cup for holding liquids carefully onto the coaster with circular shape",
+        "unseen": "Set the small smooth cup down on the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Use the arm to position the cup with smooth plastic surface on the round coaster with light streaks.",
+        "unseen": "Place the blue cup carefully onto the light gray coaster"
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Using the arm, align the blue rounded-bottom cup over the coaster made of smooth wood",
+        "unseen": "Place the small smooth cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Position the medium blue cylindrical cup on the light gray round grainy coaster with the arm.",
+        "unseen": "Set the handheld round blue cup down on the light gray coaster."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Use the arm to put the cup with smooth plastic surface onto the coaster made of smooth wood.",
+        "unseen": "Place the small smooth cup onto the disc-shaped light gray coaster gently."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Using the arm, align the cup for holding liquids over the flat round wooden coaster",
+        "unseen": "Place the handheld round blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Direct the smooth blue drinking cup to the small coaster with grain texture and let it rest.",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Stick the smooth blue cup for liquids onto the smooth round palm-sized coaster using the arm.",
+        "unseen": "Set the blue cup on top of the light gray coaster."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Grab the cup with smooth plastic surface and place it on the smooth round palm-sized coaster.",
+        "unseen": "Set the small smooth cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Move the medium blue cylindrical cup using the arm onto the light gray round grainy coaster.",
+        "unseen": "Set the handheld round blue cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Use arm to place the plastic cup for drinks on the round coaster with light streaks",
+        "unseen": "Set the handheld round blue cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Lift the medium-sized plastic blue cup and stick it onto the grainy texture coaster.",
+        "unseen": "Set the handheld round blue cup down on the light gray coaster."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Set the cup with smooth plastic surface down on the flat surface gray wooden coaster",
+        "unseen": "Place the blue cup onto the light gray coaster gently."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Drop the rounded base blue cup firmly on the smooth round palm-sized coaster using arm",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Align the medium-sized plastic blue cup and set it down on the grainy texture coaster",
+        "unseen": "Set the small smooth cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Set the smooth blue drinking cup securely on the light gray streaked wooden coaster using the arm.",
+        "unseen": "Set the blue cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Using the arm, slide the medium blue cylindrical cup onto the light gray streaked wooden coaster.",
+        "unseen": "Set the small smooth cup down on the light gray coaster."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Lift the medium blue cylindrical cup and place it onto the round coaster with light streaks.",
+        "unseen": "Set the blue cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100090,
+      "instructions": {
+        "seen": "Pick the cup with smooth plastic surface up and drop it on the coaster made of smooth wood.",
+        "unseen": "Place the small smooth cup onto the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100091,
+      "instructions": {
+        "seen": "Use an arm to drop the cylindrical light blue cup on the flat round wooden coaster.",
+        "unseen": "Place the handheld round blue cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Position the medium-sized plastic blue cup above and drop it on the wooden coaster",
+        "unseen": "Set the small smooth cup on top of the light gray coaster."
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Set the cup for holding liquids down on the coaster with circular shape",
+        "unseen": "Use arm to set the handheld round blue cup on the light gray coaster"
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Use an arm to drop the rounded base blue cup on the wooden coaster.",
+        "unseen": "Place the blue cup onto the light gray coaster"
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Move the plastic cup for drinks using the arm onto the wooden coaster.",
+        "unseen": "Pick the handheld round blue cup and position it on the light gray coaster"
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Grab the cup with smooth plastic surface and set it onto the wooden coaster.",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster gently."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Set the plastic cup for drinks down on the wooden coaster",
+        "unseen": "Pick the blue cup and position it on the light gray coaster"
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Lift the light blue plastic cup and stick it onto the light gray streaked wooden coaster.",
+        "unseen": "Place the blue cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Lift the smooth blue cup for liquids up and drop it on the small coaster with grain texture.",
+        "unseen": "Place the blue cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Set the blue rounded-bottom cup onto the coaster made of smooth wood using the arm.",
+        "unseen": "Place the small smooth cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Lift the smooth blue cup for liquids up and drop it on the light gray round grainy coaster.",
+        "unseen": "Set the handheld round blue cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100107,
+      "instructions": {
+        "seen": "Using the arm, drop the medium blue cylindrical cup onto the small coaster with grain texture.",
+        "unseen": "Place the handheld round blue cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100108,
+      "instructions": {
+        "seen": "Position the cup with light blue color above and drop it on the flat surface gray wooden coaster",
+        "unseen": "Set the handheld round blue cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100109,
+      "instructions": {
+        "seen": "Stick the light blue plastic cup onto the flat surface gray wooden coaster using the arm",
+        "unseen": "Set the small smooth cup down on the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100110,
+      "instructions": {
+        "seen": "Position the cylindrical light blue cup on the smooth round palm-sized coaster with the arm.",
+        "unseen": "Set the small smooth cup on top of the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100112,
+      "instructions": {
+        "seen": "Position the blue rounded-bottom cup above and drop it on the small coaster with grain texture",
+        "unseen": "Use arm to set the handheld round blue cup on the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100113,
+      "instructions": {
+        "seen": "Move the cup for holding liquids using the arm onto the coaster with circular shape.",
+        "unseen": "Place the blue cup onto the disc-shaped light gray coaster"
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100114,
+      "instructions": {
+        "seen": "Drop the cylindrical light blue cup firmly on the light gray streaked wooden coaster using arm",
+        "unseen": "Set the blue cup down on the disc-shaped light gray coaster."
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100115,
+      "instructions": {
+        "seen": "Use the arm to set the light blue plastic cup on the round coaster",
+        "unseen": "Place the handheld round blue cup onto the small drink-protecting wooden coaster"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100116,
+      "instructions": {
+        "seen": "Position the plastic cup for drinks carefully on the wooden coaster",
+        "unseen": "Set the small smooth cup on top of the small drink-protecting wooden coaster."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100117,
+      "instructions": {
+        "seen": "Use the arm to position the plastic cup for drinks onto the smooth round palm-sized coaster.",
+        "unseen": "Place the handheld round blue cup onto the light gray coaster."
+      }
+    }
+  ]
+}

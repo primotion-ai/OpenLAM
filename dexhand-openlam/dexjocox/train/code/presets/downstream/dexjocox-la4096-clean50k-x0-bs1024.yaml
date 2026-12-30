@@ -1,0 +1,9 @@
+defaults:
+- dexjocox-la4096-clean50k-bs1024
+- _self_
+la:
+  prediction_type: x0
+  normalization: train_moments_v1
+project:
+  wandb:
+    run_name: dexjocox-faas82-clean14b50k-la4096-linear-x0-16gpu-bs1024

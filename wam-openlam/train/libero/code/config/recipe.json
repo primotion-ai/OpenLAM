@@ -1,0 +1,30 @@
+{
+  "runtime": {
+    "training_steps": 10690,
+    "device_count": 16,
+    "micro_batch_per_device": 16,
+    "gradient_accumulation_steps": 1,
+    "seed": 42,
+    "warmup": 535,
+    "lr": 0.0001,
+    "min_lr": 1e-06,
+    "save_every": 1000,
+    "eval_every": 0,
+    "eval_samples": 0,
+    "workers": 12,
+    "backend": "cached_zero2",
+    "initial_lr": 0.0,
+    "speed_profile": "rba_cached_eager",
+    "gradient_checkpointing_layers": 30,
+    "context_padding_multiple": 128,
+    "lr_decay_steps": 10690
+  },
+  "objective": {
+    "video": 1.0,
+    "action": 1.0,
+    "la": 0.1
+  },
+  "data": {
+    "train_windows": 273465
+  }
+}

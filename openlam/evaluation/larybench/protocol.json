@@ -1,0 +1,121 @@
+{
+  "upstream_commit": "e7feaf1b72921ee2c34e489adb0f45faf356ecee",
+  "batch_per_gpu": 256,
+  "classification_gpus": 8,
+  "epochs": 20,
+  "tasks": [
+    {
+      "dataset": "calvin",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "mode": "absolute",
+      "probe": "mlp",
+      "metric": "val_seen.mse",
+      "stride": 5,
+      "epochs": 20,
+      "seed": 42,
+      "rows": {
+        "train": 197952,
+        "val": 11969
+      }
+    },
+    {
+      "dataset": "vlabench",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "mode": "absolute",
+      "probe": "mlp",
+      "metric": "val_seen.mse",
+      "stride": 5,
+      "epochs": 20,
+      "seed": 42,
+      "rows": {
+        "train": 84022,
+        "val": 28008
+      }
+    },
+    {
+      "dataset": "robocoin",
+      "splits": [
+        "seen_train",
+        "seen_val"
+      ],
+      "mode": "absolute",
+      "probe": "mlp",
+      "metric": "val_seen.mse",
+      "select_on": "seen_val",
+      "stride": 10,
+      "epochs": 20,
+      "seed": 42,
+      "rows": {
+        "seen_train": 100956,
+        "seen_val": 33652
+      }
+    },
+    {
+      "dataset": "human_1st",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "classes": 123,
+      "rows": {
+        "train": 456607,
+        "val": 195690
+      },
+      "mode": "classification",
+      "metric": "official_val.accuracy_percent",
+      "epochs": 20
+    },
+    {
+      "dataset": "robot_1st",
+      "display_name": "Composite Robot",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "classes": 54,
+      "rows": {
+        "train": 376896,
+        "val": 161527
+      },
+      "mode": "classification",
+      "metric": "official_val.accuracy_percent",
+      "epochs": 20
+    },
+    {
+      "dataset": "agibotbeta",
+      "display_name": "AgiBotWorld-Beta action regression",
+      "splits": [
+        "seen_train",
+        "seen_val"
+      ],
+      "rows": {
+        "seen_train": 84162,
+        "seen_val": 28054
+      },
+      "mode": "absolute",
+      "probe": "mlp",
+      "metric": "val_seen.mse",
+      "select_on": "seen_val",
+      "stride": 45,
+      "epochs": 20,
+      "seed": 42
+    }
+  ],
+  "direct": [
+    "EgoDex",
+    "SSv2"
+  ],
+  "nested": [
+    "EPIC-KITCHENS",
+    "HoloAssist",
+    "Ego4D",
+    "TACO",
+    "AgiBotWorld-Beta"
+  ]
+}

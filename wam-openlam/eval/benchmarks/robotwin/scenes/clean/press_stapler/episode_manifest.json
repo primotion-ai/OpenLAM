@@ -1,0 +1,807 @@
+{
+  "benchmark": "robotwin",
+  "task": "press_stapler",
+  "mode": "demo_clean",
+  "entries": [
+    {
+      "episode": 0,
+      "seed": 100000,
+      "instructions": {
+        "seen": "Press on the handy blue stapler with metal parts to activate it.",
+        "unseen": "Press the stapler the rectangular stapler with curved corners with the arm the left arm."
+      }
+    },
+    {
+      "episode": 1,
+      "seed": 100002,
+      "instructions": {
+        "seen": "Apply one arm the left arm to press the manual stapler with black base firmly.",
+        "unseen": "Press down on the red plastic stapler with the left arm"
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 100003,
+      "instructions": {
+        "seen": "Apply pressure to the handheld stapler with the right arm.",
+        "unseen": "Use the right arm to press down on the plastic stapler."
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 100004,
+      "instructions": {
+        "seen": "Use your arm the left arm to push the red top black bottom stapler down.",
+        "unseen": "Use the left arm to press the paper stapler with curved handle."
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 100005,
+      "instructions": {
+        "seen": "Press the stapler with metallic staple slot firmly to staple",
+        "unseen": "Push the paper stapler with curved handle down with one arm the right arm."
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 100006,
+      "instructions": {
+        "seen": "Press down on the compact black stapler until it functions.",
+        "unseen": "Press the stapler the black stapler with the arm the right arm."
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 100007,
+      "instructions": {
+        "seen": "Apply pressure on the blue rectangular stapler with curves until it works.",
+        "unseen": "Use the left arm to press the blue and white stapler."
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 100009,
+      "instructions": {
+        "seen": "Push down forcefully on the stapler the plastic stapler with metal on base.",
+        "unseen": "Press the small stapler with simple design firmly using your arm."
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 100010,
+      "instructions": {
+        "seen": "Use one arm the right arm to press the simple stapler.",
+        "unseen": "Press down on the rectangular stapler with curved corners with the right arm"
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 100011,
+      "instructions": {
+        "seen": "Press down on the stapler the compact red stapler with silver accents firmly.",
+        "unseen": "Use the right arm to press the stapler the stapler with smooth plastic body."
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 100012,
+      "instructions": {
+        "seen": "Press the stapler the handy blue stapler with metal parts using an arm the right arm.",
+        "unseen": "Use the right arm to press down on the blue and white stapler."
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 100013,
+      "instructions": {
+        "seen": "Apply force to the small lightweight blue stapler to staple.",
+        "unseen": "Press the plastic stapler firmly using your arm."
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 100014,
+      "instructions": {
+        "seen": "Press down on the stapler the blue stapler firmly.",
+        "unseen": "Press down on the hand-size bright blue stapler with the right arm."
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 100015,
+      "instructions": {
+        "seen": "Press the handheld stapler to staple the sheets together.",
+        "unseen": "Press down on the blue stapler with smooth finish with the right arm."
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 100016,
+      "instructions": {
+        "seen": "Press the desk stapler with red body to staple the sheets together.",
+        "unseen": "Use the left arm to press the stapler the paper stapler with curved handle."
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 100017,
+      "instructions": {
+        "seen": "Press the handheld stapler until it works",
+        "unseen": "Press down on the white stapler firmly using the right arm."
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 100018,
+      "instructions": {
+        "seen": "Press down on the simple stapler until it functions.",
+        "unseen": "Use the left arm to press on the blue and white stapler"
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 100019,
+      "instructions": {
+        "seen": "Push down on the stapler the metal and plastic stapler.",
+        "unseen": "Use the right arm to press on the plastic stapler"
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 100020,
+      "instructions": {
+        "seen": "Lower the black stapler with curved top using an arm",
+        "unseen": "Use the left arm to press the stapler the palm-sized black stapler."
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 100021,
+      "instructions": {
+        "seen": "Use your the left arm to press the stapler the stapler for stapling paper.",
+        "unseen": "Press down on the plastic stapler with the left arm"
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 100023,
+      "instructions": {
+        "seen": "Push the plastic stapler with metallic interior down firmly.",
+        "unseen": "Use the right arm to press down on the rectangular stapler with curved corners."
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 100024,
+      "instructions": {
+        "seen": "Apply pressure to the blue stapler for paper fastening with the left arm.",
+        "unseen": "Press down on the rectangular stapler with curved corners firmly using the left arm."
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 100025,
+      "instructions": {
+        "seen": "Push down on the blue stapler to staple papers.",
+        "unseen": "Press down on the blue stapler for holding papers with the left arm"
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 100026,
+      "instructions": {
+        "seen": "Apply force to the curved black stapler with the left arm",
+        "unseen": "Press the black stapler firmly using your arm."
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 100027,
+      "instructions": {
+        "seen": "Operate the small stapler by pressing it with the left arm.",
+        "unseen": "Push the plastic stapler down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 100028,
+      "instructions": {
+        "seen": "Press the stapler with rectangular silver mechanism until it works",
+        "unseen": "Press down on the shiny red plastic stapler with the left arm."
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 100029,
+      "instructions": {
+        "seen": "Push down on the stapler the red top black bottom stapler.",
+        "unseen": "Press the stapler the paper stapler with curved handle with the arm the left arm."
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 100030,
+      "instructions": {
+        "seen": "Push the top of the black stapler with shiny interior down",
+        "unseen": "Use the right arm to press on the metal and plastic stapler"
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 100031,
+      "instructions": {
+        "seen": "Press down on the stapler the curved blue and silver stapler firmly.",
+        "unseen": "Press down on the small hand-sized stapler with the left arm"
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 100033,
+      "instructions": {
+        "seen": "Use your the left arm to press the stapler the office stapler with plastic and metal parts.",
+        "unseen": "Use the left arm to press the red plastic stapler."
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 100034,
+      "instructions": {
+        "seen": "Press on the stapler for stapling paper to activate it.",
+        "unseen": "Press down on the plastic stapler firmly using the left arm."
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 100035,
+      "instructions": {
+        "seen": "Push the red stapler down firmly.",
+        "unseen": "Use the right arm to press down on the stapler with smooth plastic body."
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 100036,
+      "instructions": {
+        "seen": "Press the blue stapler until it works",
+        "unseen": "Use the right arm to press down on the small hand-sized stapler."
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 100037,
+      "instructions": {
+        "seen": "Press the compact red stapler with silver accents until it works",
+        "unseen": "Press the stapler the stapler with smooth plastic body with the arm the right arm."
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 100038,
+      "instructions": {
+        "seen": "Push the stapler the red top black bottom stapler to operate it.",
+        "unseen": "Use the left arm to press on the red plastic stapler"
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 100039,
+      "instructions": {
+        "seen": "Press the paper stapler with silver tray to complete the task.",
+        "unseen": "Press down on the white stapler with the left arm."
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 100041,
+      "instructions": {
+        "seen": "Press the stapler the desk stapler with red body using an arm the left arm.",
+        "unseen": "Press the stapler the paper stapler with curved handle with the arm the left arm."
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 100042,
+      "instructions": {
+        "seen": "Place pressure on the plastic stapler with metal top to staple.",
+        "unseen": "Press down on the stapler with smooth plastic body with the left arm"
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 100043,
+      "instructions": {
+        "seen": "Use one arm the left arm to press the red stapler for binding papers.",
+        "unseen": "Push the stapler with smooth plastic body down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 100044,
+      "instructions": {
+        "seen": "Apply pressure to the compact black stapler with the right arm.",
+        "unseen": "Use the right arm to press the metal and plastic stapler."
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 100045,
+      "instructions": {
+        "seen": "Push down on the stapler with rectangular silver mechanism to staple papers.",
+        "unseen": "Press down on the stapler with smooth plastic body firmly using the left arm."
+      }
+    },
+    {
+      "episode": 41,
+      "seed": 100046,
+      "instructions": {
+        "seen": "Apply pressure to the stapler with orange button firmly",
+        "unseen": "Push the compact stapler down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 42,
+      "seed": 100047,
+      "instructions": {
+        "seen": "Operate the black stapler with shiny interior by pressing it with the right arm.",
+        "unseen": "Press down on the black stapler with the right arm"
+      }
+    },
+    {
+      "episode": 43,
+      "seed": 100048,
+      "instructions": {
+        "seen": "Press the stapler the manual blue stapler using an arm the right arm.",
+        "unseen": "Press the small stapler with simple design firmly using your arm."
+      }
+    },
+    {
+      "episode": 44,
+      "seed": 100049,
+      "instructions": {
+        "seen": "Push the handheld red stapler until it staples.",
+        "unseen": "Press down on the stapler with silver metal top with the left arm."
+      }
+    },
+    {
+      "episode": 45,
+      "seed": 100050,
+      "instructions": {
+        "seen": "Push the stapler the stapler for fastening papers with the left arm.",
+        "unseen": "Use the left arm to press down on the paper stapler with curved handle."
+      }
+    },
+    {
+      "episode": 46,
+      "seed": 100051,
+      "instructions": {
+        "seen": "Apply force to the plastic and metal stapler with the left arm",
+        "unseen": "Press down on the compact stapler firmly using the left arm."
+      }
+    },
+    {
+      "episode": 47,
+      "seed": 100052,
+      "instructions": {
+        "seen": "Press the curved black stapler to staple the sheets together.",
+        "unseen": "Press down on the palm-sized black stapler with the right arm"
+      }
+    },
+    {
+      "episode": 48,
+      "seed": 100053,
+      "instructions": {
+        "seen": "Use one arm the right arm to press the black stapler with rectangular base.",
+        "unseen": "Push the palm-sized black stapler down with one arm the right arm."
+      }
+    },
+    {
+      "episode": 49,
+      "seed": 100054,
+      "instructions": {
+        "seen": "Apply pressure on the small black stapler with metal core until it works.",
+        "unseen": "Press down on the metal and plastic stapler with the right arm."
+      }
+    },
+    {
+      "episode": 50,
+      "seed": 100055,
+      "instructions": {
+        "seen": "Lower the left arm onto the stapler the small office stapler.",
+        "unseen": "Press down on the compact stapler with the left arm."
+      }
+    },
+    {
+      "episode": 51,
+      "seed": 100056,
+      "instructions": {
+        "seen": "Apply one arm the left arm to press the stapler with orange top lever firmly.",
+        "unseen": "Press down on the compact stapler with the left arm"
+      }
+    },
+    {
+      "episode": 52,
+      "seed": 100057,
+      "instructions": {
+        "seen": "Apply enough force to the curved red stapler to press it.",
+        "unseen": "Press down on the stapler with smooth plastic body firmly using the left arm."
+      }
+    },
+    {
+      "episode": 53,
+      "seed": 100058,
+      "instructions": {
+        "seen": "Push the stapler with black top section down completely",
+        "unseen": "Push the blue stapler with smooth finish down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 54,
+      "seed": 100059,
+      "instructions": {
+        "seen": "Press down on the stapler the black stapler with curved top firmly.",
+        "unseen": "Push the black stapler down with one arm the right arm."
+      }
+    },
+    {
+      "episode": 55,
+      "seed": 100060,
+      "instructions": {
+        "seen": "Push down hard on the small lightweight blue stapler with the right arm.",
+        "unseen": "Use the right arm to press on the blue stapler with smooth finish"
+      }
+    },
+    {
+      "episode": 56,
+      "seed": 100061,
+      "instructions": {
+        "seen": "Firmly push the handheld red stapler using the left arm to operate it.",
+        "unseen": "Use the left arm to press on the stapler with silver metal top"
+      }
+    },
+    {
+      "episode": 57,
+      "seed": 100062,
+      "instructions": {
+        "seen": "Push the small black stapler with metal core until it staples.",
+        "unseen": "Press the metal and plastic stapler firmly using your arm."
+      }
+    },
+    {
+      "episode": 58,
+      "seed": 100063,
+      "instructions": {
+        "seen": "Press the compact blue stapler until it works",
+        "unseen": "Press down on the blue stapler with smooth finish with the left arm"
+      }
+    },
+    {
+      "episode": 59,
+      "seed": 100064,
+      "instructions": {
+        "seen": "Push the paper stapler with silver tray using one arm",
+        "unseen": "Press the stapler the white stapler with the arm the right arm."
+      }
+    },
+    {
+      "episode": 60,
+      "seed": 100065,
+      "instructions": {
+        "seen": "Press the black stapler with smooth finish firmly to staple",
+        "unseen": "Use the right arm to press down on the palm-sized black stapler."
+      }
+    },
+    {
+      "episode": 61,
+      "seed": 100066,
+      "instructions": {
+        "seen": "Apply pressure to the stapler with smooth blue finish firmly",
+        "unseen": "Press the stapler the small hand-sized stapler with the arm the right arm."
+      }
+    },
+    {
+      "episode": 62,
+      "seed": 100067,
+      "instructions": {
+        "seen": "Place pressure on the red stapler with black base to staple.",
+        "unseen": "Use the right arm to press on the red plastic stapler"
+      }
+    },
+    {
+      "episode": 63,
+      "seed": 100068,
+      "instructions": {
+        "seen": "Push down on the stapler the metallic stapler with red body.",
+        "unseen": "Press the stapler the stapler with smooth plastic body with the arm the left arm."
+      }
+    },
+    {
+      "episode": 64,
+      "seed": 100069,
+      "instructions": {
+        "seen": "Push down forcefully on the stapler the stapler for stapling paper.",
+        "unseen": "Press the blue stapler with smooth finish firmly using your arm."
+      }
+    },
+    {
+      "episode": 65,
+      "seed": 100070,
+      "instructions": {
+        "seen": "Simply press the stapler the blue stapler with ergonomic curve downward.",
+        "unseen": "Press down on the blue stapler for holding papers with the right arm"
+      }
+    },
+    {
+      "episode": 66,
+      "seed": 100071,
+      "instructions": {
+        "seen": "Engage the compact stapler with smooth surface by using the right arm to press it.",
+        "unseen": "Press down on the blue stapler for holding papers firmly using the right arm."
+      }
+    },
+    {
+      "episode": 67,
+      "seed": 100072,
+      "instructions": {
+        "seen": "Apply force to the black stapler with shiny interior with the left arm",
+        "unseen": "Press the stapler the metal and plastic stapler with the arm the left arm."
+      }
+    },
+    {
+      "episode": 68,
+      "seed": 100073,
+      "instructions": {
+        "seen": "Press the red plastic stapler with smooth top to staple the sheets together.",
+        "unseen": "Press down on the red plastic stapler with the left arm."
+      }
+    },
+    {
+      "episode": 69,
+      "seed": 100074,
+      "instructions": {
+        "seen": "Push down on the handheld black stapler firmly.",
+        "unseen": "Use the right arm to press down on the metal and plastic stapler."
+      }
+    },
+    {
+      "episode": 70,
+      "seed": 100075,
+      "instructions": {
+        "seen": "Push down firmly on the manual stapler with black base to complete.",
+        "unseen": "Press the stapler the red plastic stapler with the arm the right arm."
+      }
+    },
+    {
+      "episode": 71,
+      "seed": 100076,
+      "instructions": {
+        "seen": "Firmly press the paper stapler with silver tray using an arm.",
+        "unseen": "Push the white stapler down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 72,
+      "seed": 100077,
+      "instructions": {
+        "seen": "Push down on the small black stapler with metal core firmly.",
+        "unseen": "Use the right arm to press down on the palm-sized black stapler."
+      }
+    },
+    {
+      "episode": 73,
+      "seed": 100078,
+      "instructions": {
+        "seen": "Apply one arm the left arm to press the small lightweight blue stapler firmly.",
+        "unseen": "Press down on the blue stapler with smooth finish with the left arm"
+      }
+    },
+    {
+      "episode": 74,
+      "seed": 100079,
+      "instructions": {
+        "seen": "Use your the right arm to press the stapler the compact stapler with smooth surface.",
+        "unseen": "Press the blue stapler for holding papers firmly using your arm."
+      }
+    },
+    {
+      "episode": 75,
+      "seed": 100080,
+      "instructions": {
+        "seen": "Push down on the modern design stapler to staple papers.",
+        "unseen": "Use the right arm to press the stapler the white stapler."
+      }
+    },
+    {
+      "episode": 76,
+      "seed": 100081,
+      "instructions": {
+        "seen": "Lower the right arm onto the stapler the black stapler for joining pages.",
+        "unseen": "Press the black stapler firmly using your arm."
+      }
+    },
+    {
+      "episode": 77,
+      "seed": 100082,
+      "instructions": {
+        "seen": "Push the top of the red top black bottom stapler down",
+        "unseen": "Press the stapler the red plastic stapler with the arm the right arm."
+      }
+    },
+    {
+      "episode": 78,
+      "seed": 100083,
+      "instructions": {
+        "seen": "Apply pressure to the stapler with blue plastic handle with the left arm.",
+        "unseen": "Press the stapler the hand-size bright blue stapler with the arm the left arm."
+      }
+    },
+    {
+      "episode": 79,
+      "seed": 100084,
+      "instructions": {
+        "seen": "Apply pressure to the stapler for fastening papers firmly",
+        "unseen": "Push the red plastic stapler down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 80,
+      "seed": 100085,
+      "instructions": {
+        "seen": "Press the stapler for fastening papers firmly to staple",
+        "unseen": "Press down on the white stapler with the left arm"
+      }
+    },
+    {
+      "episode": 81,
+      "seed": 100086,
+      "instructions": {
+        "seen": "Apply force to the stapler for fastening papers to staple.",
+        "unseen": "Press the stapler the compact stapler with the arm the right arm."
+      }
+    },
+    {
+      "episode": 82,
+      "seed": 100087,
+      "instructions": {
+        "seen": "Apply pressure to the red plastic stapler with smooth top using one arm the left arm.",
+        "unseen": "Press the stapler the paper stapler with curved handle with the arm the left arm."
+      }
+    },
+    {
+      "episode": 83,
+      "seed": 100088,
+      "instructions": {
+        "seen": "Firmly press down on the plastic stapler with silver mechanism to staple.",
+        "unseen": "Press the stapler the rectangular stapler with curved corners with the arm the left arm."
+      }
+    },
+    {
+      "episode": 84,
+      "seed": 100089,
+      "instructions": {
+        "seen": "Press the handheld blue and silver stapler downward using your arm the left arm.",
+        "unseen": "Press the small stapler with simple design firmly using your arm."
+      }
+    },
+    {
+      "episode": 85,
+      "seed": 100092,
+      "instructions": {
+        "seen": "Push the black stapler with rectangular base until it staples.",
+        "unseen": "Use the right arm to press the stapler the metal and plastic stapler."
+      }
+    },
+    {
+      "episode": 86,
+      "seed": 100093,
+      "instructions": {
+        "seen": "Apply pressure to the red stapler with black base firmly",
+        "unseen": "Use the right arm to press on the red plastic stapler"
+      }
+    },
+    {
+      "episode": 87,
+      "seed": 100094,
+      "instructions": {
+        "seen": "Push down on the stapler the blue stapler.",
+        "unseen": "Press down on the rectangular stapler with curved corners with the left arm"
+      }
+    },
+    {
+      "episode": 88,
+      "seed": 100095,
+      "instructions": {
+        "seen": "Use your arm the left arm to push the stapler with blue plastic handle down.",
+        "unseen": "Push the hand-size bright blue stapler down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 89,
+      "seed": 100096,
+      "instructions": {
+        "seen": "Use one arm the left arm to press the plastic stapler with metallic interior.",
+        "unseen": "Press the stapler the blue and white stapler with the arm the left arm."
+      }
+    },
+    {
+      "episode": 90,
+      "seed": 100097,
+      "instructions": {
+        "seen": "Lower the right arm onto the stapler the stapler with orange button.",
+        "unseen": "Use the right arm to press the compact stapler."
+      }
+    },
+    {
+      "episode": 91,
+      "seed": 100098,
+      "instructions": {
+        "seen": "Push the bright blue smooth stapler down completely",
+        "unseen": "Press down on the blue and white stapler with the right arm"
+      }
+    },
+    {
+      "episode": 92,
+      "seed": 100099,
+      "instructions": {
+        "seen": "Press the stapler the small handheld stapler using an arm the left arm.",
+        "unseen": "Push the paper stapler with curved handle down with one arm the left arm."
+      }
+    },
+    {
+      "episode": 93,
+      "seed": 100100,
+      "instructions": {
+        "seen": "Apply pressure to the curved red stapler firmly",
+        "unseen": "Use the right arm to press the shiny red plastic stapler."
+      }
+    },
+    {
+      "episode": 94,
+      "seed": 100101,
+      "instructions": {
+        "seen": "Apply pressure to the small office stapler with the left arm.",
+        "unseen": "Press down on the white stapler with the left arm"
+      }
+    },
+    {
+      "episode": 95,
+      "seed": 100102,
+      "instructions": {
+        "seen": "Push down on the stapler the stapler with white metallic components.",
+        "unseen": "Use the right arm to press down on the plastic stapler."
+      }
+    },
+    {
+      "episode": 96,
+      "seed": 100103,
+      "instructions": {
+        "seen": "Engage the office stapler with plastic and metal parts by using the left arm to press it.",
+        "unseen": "Press down on the paper stapler with curved handle with the left arm"
+      }
+    },
+    {
+      "episode": 97,
+      "seed": 100104,
+      "instructions": {
+        "seen": "Simply press the stapler the black stapler with curved top downward.",
+        "unseen": "Press down on the palm-sized black stapler with the right arm"
+      }
+    },
+    {
+      "episode": 98,
+      "seed": 100105,
+      "instructions": {
+        "seen": "Apply enough force to the white stapler with rounded design to press it.",
+        "unseen": "Press the white stapler firmly using your arm."
+      }
+    },
+    {
+      "episode": 99,
+      "seed": 100106,
+      "instructions": {
+        "seen": "Engage the black stapler with curved top by using the left arm to press it.",
+        "unseen": "Use the left arm to press the stapler the metal and plastic stapler."
+      }
+    }
+  ]
+}

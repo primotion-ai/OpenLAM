@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openlam"
+version = "0.2.0.dev0"
+description = "OpenLAM latent action pretraining, evaluation and adaptations for video and robot policies"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.7", "numpy>=1.26", "einops>=0.7", "safetensors>=0.5", "Pillow>=10"]
+
+[project.optional-dependencies]
+lary = [
+    "accelerate",
+    "decord",
+    "diffusers",
+    "huggingface_hub>=0.25",
+    "matplotlib",
+    "opencv-python-headless",
+    "pandas",
+    "prettytable",
+    "PyYAML",
+    "scikit-learn",
+    "seaborn",
+    "timm",
+    "wandb",
+]
+world = ["av", "diffusers>=0.33", "accelerate", "scipy", "torchvision", "lpips"]
+test = ["pytest>=8"]
+wam = ["omegaconf>=2.3"]
+
+[tool.setuptools.package-dir]
+openlam = "openlam"
+evaluation = "openlam/_compat/evaluation"
+wan_openlam = "wm-openlam"
+wam_openlam = "openlam/_compat/wam_openlam"
+wuji_openlam = "dexhand-openlam/wuji"
+vla_openlam = "vla-openlam"
+dexhand_openlam = "dexhand-openlam/dexjocox/adapter"
+
+[tool.setuptools.package-data]
+"openlam.data" = ["*.json", "*.sha256"]
+"openlam.evaluation.larybench" = ["*.json", "stats/*.json", "*.sha256"]
+"wan_openlam" = ["*.json"]
+"wan_openlam.native" = ["LICENSE.txt"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["openlam/checks", "wm-openlam/checks", "dexhand-openlam/checks"]
+python_files = ["check_*.py"]

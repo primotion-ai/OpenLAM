@@ -1,0 +1,8467 @@
+{
+  "0": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 0,
+    "length": 214
+  },
+  "1": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 1,
+    "length": 284
+  },
+  "2": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 2,
+    "length": 345
+  },
+  "3": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 3,
+    "length": 285
+  },
+  "4": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 4,
+    "length": 278
+  },
+  "5": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 5,
+    "length": 240
+  },
+  "6": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 6,
+    "length": 279
+  },
+  "7": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 7,
+    "length": 272
+  },
+  "8": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 8,
+    "length": 259
+  },
+  "9": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 9,
+    "length": 302
+  },
+  "10": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 10,
+    "length": 383
+  },
+  "11": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 11,
+    "length": 218
+  },
+  "12": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 12,
+    "length": 279
+  },
+  "13": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 13,
+    "length": 285
+  },
+  "14": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 14,
+    "length": 257
+  },
+  "15": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 15,
+    "length": 242
+  },
+  "16": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 16,
+    "length": 248
+  },
+  "17": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 17,
+    "length": 249
+  },
+  "18": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 18,
+    "length": 276
+  },
+  "19": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 19,
+    "length": 249
+  },
+  "20": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 20,
+    "length": 359
+  },
+  "21": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 21,
+    "length": 264
+  },
+  "22": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 22,
+    "length": 263
+  },
+  "23": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 23,
+    "length": 455
+  },
+  "24": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 24,
+    "length": 241
+  },
+  "25": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 25,
+    "length": 255
+  },
+  "26": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 26,
+    "length": 296
+  },
+  "27": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 27,
+    "length": 234
+  },
+  "28": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 28,
+    "length": 195
+  },
+  "29": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 29,
+    "length": 288
+  },
+  "30": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 30,
+    "length": 284
+  },
+  "31": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 31,
+    "length": 241
+  },
+  "32": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 32,
+    "length": 229
+  },
+  "33": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 33,
+    "length": 259
+  },
+  "34": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 34,
+    "length": 449
+  },
+  "35": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 35,
+    "length": 353
+  },
+  "36": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 36,
+    "length": 240
+  },
+  "37": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 37,
+    "length": 246
+  },
+  "38": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 38,
+    "length": 261
+  },
+  "39": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 39,
+    "length": 288
+  },
+  "40": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 40,
+    "length": 228
+  },
+  "41": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 41,
+    "length": 236
+  },
+  "42": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 42,
+    "length": 244
+  },
+  "43": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 43,
+    "length": 272
+  },
+  "44": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 44,
+    "length": 267
+  },
+  "45": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 45,
+    "length": 267
+  },
+  "46": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 46,
+    "length": 409
+  },
+  "47": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 47,
+    "length": 182
+  },
+  "48": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 48,
+    "length": 278
+  },
+  "49": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 49,
+    "length": 308
+  },
+  "50": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 50,
+    "length": 290
+  },
+  "51": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 51,
+    "length": 404
+  },
+  "52": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 52,
+    "length": 237
+  },
+  "53": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 53,
+    "length": 242
+  },
+  "54": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 54,
+    "length": 401
+  },
+  "55": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 55,
+    "length": 178
+  },
+  "56": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 56,
+    "length": 310
+  },
+  "57": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 57,
+    "length": 368
+  },
+  "58": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 58,
+    "length": 253
+  },
+  "59": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 59,
+    "length": 224
+  },
+  "60": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 60,
+    "length": 250
+  },
+  "61": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 61,
+    "length": 180
+  },
+  "62": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 62,
+    "length": 251
+  },
+  "63": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 63,
+    "length": 248
+  },
+  "64": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 64,
+    "length": 189
+  },
+  "65": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 65,
+    "length": 255
+  },
+  "66": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 66,
+    "length": 248
+  },
+  "67": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 67,
+    "length": 388
+  },
+  "68": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 68,
+    "length": 289
+  },
+  "69": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 69,
+    "length": 292
+  },
+  "70": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 70,
+    "length": 416
+  },
+  "71": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 71,
+    "length": 312
+  },
+  "72": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 72,
+    "length": 271
+  },
+  "73": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 73,
+    "length": 450
+  },
+  "74": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 74,
+    "length": 264
+  },
+  "75": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 75,
+    "length": 240
+  },
+  "76": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 76,
+    "length": 278
+  },
+  "77": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 77,
+    "length": 300
+  },
+  "78": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 78,
+    "length": 271
+  },
+  "79": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 79,
+    "length": 274
+  },
+  "80": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 80,
+    "length": 239
+  },
+  "81": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 81,
+    "length": 174
+  },
+  "82": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 82,
+    "length": 290
+  },
+  "83": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 83,
+    "length": 292
+  },
+  "84": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 84,
+    "length": 247
+  },
+  "85": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 85,
+    "length": 292
+  },
+  "86": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 86,
+    "length": 421
+  },
+  "87": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 87,
+    "length": 263
+  },
+  "88": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 88,
+    "length": 269
+  },
+  "89": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 89,
+    "length": 229
+  },
+  "90": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 90,
+    "length": 223
+  },
+  "91": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 91,
+    "length": 258
+  },
+  "92": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 92,
+    "length": 280
+  },
+  "93": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 93,
+    "length": 235
+  },
+  "94": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 94,
+    "length": 257
+  },
+  "95": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 95,
+    "length": 242
+  },
+  "96": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 96,
+    "length": 280
+  },
+  "97": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 97,
+    "length": 249
+  },
+  "98": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 98,
+    "length": 285
+  },
+  "99": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 99,
+    "length": 288
+  },
+  "100": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 100,
+    "length": 392
+  },
+  "101": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 101,
+    "length": 278
+  },
+  "102": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 102,
+    "length": 317
+  },
+  "103": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 103,
+    "length": 184
+  },
+  "104": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 104,
+    "length": 189
+  },
+  "105": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 105,
+    "length": 237
+  },
+  "106": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 106,
+    "length": 436
+  },
+  "107": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 107,
+    "length": 237
+  },
+  "108": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 108,
+    "length": 242
+  },
+  "109": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 109,
+    "length": 167
+  },
+  "110": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 110,
+    "length": 246
+  },
+  "111": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 111,
+    "length": 202
+  },
+  "112": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 112,
+    "length": 263
+  },
+  "113": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 113,
+    "length": 247
+  },
+  "114": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 114,
+    "length": 266
+  },
+  "115": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 115,
+    "length": 373
+  },
+  "116": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 116,
+    "length": 262
+  },
+  "117": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 117,
+    "length": 258
+  },
+  "118": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 118,
+    "length": 268
+  },
+  "119": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 119,
+    "length": 247
+  },
+  "120": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 120,
+    "length": 236
+  },
+  "121": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 121,
+    "length": 292
+  },
+  "122": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 122,
+    "length": 276
+  },
+  "123": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 123,
+    "length": 317
+  },
+  "124": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 124,
+    "length": 219
+  },
+  "125": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 125,
+    "length": 242
+  },
+  "126": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 126,
+    "length": 293
+  },
+  "127": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 127,
+    "length": 190
+  },
+  "128": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 128,
+    "length": 254
+  },
+  "129": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 129,
+    "length": 250
+  },
+  "130": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 130,
+    "length": 228
+  },
+  "131": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 131,
+    "length": 237
+  },
+  "132": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 132,
+    "length": 312
+  },
+  "133": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 133,
+    "length": 181
+  },
+  "134": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 134,
+    "length": 262
+  },
+  "135": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 135,
+    "length": 250
+  },
+  "136": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 136,
+    "length": 172
+  },
+  "137": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 137,
+    "length": 317
+  },
+  "138": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 138,
+    "length": 220
+  },
+  "139": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 139,
+    "length": 286
+  },
+  "140": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 140,
+    "length": 312
+  },
+  "141": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 141,
+    "length": 173
+  },
+  "142": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 142,
+    "length": 300
+  },
+  "143": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 143,
+    "length": 419
+  },
+  "144": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 144,
+    "length": 284
+  },
+  "145": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 145,
+    "length": 255
+  },
+  "146": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 146,
+    "length": 278
+  },
+  "147": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 147,
+    "length": 199
+  },
+  "148": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 148,
+    "length": 289
+  },
+  "149": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 149,
+    "length": 373
+  },
+  "150": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 150,
+    "length": 298
+  },
+  "151": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 151,
+    "length": 217
+  },
+  "152": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 152,
+    "length": 226
+  },
+  "153": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 153,
+    "length": 255
+  },
+  "154": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 154,
+    "length": 244
+  },
+  "155": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 155,
+    "length": 267
+  },
+  "156": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 156,
+    "length": 255
+  },
+  "157": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 157,
+    "length": 224
+  },
+  "158": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 158,
+    "length": 211
+  },
+  "159": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 159,
+    "length": 165
+  },
+  "160": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 160,
+    "length": 258
+  },
+  "161": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 161,
+    "length": 323
+  },
+  "162": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 162,
+    "length": 272
+  },
+  "163": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 163,
+    "length": 241
+  },
+  "164": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 164,
+    "length": 310
+  },
+  "165": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 165,
+    "length": 256
+  },
+  "166": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 166,
+    "length": 321
+  },
+  "167": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 167,
+    "length": 248
+  },
+  "168": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 168,
+    "length": 203
+  },
+  "169": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 169,
+    "length": 287
+  },
+  "170": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 170,
+    "length": 277
+  },
+  "171": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 171,
+    "length": 261
+  },
+  "172": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 172,
+    "length": 258
+  },
+  "173": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 173,
+    "length": 300
+  },
+  "174": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 174,
+    "length": 244
+  },
+  "175": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 175,
+    "length": 235
+  },
+  "176": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 176,
+    "length": 275
+  },
+  "177": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 177,
+    "length": 244
+  },
+  "178": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 178,
+    "length": 260
+  },
+  "179": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 179,
+    "length": 410
+  },
+  "180": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 180,
+    "length": 199
+  },
+  "181": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 181,
+    "length": 261
+  },
+  "182": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 182,
+    "length": 285
+  },
+  "183": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 183,
+    "length": 303
+  },
+  "184": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 184,
+    "length": 239
+  },
+  "185": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 185,
+    "length": 269
+  },
+  "186": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 186,
+    "length": 343
+  },
+  "187": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 187,
+    "length": 362
+  },
+  "188": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 188,
+    "length": 270
+  },
+  "189": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 189,
+    "length": 252
+  },
+  "190": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 190,
+    "length": 233
+  },
+  "191": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 191,
+    "length": 165
+  },
+  "192": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 192,
+    "length": 230
+  },
+  "193": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 193,
+    "length": 265
+  },
+  "194": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 194,
+    "length": 466
+  },
+  "195": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 195,
+    "length": 281
+  },
+  "196": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 196,
+    "length": 269
+  },
+  "197": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 197,
+    "length": 301
+  },
+  "198": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 198,
+    "length": 235
+  },
+  "199": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 199,
+    "length": 250
+  },
+  "200": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 200,
+    "length": 343
+  },
+  "201": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 201,
+    "length": 243
+  },
+  "202": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 202,
+    "length": 232
+  },
+  "203": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 203,
+    "length": 243
+  },
+  "204": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 204,
+    "length": 398
+  },
+  "205": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 205,
+    "length": 238
+  },
+  "206": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 206,
+    "length": 244
+  },
+  "207": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 207,
+    "length": 240
+  },
+  "208": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 208,
+    "length": 250
+  },
+  "209": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 209,
+    "length": 169
+  },
+  "210": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 210,
+    "length": 286
+  },
+  "211": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 211,
+    "length": 277
+  },
+  "212": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 212,
+    "length": 220
+  },
+  "213": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 213,
+    "length": 184
+  },
+  "214": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 214,
+    "length": 388
+  },
+  "215": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 215,
+    "length": 247
+  },
+  "216": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 216,
+    "length": 232
+  },
+  "217": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 217,
+    "length": 271
+  },
+  "218": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 218,
+    "length": 245
+  },
+  "219": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 219,
+    "length": 267
+  },
+  "220": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 220,
+    "length": 275
+  },
+  "221": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 221,
+    "length": 274
+  },
+  "222": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 222,
+    "length": 243
+  },
+  "223": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 223,
+    "length": 227
+  },
+  "224": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 224,
+    "length": 235
+  },
+  "225": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 225,
+    "length": 257
+  },
+  "226": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 226,
+    "length": 248
+  },
+  "227": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 227,
+    "length": 167
+  },
+  "228": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 228,
+    "length": 167
+  },
+  "229": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 229,
+    "length": 216
+  },
+  "230": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 230,
+    "length": 278
+  },
+  "231": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 231,
+    "length": 266
+  },
+  "232": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 232,
+    "length": 272
+  },
+  "233": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 233,
+    "length": 265
+  },
+  "234": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 234,
+    "length": 255
+  },
+  "235": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 235,
+    "length": 247
+  },
+  "236": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 236,
+    "length": 279
+  },
+  "237": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 237,
+    "length": 264
+  },
+  "238": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 238,
+    "length": 340
+  },
+  "239": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 239,
+    "length": 323
+  },
+  "240": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 240,
+    "length": 289
+  },
+  "241": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 241,
+    "length": 274
+  },
+  "242": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 242,
+    "length": 215
+  },
+  "243": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 243,
+    "length": 299
+  },
+  "244": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 244,
+    "length": 246
+  },
+  "245": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 245,
+    "length": 258
+  },
+  "246": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 246,
+    "length": 277
+  },
+  "247": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 247,
+    "length": 250
+  },
+  "248": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 248,
+    "length": 235
+  },
+  "249": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 249,
+    "length": 233
+  },
+  "250": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 250,
+    "length": 261
+  },
+  "251": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 251,
+    "length": 234
+  },
+  "252": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 252,
+    "length": 232
+  },
+  "253": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 253,
+    "length": 275
+  },
+  "254": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 254,
+    "length": 227
+  },
+  "255": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 255,
+    "length": 291
+  },
+  "256": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 256,
+    "length": 288
+  },
+  "257": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 257,
+    "length": 298
+  },
+  "258": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 258,
+    "length": 172
+  },
+  "259": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 259,
+    "length": 228
+  },
+  "260": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 260,
+    "length": 367
+  },
+  "261": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 261,
+    "length": 197
+  },
+  "262": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 262,
+    "length": 228
+  },
+  "263": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 263,
+    "length": 307
+  },
+  "264": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 264,
+    "length": 286
+  },
+  "265": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 265,
+    "length": 252
+  },
+  "266": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 266,
+    "length": 240
+  },
+  "267": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 267,
+    "length": 232
+  },
+  "268": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 268,
+    "length": 229
+  },
+  "269": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 269,
+    "length": 269
+  },
+  "270": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 270,
+    "length": 457
+  },
+  "271": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 271,
+    "length": 281
+  },
+  "272": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 272,
+    "length": 272
+  },
+  "273": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 273,
+    "length": 322
+  },
+  "274": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 274,
+    "length": 230
+  },
+  "275": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 275,
+    "length": 265
+  },
+  "276": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 276,
+    "length": 291
+  },
+  "277": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 277,
+    "length": 238
+  },
+  "278": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 278,
+    "length": 261
+  },
+  "279": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 279,
+    "length": 162
+  },
+  "280": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 280,
+    "length": 239
+  },
+  "281": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 281,
+    "length": 281
+  },
+  "282": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 282,
+    "length": 268
+  },
+  "283": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 283,
+    "length": 408
+  },
+  "284": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 284,
+    "length": 272
+  },
+  "285": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 285,
+    "length": 295
+  },
+  "286": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 286,
+    "length": 277
+  },
+  "287": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 287,
+    "length": 218
+  },
+  "288": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 288,
+    "length": 341
+  },
+  "289": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 289,
+    "length": 246
+  },
+  "290": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 290,
+    "length": 150
+  },
+  "291": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 291,
+    "length": 245
+  },
+  "292": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 292,
+    "length": 312
+  },
+  "293": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 293,
+    "length": 305
+  },
+  "294": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 294,
+    "length": 241
+  },
+  "295": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 295,
+    "length": 271
+  },
+  "296": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 296,
+    "length": 254
+  },
+  "297": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 297,
+    "length": 236
+  },
+  "298": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 298,
+    "length": 170
+  },
+  "299": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 299,
+    "length": 189
+  },
+  "300": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 300,
+    "length": 237
+  },
+  "301": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 301,
+    "length": 236
+  },
+  "302": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 302,
+    "length": 252
+  },
+  "303": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 303,
+    "length": 244
+  },
+  "304": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 304,
+    "length": 306
+  },
+  "305": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 305,
+    "length": 243
+  },
+  "306": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 306,
+    "length": 505
+  },
+  "307": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 307,
+    "length": 330
+  },
+  "308": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 308,
+    "length": 336
+  },
+  "309": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 309,
+    "length": 264
+  },
+  "310": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 310,
+    "length": 257
+  },
+  "311": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 311,
+    "length": 186
+  },
+  "312": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 312,
+    "length": 256
+  },
+  "313": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 313,
+    "length": 193
+  },
+  "314": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 314,
+    "length": 383
+  },
+  "315": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 315,
+    "length": 233
+  },
+  "316": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 316,
+    "length": 396
+  },
+  "317": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 317,
+    "length": 300
+  },
+  "318": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 318,
+    "length": 290
+  },
+  "319": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 319,
+    "length": 237
+  },
+  "320": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 320,
+    "length": 244
+  },
+  "321": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 321,
+    "length": 240
+  },
+  "322": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 322,
+    "length": 240
+  },
+  "323": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 323,
+    "length": 266
+  },
+  "324": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 324,
+    "length": 307
+  },
+  "325": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 325,
+    "length": 265
+  },
+  "326": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 326,
+    "length": 244
+  },
+  "327": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 327,
+    "length": 235
+  },
+  "328": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 328,
+    "length": 271
+  },
+  "329": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 329,
+    "length": 252
+  },
+  "330": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 330,
+    "length": 255
+  },
+  "331": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 331,
+    "length": 267
+  },
+  "332": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 332,
+    "length": 246
+  },
+  "333": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 333,
+    "length": 238
+  },
+  "334": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 334,
+    "length": 265
+  },
+  "335": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 335,
+    "length": 288
+  },
+  "336": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 336,
+    "length": 276
+  },
+  "337": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 337,
+    "length": 227
+  },
+  "338": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 338,
+    "length": 221
+  },
+  "339": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 339,
+    "length": 373
+  },
+  "340": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 340,
+    "length": 282
+  },
+  "341": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 341,
+    "length": 389
+  },
+  "342": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 342,
+    "length": 415
+  },
+  "343": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 343,
+    "length": 242
+  },
+  "344": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 344,
+    "length": 254
+  },
+  "345": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 345,
+    "length": 295
+  },
+  "346": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 346,
+    "length": 275
+  },
+  "347": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 347,
+    "length": 282
+  },
+  "348": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 348,
+    "length": 208
+  },
+  "349": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 349,
+    "length": 176
+  },
+  "350": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 350,
+    "length": 278
+  },
+  "351": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 351,
+    "length": 265
+  },
+  "352": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 352,
+    "length": 282
+  },
+  "353": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 353,
+    "length": 261
+  },
+  "354": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 354,
+    "length": 222
+  },
+  "355": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 355,
+    "length": 237
+  },
+  "356": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 356,
+    "length": 342
+  },
+  "357": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 357,
+    "length": 256
+  },
+  "358": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 358,
+    "length": 250
+  },
+  "359": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 359,
+    "length": 342
+  },
+  "360": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 360,
+    "length": 246
+  },
+  "361": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 361,
+    "length": 301
+  },
+  "362": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 362,
+    "length": 260
+  },
+  "363": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 363,
+    "length": 275
+  },
+  "364": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 364,
+    "length": 174
+  },
+  "365": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 365,
+    "length": 267
+  },
+  "366": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 366,
+    "length": 180
+  },
+  "367": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 367,
+    "length": 225
+  },
+  "368": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 368,
+    "length": 169
+  },
+  "369": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 369,
+    "length": 207
+  },
+  "370": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 370,
+    "length": 247
+  },
+  "371": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 371,
+    "length": 251
+  },
+  "372": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 372,
+    "length": 259
+  },
+  "373": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 373,
+    "length": 312
+  },
+  "374": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 374,
+    "length": 173
+  },
+  "375": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 375,
+    "length": 255
+  },
+  "376": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 376,
+    "length": 458
+  },
+  "377": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 377,
+    "length": 229
+  },
+  "378": {
+    "variant": "libero_10_no_noops_1.0.0_lerobot",
+    "episode_id": 378,
+    "length": 252
+  },
+  "379": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 0,
+    "length": 112
+  },
+  "380": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 1,
+    "length": 155
+  },
+  "381": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 2,
+    "length": 150
+  },
+  "382": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 3,
+    "length": 177
+  },
+  "383": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 4,
+    "length": 218
+  },
+  "384": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 5,
+    "length": 112
+  },
+  "385": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 6,
+    "length": 90
+  },
+  "386": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 7,
+    "length": 123
+  },
+  "387": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 8,
+    "length": 270
+  },
+  "388": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 9,
+    "length": 90
+  },
+  "389": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 10,
+    "length": 114
+  },
+  "390": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 11,
+    "length": 81
+  },
+  "391": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 12,
+    "length": 135
+  },
+  "392": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 13,
+    "length": 103
+  },
+  "393": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 14,
+    "length": 92
+  },
+  "394": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 15,
+    "length": 111
+  },
+  "395": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 16,
+    "length": 104
+  },
+  "396": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 17,
+    "length": 113
+  },
+  "397": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 18,
+    "length": 101
+  },
+  "398": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 19,
+    "length": 100
+  },
+  "399": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 20,
+    "length": 136
+  },
+  "400": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 21,
+    "length": 138
+  },
+  "401": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 22,
+    "length": 104
+  },
+  "402": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 23,
+    "length": 110
+  },
+  "403": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 24,
+    "length": 177
+  },
+  "404": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 25,
+    "length": 116
+  },
+  "405": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 26,
+    "length": 138
+  },
+  "406": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 27,
+    "length": 84
+  },
+  "407": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 28,
+    "length": 170
+  },
+  "408": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 29,
+    "length": 184
+  },
+  "409": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 30,
+    "length": 185
+  },
+  "410": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 31,
+    "length": 131
+  },
+  "411": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 32,
+    "length": 193
+  },
+  "412": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 33,
+    "length": 119
+  },
+  "413": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 34,
+    "length": 107
+  },
+  "414": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 35,
+    "length": 202
+  },
+  "415": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 36,
+    "length": 94
+  },
+  "416": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 37,
+    "length": 199
+  },
+  "417": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 38,
+    "length": 93
+  },
+  "418": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 39,
+    "length": 97
+  },
+  "419": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 40,
+    "length": 99
+  },
+  "420": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 41,
+    "length": 142
+  },
+  "421": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 42,
+    "length": 136
+  },
+  "422": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 43,
+    "length": 87
+  },
+  "423": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 44,
+    "length": 100
+  },
+  "424": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 45,
+    "length": 91
+  },
+  "425": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 46,
+    "length": 154
+  },
+  "426": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 47,
+    "length": 103
+  },
+  "427": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 48,
+    "length": 101
+  },
+  "428": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 49,
+    "length": 156
+  },
+  "429": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 50,
+    "length": 184
+  },
+  "430": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 51,
+    "length": 99
+  },
+  "431": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 52,
+    "length": 106
+  },
+  "432": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 53,
+    "length": 104
+  },
+  "433": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 54,
+    "length": 105
+  },
+  "434": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 55,
+    "length": 106
+  },
+  "435": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 56,
+    "length": 100
+  },
+  "436": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 57,
+    "length": 105
+  },
+  "437": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 58,
+    "length": 141
+  },
+  "438": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 59,
+    "length": 86
+  },
+  "439": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 60,
+    "length": 96
+  },
+  "440": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 61,
+    "length": 85
+  },
+  "441": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 62,
+    "length": 77
+  },
+  "442": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 63,
+    "length": 143
+  },
+  "443": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 64,
+    "length": 143
+  },
+  "444": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 65,
+    "length": 96
+  },
+  "445": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 66,
+    "length": 99
+  },
+  "446": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 67,
+    "length": 100
+  },
+  "447": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 68,
+    "length": 90
+  },
+  "448": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 69,
+    "length": 92
+  },
+  "449": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 70,
+    "length": 249
+  },
+  "450": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 71,
+    "length": 92
+  },
+  "451": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 72,
+    "length": 90
+  },
+  "452": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 73,
+    "length": 93
+  },
+  "453": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 74,
+    "length": 85
+  },
+  "454": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 75,
+    "length": 116
+  },
+  "455": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 76,
+    "length": 95
+  },
+  "456": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 77,
+    "length": 98
+  },
+  "457": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 78,
+    "length": 105
+  },
+  "458": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 79,
+    "length": 91
+  },
+  "459": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 80,
+    "length": 84
+  },
+  "460": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 81,
+    "length": 96
+  },
+  "461": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 82,
+    "length": 129
+  },
+  "462": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 83,
+    "length": 199
+  },
+  "463": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 84,
+    "length": 143
+  },
+  "464": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 85,
+    "length": 90
+  },
+  "465": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 86,
+    "length": 227
+  },
+  "466": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 87,
+    "length": 93
+  },
+  "467": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 88,
+    "length": 167
+  },
+  "468": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 89,
+    "length": 92
+  },
+  "469": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 90,
+    "length": 140
+  },
+  "470": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 91,
+    "length": 107
+  },
+  "471": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 92,
+    "length": 169
+  },
+  "472": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 93,
+    "length": 125
+  },
+  "473": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 94,
+    "length": 127
+  },
+  "474": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 95,
+    "length": 103
+  },
+  "475": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 96,
+    "length": 92
+  },
+  "476": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 97,
+    "length": 97
+  },
+  "477": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 98,
+    "length": 94
+  },
+  "478": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 99,
+    "length": 136
+  },
+  "479": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 100,
+    "length": 87
+  },
+  "480": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 101,
+    "length": 109
+  },
+  "481": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 102,
+    "length": 91
+  },
+  "482": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 103,
+    "length": 92
+  },
+  "483": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 104,
+    "length": 89
+  },
+  "484": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 105,
+    "length": 164
+  },
+  "485": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 106,
+    "length": 199
+  },
+  "486": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 107,
+    "length": 87
+  },
+  "487": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 108,
+    "length": 88
+  },
+  "488": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 109,
+    "length": 94
+  },
+  "489": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 110,
+    "length": 195
+  },
+  "490": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 111,
+    "length": 124
+  },
+  "491": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 112,
+    "length": 96
+  },
+  "492": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 113,
+    "length": 86
+  },
+  "493": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 114,
+    "length": 97
+  },
+  "494": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 115,
+    "length": 199
+  },
+  "495": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 116,
+    "length": 92
+  },
+  "496": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 117,
+    "length": 128
+  },
+  "497": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 118,
+    "length": 128
+  },
+  "498": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 119,
+    "length": 190
+  },
+  "499": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 120,
+    "length": 93
+  },
+  "500": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 121,
+    "length": 92
+  },
+  "501": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 122,
+    "length": 96
+  },
+  "502": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 123,
+    "length": 170
+  },
+  "503": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 124,
+    "length": 204
+  },
+  "504": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 125,
+    "length": 75
+  },
+  "505": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 126,
+    "length": 99
+  },
+  "506": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 127,
+    "length": 132
+  },
+  "507": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 128,
+    "length": 103
+  },
+  "508": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 129,
+    "length": 103
+  },
+  "509": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 130,
+    "length": 164
+  },
+  "510": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 131,
+    "length": 113
+  },
+  "511": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 132,
+    "length": 90
+  },
+  "512": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 133,
+    "length": 102
+  },
+  "513": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 134,
+    "length": 79
+  },
+  "514": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 135,
+    "length": 103
+  },
+  "515": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 136,
+    "length": 146
+  },
+  "516": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 137,
+    "length": 137
+  },
+  "517": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 138,
+    "length": 169
+  },
+  "518": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 139,
+    "length": 109
+  },
+  "519": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 140,
+    "length": 187
+  },
+  "520": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 141,
+    "length": 79
+  },
+  "521": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 142,
+    "length": 102
+  },
+  "522": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 143,
+    "length": 84
+  },
+  "523": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 144,
+    "length": 202
+  },
+  "524": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 145,
+    "length": 102
+  },
+  "525": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 146,
+    "length": 146
+  },
+  "526": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 147,
+    "length": 178
+  },
+  "527": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 148,
+    "length": 103
+  },
+  "528": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 149,
+    "length": 93
+  },
+  "529": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 150,
+    "length": 88
+  },
+  "530": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 151,
+    "length": 106
+  },
+  "531": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 152,
+    "length": 96
+  },
+  "532": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 153,
+    "length": 88
+  },
+  "533": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 154,
+    "length": 113
+  },
+  "534": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 155,
+    "length": 188
+  },
+  "535": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 156,
+    "length": 220
+  },
+  "536": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 157,
+    "length": 85
+  },
+  "537": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 158,
+    "length": 126
+  },
+  "538": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 159,
+    "length": 221
+  },
+  "539": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 160,
+    "length": 179
+  },
+  "540": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 161,
+    "length": 107
+  },
+  "541": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 162,
+    "length": 150
+  },
+  "542": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 163,
+    "length": 196
+  },
+  "543": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 164,
+    "length": 123
+  },
+  "544": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 165,
+    "length": 102
+  },
+  "545": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 166,
+    "length": 98
+  },
+  "546": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 167,
+    "length": 100
+  },
+  "547": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 168,
+    "length": 136
+  },
+  "548": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 169,
+    "length": 186
+  },
+  "549": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 170,
+    "length": 103
+  },
+  "550": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 171,
+    "length": 99
+  },
+  "551": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 172,
+    "length": 80
+  },
+  "552": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 173,
+    "length": 140
+  },
+  "553": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 174,
+    "length": 144
+  },
+  "554": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 175,
+    "length": 127
+  },
+  "555": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 176,
+    "length": 130
+  },
+  "556": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 177,
+    "length": 93
+  },
+  "557": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 178,
+    "length": 112
+  },
+  "558": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 179,
+    "length": 91
+  },
+  "559": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 180,
+    "length": 182
+  },
+  "560": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 181,
+    "length": 184
+  },
+  "561": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 182,
+    "length": 151
+  },
+  "562": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 183,
+    "length": 136
+  },
+  "563": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 184,
+    "length": 98
+  },
+  "564": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 185,
+    "length": 99
+  },
+  "565": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 186,
+    "length": 92
+  },
+  "566": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 187,
+    "length": 127
+  },
+  "567": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 188,
+    "length": 86
+  },
+  "568": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 189,
+    "length": 104
+  },
+  "569": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 190,
+    "length": 77
+  },
+  "570": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 191,
+    "length": 98
+  },
+  "571": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 192,
+    "length": 155
+  },
+  "572": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 193,
+    "length": 95
+  },
+  "573": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 194,
+    "length": 91
+  },
+  "574": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 195,
+    "length": 104
+  },
+  "575": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 196,
+    "length": 77
+  },
+  "576": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 197,
+    "length": 170
+  },
+  "577": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 198,
+    "length": 138
+  },
+  "578": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 199,
+    "length": 82
+  },
+  "579": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 200,
+    "length": 172
+  },
+  "580": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 201,
+    "length": 91
+  },
+  "581": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 202,
+    "length": 95
+  },
+  "582": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 203,
+    "length": 80
+  },
+  "583": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 204,
+    "length": 160
+  },
+  "584": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 205,
+    "length": 155
+  },
+  "585": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 206,
+    "length": 130
+  },
+  "586": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 207,
+    "length": 153
+  },
+  "587": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 208,
+    "length": 95
+  },
+  "588": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 209,
+    "length": 92
+  },
+  "589": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 210,
+    "length": 147
+  },
+  "590": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 211,
+    "length": 90
+  },
+  "591": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 212,
+    "length": 128
+  },
+  "592": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 213,
+    "length": 100
+  },
+  "593": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 214,
+    "length": 167
+  },
+  "594": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 215,
+    "length": 178
+  },
+  "595": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 216,
+    "length": 170
+  },
+  "596": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 217,
+    "length": 100
+  },
+  "597": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 218,
+    "length": 90
+  },
+  "598": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 219,
+    "length": 99
+  },
+  "599": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 220,
+    "length": 138
+  },
+  "600": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 221,
+    "length": 102
+  },
+  "601": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 222,
+    "length": 120
+  },
+  "602": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 223,
+    "length": 85
+  },
+  "603": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 224,
+    "length": 188
+  },
+  "604": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 225,
+    "length": 106
+  },
+  "605": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 226,
+    "length": 93
+  },
+  "606": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 227,
+    "length": 126
+  },
+  "607": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 228,
+    "length": 103
+  },
+  "608": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 229,
+    "length": 104
+  },
+  "609": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 230,
+    "length": 90
+  },
+  "610": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 231,
+    "length": 95
+  },
+  "611": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 232,
+    "length": 126
+  },
+  "612": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 233,
+    "length": 107
+  },
+  "613": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 234,
+    "length": 90
+  },
+  "614": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 235,
+    "length": 176
+  },
+  "615": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 236,
+    "length": 79
+  },
+  "616": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 237,
+    "length": 96
+  },
+  "617": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 238,
+    "length": 96
+  },
+  "618": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 239,
+    "length": 94
+  },
+  "619": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 240,
+    "length": 104
+  },
+  "620": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 241,
+    "length": 84
+  },
+  "621": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 242,
+    "length": 92
+  },
+  "622": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 243,
+    "length": 85
+  },
+  "623": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 244,
+    "length": 149
+  },
+  "624": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 245,
+    "length": 183
+  },
+  "625": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 246,
+    "length": 182
+  },
+  "626": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 247,
+    "length": 90
+  },
+  "627": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 248,
+    "length": 184
+  },
+  "628": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 249,
+    "length": 92
+  },
+  "629": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 250,
+    "length": 99
+  },
+  "630": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 251,
+    "length": 99
+  },
+  "631": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 252,
+    "length": 142
+  },
+  "632": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 253,
+    "length": 131
+  },
+  "633": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 254,
+    "length": 153
+  },
+  "634": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 255,
+    "length": 95
+  },
+  "635": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 256,
+    "length": 120
+  },
+  "636": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 257,
+    "length": 97
+  },
+  "637": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 258,
+    "length": 99
+  },
+  "638": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 259,
+    "length": 96
+  },
+  "639": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 260,
+    "length": 107
+  },
+  "640": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 261,
+    "length": 81
+  },
+  "641": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 262,
+    "length": 119
+  },
+  "642": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 263,
+    "length": 90
+  },
+  "643": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 264,
+    "length": 93
+  },
+  "644": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 265,
+    "length": 104
+  },
+  "645": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 266,
+    "length": 90
+  },
+  "646": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 267,
+    "length": 106
+  },
+  "647": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 268,
+    "length": 134
+  },
+  "648": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 269,
+    "length": 129
+  },
+  "649": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 270,
+    "length": 92
+  },
+  "650": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 271,
+    "length": 147
+  },
+  "651": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 272,
+    "length": 201
+  },
+  "652": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 273,
+    "length": 177
+  },
+  "653": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 274,
+    "length": 89
+  },
+  "654": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 275,
+    "length": 79
+  },
+  "655": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 276,
+    "length": 87
+  },
+  "656": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 277,
+    "length": 105
+  },
+  "657": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 278,
+    "length": 96
+  },
+  "658": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 279,
+    "length": 86
+  },
+  "659": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 280,
+    "length": 136
+  },
+  "660": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 281,
+    "length": 90
+  },
+  "661": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 282,
+    "length": 105
+  },
+  "662": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 283,
+    "length": 98
+  },
+  "663": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 284,
+    "length": 136
+  },
+  "664": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 285,
+    "length": 139
+  },
+  "665": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 286,
+    "length": 95
+  },
+  "666": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 287,
+    "length": 167
+  },
+  "667": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 288,
+    "length": 254
+  },
+  "668": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 289,
+    "length": 107
+  },
+  "669": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 290,
+    "length": 88
+  },
+  "670": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 291,
+    "length": 95
+  },
+  "671": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 292,
+    "length": 152
+  },
+  "672": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 293,
+    "length": 196
+  },
+  "673": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 294,
+    "length": 123
+  },
+  "674": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 295,
+    "length": 96
+  },
+  "675": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 296,
+    "length": 216
+  },
+  "676": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 297,
+    "length": 104
+  },
+  "677": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 298,
+    "length": 112
+  },
+  "678": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 299,
+    "length": 116
+  },
+  "679": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 300,
+    "length": 96
+  },
+  "680": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 301,
+    "length": 178
+  },
+  "681": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 302,
+    "length": 91
+  },
+  "682": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 303,
+    "length": 100
+  },
+  "683": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 304,
+    "length": 158
+  },
+  "684": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 305,
+    "length": 184
+  },
+  "685": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 306,
+    "length": 142
+  },
+  "686": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 307,
+    "length": 106
+  },
+  "687": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 308,
+    "length": 128
+  },
+  "688": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 309,
+    "length": 114
+  },
+  "689": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 310,
+    "length": 109
+  },
+  "690": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 311,
+    "length": 99
+  },
+  "691": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 312,
+    "length": 97
+  },
+  "692": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 313,
+    "length": 96
+  },
+  "693": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 314,
+    "length": 185
+  },
+  "694": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 315,
+    "length": 173
+  },
+  "695": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 316,
+    "length": 152
+  },
+  "696": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 317,
+    "length": 104
+  },
+  "697": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 318,
+    "length": 122
+  },
+  "698": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 319,
+    "length": 98
+  },
+  "699": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 320,
+    "length": 97
+  },
+  "700": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 321,
+    "length": 91
+  },
+  "701": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 322,
+    "length": 198
+  },
+  "702": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 323,
+    "length": 106
+  },
+  "703": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 324,
+    "length": 139
+  },
+  "704": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 325,
+    "length": 98
+  },
+  "705": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 326,
+    "length": 103
+  },
+  "706": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 327,
+    "length": 123
+  },
+  "707": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 328,
+    "length": 104
+  },
+  "708": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 329,
+    "length": 88
+  },
+  "709": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 330,
+    "length": 99
+  },
+  "710": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 331,
+    "length": 145
+  },
+  "711": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 332,
+    "length": 251
+  },
+  "712": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 333,
+    "length": 87
+  },
+  "713": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 334,
+    "length": 139
+  },
+  "714": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 335,
+    "length": 113
+  },
+  "715": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 336,
+    "length": 141
+  },
+  "716": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 337,
+    "length": 89
+  },
+  "717": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 338,
+    "length": 86
+  },
+  "718": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 339,
+    "length": 93
+  },
+  "719": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 340,
+    "length": 189
+  },
+  "720": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 341,
+    "length": 103
+  },
+  "721": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 342,
+    "length": 102
+  },
+  "722": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 343,
+    "length": 128
+  },
+  "723": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 344,
+    "length": 80
+  },
+  "724": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 345,
+    "length": 101
+  },
+  "725": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 346,
+    "length": 129
+  },
+  "726": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 347,
+    "length": 89
+  },
+  "727": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 348,
+    "length": 87
+  },
+  "728": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 349,
+    "length": 92
+  },
+  "729": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 350,
+    "length": 92
+  },
+  "730": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 351,
+    "length": 104
+  },
+  "731": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 352,
+    "length": 112
+  },
+  "732": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 353,
+    "length": 98
+  },
+  "733": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 354,
+    "length": 163
+  },
+  "734": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 355,
+    "length": 156
+  },
+  "735": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 356,
+    "length": 116
+  },
+  "736": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 357,
+    "length": 88
+  },
+  "737": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 358,
+    "length": 194
+  },
+  "738": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 359,
+    "length": 219
+  },
+  "739": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 360,
+    "length": 155
+  },
+  "740": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 361,
+    "length": 115
+  },
+  "741": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 362,
+    "length": 114
+  },
+  "742": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 363,
+    "length": 187
+  },
+  "743": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 364,
+    "length": 99
+  },
+  "744": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 365,
+    "length": 146
+  },
+  "745": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 366,
+    "length": 105
+  },
+  "746": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 367,
+    "length": 89
+  },
+  "747": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 368,
+    "length": 94
+  },
+  "748": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 369,
+    "length": 92
+  },
+  "749": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 370,
+    "length": 83
+  },
+  "750": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 371,
+    "length": 86
+  },
+  "751": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 372,
+    "length": 108
+  },
+  "752": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 373,
+    "length": 215
+  },
+  "753": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 374,
+    "length": 89
+  },
+  "754": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 375,
+    "length": 125
+  },
+  "755": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 376,
+    "length": 117
+  },
+  "756": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 377,
+    "length": 106
+  },
+  "757": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 378,
+    "length": 148
+  },
+  "758": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 379,
+    "length": 209
+  },
+  "759": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 380,
+    "length": 96
+  },
+  "760": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 381,
+    "length": 110
+  },
+  "761": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 382,
+    "length": 175
+  },
+  "762": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 383,
+    "length": 202
+  },
+  "763": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 384,
+    "length": 102
+  },
+  "764": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 385,
+    "length": 101
+  },
+  "765": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 386,
+    "length": 128
+  },
+  "766": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 387,
+    "length": 121
+  },
+  "767": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 388,
+    "length": 105
+  },
+  "768": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 389,
+    "length": 88
+  },
+  "769": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 390,
+    "length": 149
+  },
+  "770": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 391,
+    "length": 95
+  },
+  "771": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 392,
+    "length": 110
+  },
+  "772": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 393,
+    "length": 133
+  },
+  "773": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 394,
+    "length": 153
+  },
+  "774": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 395,
+    "length": 95
+  },
+  "775": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 396,
+    "length": 93
+  },
+  "776": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 397,
+    "length": 96
+  },
+  "777": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 398,
+    "length": 95
+  },
+  "778": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 399,
+    "length": 154
+  },
+  "779": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 400,
+    "length": 126
+  },
+  "780": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 401,
+    "length": 121
+  },
+  "781": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 402,
+    "length": 125
+  },
+  "782": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 403,
+    "length": 215
+  },
+  "783": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 404,
+    "length": 86
+  },
+  "784": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 405,
+    "length": 196
+  },
+  "785": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 406,
+    "length": 93
+  },
+  "786": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 407,
+    "length": 114
+  },
+  "787": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 408,
+    "length": 111
+  },
+  "788": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 409,
+    "length": 92
+  },
+  "789": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 410,
+    "length": 103
+  },
+  "790": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 411,
+    "length": 187
+  },
+  "791": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 412,
+    "length": 102
+  },
+  "792": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 413,
+    "length": 158
+  },
+  "793": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 414,
+    "length": 103
+  },
+  "794": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 415,
+    "length": 108
+  },
+  "795": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 416,
+    "length": 114
+  },
+  "796": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 417,
+    "length": 98
+  },
+  "797": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 418,
+    "length": 109
+  },
+  "798": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 419,
+    "length": 173
+  },
+  "799": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 420,
+    "length": 96
+  },
+  "800": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 421,
+    "length": 79
+  },
+  "801": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 422,
+    "length": 92
+  },
+  "802": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 423,
+    "length": 160
+  },
+  "803": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 424,
+    "length": 97
+  },
+  "804": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 425,
+    "length": 90
+  },
+  "805": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 426,
+    "length": 95
+  },
+  "806": {
+    "variant": "libero_goal_no_noops_1.0.0_lerobot",
+    "episode_id": 427,
+    "length": 92
+  },
+  "807": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 0,
+    "length": 143
+  },
+  "808": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 1,
+    "length": 148
+  },
+  "809": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 2,
+    "length": 141
+  },
+  "810": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 3,
+    "length": 130
+  },
+  "811": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 4,
+    "length": 132
+  },
+  "812": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 5,
+    "length": 132
+  },
+  "813": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 6,
+    "length": 155
+  },
+  "814": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 7,
+    "length": 175
+  },
+  "815": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 8,
+    "length": 152
+  },
+  "816": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 9,
+    "length": 124
+  },
+  "817": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 10,
+    "length": 143
+  },
+  "818": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 11,
+    "length": 164
+  },
+  "819": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 12,
+    "length": 152
+  },
+  "820": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 13,
+    "length": 151
+  },
+  "821": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 14,
+    "length": 132
+  },
+  "822": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 15,
+    "length": 115
+  },
+  "823": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 16,
+    "length": 162
+  },
+  "824": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 17,
+    "length": 161
+  },
+  "825": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 18,
+    "length": 153
+  },
+  "826": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 19,
+    "length": 161
+  },
+  "827": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 20,
+    "length": 156
+  },
+  "828": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 21,
+    "length": 167
+  },
+  "829": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 22,
+    "length": 136
+  },
+  "830": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 23,
+    "length": 130
+  },
+  "831": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 24,
+    "length": 126
+  },
+  "832": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 25,
+    "length": 136
+  },
+  "833": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 26,
+    "length": 137
+  },
+  "834": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 27,
+    "length": 159
+  },
+  "835": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 28,
+    "length": 129
+  },
+  "836": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 29,
+    "length": 136
+  },
+  "837": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 30,
+    "length": 125
+  },
+  "838": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 31,
+    "length": 145
+  },
+  "839": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 32,
+    "length": 139
+  },
+  "840": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 33,
+    "length": 153
+  },
+  "841": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 34,
+    "length": 224
+  },
+  "842": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 35,
+    "length": 168
+  },
+  "843": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 36,
+    "length": 135
+  },
+  "844": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 37,
+    "length": 144
+  },
+  "845": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 38,
+    "length": 158
+  },
+  "846": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 39,
+    "length": 133
+  },
+  "847": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 40,
+    "length": 163
+  },
+  "848": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 41,
+    "length": 127
+  },
+  "849": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 42,
+    "length": 160
+  },
+  "850": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 43,
+    "length": 152
+  },
+  "851": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 44,
+    "length": 137
+  },
+  "852": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 45,
+    "length": 169
+  },
+  "853": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 46,
+    "length": 125
+  },
+  "854": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 47,
+    "length": 132
+  },
+  "855": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 48,
+    "length": 151
+  },
+  "856": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 49,
+    "length": 153
+  },
+  "857": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 50,
+    "length": 154
+  },
+  "858": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 51,
+    "length": 132
+  },
+  "859": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 52,
+    "length": 141
+  },
+  "860": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 53,
+    "length": 153
+  },
+  "861": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 54,
+    "length": 149
+  },
+  "862": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 55,
+    "length": 167
+  },
+  "863": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 56,
+    "length": 141
+  },
+  "864": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 57,
+    "length": 133
+  },
+  "865": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 58,
+    "length": 125
+  },
+  "866": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 59,
+    "length": 254
+  },
+  "867": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 60,
+    "length": 128
+  },
+  "868": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 61,
+    "length": 148
+  },
+  "869": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 62,
+    "length": 150
+  },
+  "870": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 63,
+    "length": 135
+  },
+  "871": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 64,
+    "length": 129
+  },
+  "872": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 65,
+    "length": 151
+  },
+  "873": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 66,
+    "length": 158
+  },
+  "874": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 67,
+    "length": 161
+  },
+  "875": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 68,
+    "length": 153
+  },
+  "876": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 69,
+    "length": 160
+  },
+  "877": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 70,
+    "length": 153
+  },
+  "878": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 71,
+    "length": 163
+  },
+  "879": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 72,
+    "length": 130
+  },
+  "880": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 73,
+    "length": 128
+  },
+  "881": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 74,
+    "length": 153
+  },
+  "882": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 75,
+    "length": 128
+  },
+  "883": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 76,
+    "length": 137
+  },
+  "884": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 77,
+    "length": 177
+  },
+  "885": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 78,
+    "length": 175
+  },
+  "886": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 79,
+    "length": 138
+  },
+  "887": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 80,
+    "length": 143
+  },
+  "888": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 81,
+    "length": 121
+  },
+  "889": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 82,
+    "length": 135
+  },
+  "890": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 83,
+    "length": 159
+  },
+  "891": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 84,
+    "length": 122
+  },
+  "892": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 85,
+    "length": 171
+  },
+  "893": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 86,
+    "length": 126
+  },
+  "894": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 87,
+    "length": 150
+  },
+  "895": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 88,
+    "length": 139
+  },
+  "896": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 89,
+    "length": 166
+  },
+  "897": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 90,
+    "length": 126
+  },
+  "898": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 91,
+    "length": 121
+  },
+  "899": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 92,
+    "length": 133
+  },
+  "900": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 93,
+    "length": 140
+  },
+  "901": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 94,
+    "length": 139
+  },
+  "902": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 95,
+    "length": 124
+  },
+  "903": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 96,
+    "length": 133
+  },
+  "904": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 97,
+    "length": 140
+  },
+  "905": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 98,
+    "length": 154
+  },
+  "906": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 99,
+    "length": 133
+  },
+  "907": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 100,
+    "length": 154
+  },
+  "908": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 101,
+    "length": 195
+  },
+  "909": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 102,
+    "length": 133
+  },
+  "910": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 103,
+    "length": 157
+  },
+  "911": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 104,
+    "length": 137
+  },
+  "912": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 105,
+    "length": 138
+  },
+  "913": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 106,
+    "length": 127
+  },
+  "914": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 107,
+    "length": 154
+  },
+  "915": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 108,
+    "length": 160
+  },
+  "916": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 109,
+    "length": 132
+  },
+  "917": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 110,
+    "length": 150
+  },
+  "918": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 111,
+    "length": 162
+  },
+  "919": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 112,
+    "length": 163
+  },
+  "920": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 113,
+    "length": 152
+  },
+  "921": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 114,
+    "length": 158
+  },
+  "922": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 115,
+    "length": 129
+  },
+  "923": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 116,
+    "length": 195
+  },
+  "924": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 117,
+    "length": 159
+  },
+  "925": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 118,
+    "length": 157
+  },
+  "926": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 119,
+    "length": 121
+  },
+  "927": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 120,
+    "length": 157
+  },
+  "928": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 121,
+    "length": 141
+  },
+  "929": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 122,
+    "length": 158
+  },
+  "930": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 123,
+    "length": 157
+  },
+  "931": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 124,
+    "length": 127
+  },
+  "932": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 125,
+    "length": 127
+  },
+  "933": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 126,
+    "length": 149
+  },
+  "934": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 127,
+    "length": 160
+  },
+  "935": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 128,
+    "length": 138
+  },
+  "936": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 129,
+    "length": 127
+  },
+  "937": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 130,
+    "length": 150
+  },
+  "938": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 131,
+    "length": 178
+  },
+  "939": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 132,
+    "length": 207
+  },
+  "940": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 133,
+    "length": 141
+  },
+  "941": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 134,
+    "length": 126
+  },
+  "942": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 135,
+    "length": 156
+  },
+  "943": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 136,
+    "length": 131
+  },
+  "944": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 137,
+    "length": 165
+  },
+  "945": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 138,
+    "length": 154
+  },
+  "946": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 139,
+    "length": 140
+  },
+  "947": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 140,
+    "length": 138
+  },
+  "948": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 141,
+    "length": 158
+  },
+  "949": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 142,
+    "length": 166
+  },
+  "950": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 143,
+    "length": 161
+  },
+  "951": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 144,
+    "length": 122
+  },
+  "952": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 145,
+    "length": 124
+  },
+  "953": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 146,
+    "length": 168
+  },
+  "954": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 147,
+    "length": 134
+  },
+  "955": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 148,
+    "length": 148
+  },
+  "956": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 149,
+    "length": 125
+  },
+  "957": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 150,
+    "length": 150
+  },
+  "958": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 151,
+    "length": 144
+  },
+  "959": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 152,
+    "length": 116
+  },
+  "960": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 153,
+    "length": 167
+  },
+  "961": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 154,
+    "length": 149
+  },
+  "962": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 155,
+    "length": 137
+  },
+  "963": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 156,
+    "length": 148
+  },
+  "964": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 157,
+    "length": 156
+  },
+  "965": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 158,
+    "length": 162
+  },
+  "966": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 159,
+    "length": 151
+  },
+  "967": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 160,
+    "length": 145
+  },
+  "968": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 161,
+    "length": 172
+  },
+  "969": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 162,
+    "length": 134
+  },
+  "970": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 163,
+    "length": 134
+  },
+  "971": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 164,
+    "length": 156
+  },
+  "972": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 165,
+    "length": 150
+  },
+  "973": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 166,
+    "length": 129
+  },
+  "974": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 167,
+    "length": 129
+  },
+  "975": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 168,
+    "length": 164
+  },
+  "976": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 169,
+    "length": 167
+  },
+  "977": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 170,
+    "length": 160
+  },
+  "978": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 171,
+    "length": 187
+  },
+  "979": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 172,
+    "length": 125
+  },
+  "980": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 173,
+    "length": 132
+  },
+  "981": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 174,
+    "length": 147
+  },
+  "982": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 175,
+    "length": 135
+  },
+  "983": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 176,
+    "length": 148
+  },
+  "984": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 177,
+    "length": 152
+  },
+  "985": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 178,
+    "length": 145
+  },
+  "986": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 179,
+    "length": 177
+  },
+  "987": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 180,
+    "length": 139
+  },
+  "988": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 181,
+    "length": 150
+  },
+  "989": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 182,
+    "length": 156
+  },
+  "990": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 183,
+    "length": 150
+  },
+  "991": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 184,
+    "length": 133
+  },
+  "992": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 185,
+    "length": 142
+  },
+  "993": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 186,
+    "length": 141
+  },
+  "994": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 187,
+    "length": 156
+  },
+  "995": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 188,
+    "length": 157
+  },
+  "996": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 189,
+    "length": 126
+  },
+  "997": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 190,
+    "length": 177
+  },
+  "998": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 191,
+    "length": 158
+  },
+  "999": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 192,
+    "length": 165
+  },
+  "1000": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 193,
+    "length": 127
+  },
+  "1001": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 194,
+    "length": 135
+  },
+  "1002": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 195,
+    "length": 172
+  },
+  "1003": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 196,
+    "length": 143
+  },
+  "1004": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 197,
+    "length": 142
+  },
+  "1005": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 198,
+    "length": 162
+  },
+  "1006": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 199,
+    "length": 151
+  },
+  "1007": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 200,
+    "length": 125
+  },
+  "1008": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 201,
+    "length": 140
+  },
+  "1009": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 202,
+    "length": 129
+  },
+  "1010": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 203,
+    "length": 144
+  },
+  "1011": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 204,
+    "length": 176
+  },
+  "1012": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 205,
+    "length": 152
+  },
+  "1013": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 206,
+    "length": 144
+  },
+  "1014": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 207,
+    "length": 164
+  },
+  "1015": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 208,
+    "length": 133
+  },
+  "1016": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 209,
+    "length": 139
+  },
+  "1017": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 210,
+    "length": 118
+  },
+  "1018": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 211,
+    "length": 179
+  },
+  "1019": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 212,
+    "length": 126
+  },
+  "1020": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 213,
+    "length": 161
+  },
+  "1021": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 214,
+    "length": 171
+  },
+  "1022": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 215,
+    "length": 175
+  },
+  "1023": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 216,
+    "length": 127
+  },
+  "1024": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 217,
+    "length": 143
+  },
+  "1025": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 218,
+    "length": 149
+  },
+  "1026": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 219,
+    "length": 146
+  },
+  "1027": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 220,
+    "length": 146
+  },
+  "1028": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 221,
+    "length": 116
+  },
+  "1029": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 222,
+    "length": 159
+  },
+  "1030": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 223,
+    "length": 161
+  },
+  "1031": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 224,
+    "length": 161
+  },
+  "1032": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 225,
+    "length": 157
+  },
+  "1033": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 226,
+    "length": 148
+  },
+  "1034": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 227,
+    "length": 132
+  },
+  "1035": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 228,
+    "length": 136
+  },
+  "1036": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 229,
+    "length": 162
+  },
+  "1037": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 230,
+    "length": 183
+  },
+  "1038": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 231,
+    "length": 135
+  },
+  "1039": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 232,
+    "length": 141
+  },
+  "1040": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 233,
+    "length": 122
+  },
+  "1041": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 234,
+    "length": 119
+  },
+  "1042": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 235,
+    "length": 144
+  },
+  "1043": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 236,
+    "length": 131
+  },
+  "1044": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 237,
+    "length": 141
+  },
+  "1045": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 238,
+    "length": 142
+  },
+  "1046": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 239,
+    "length": 126
+  },
+  "1047": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 240,
+    "length": 166
+  },
+  "1048": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 241,
+    "length": 171
+  },
+  "1049": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 242,
+    "length": 114
+  },
+  "1050": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 243,
+    "length": 123
+  },
+  "1051": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 244,
+    "length": 131
+  },
+  "1052": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 245,
+    "length": 147
+  },
+  "1053": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 246,
+    "length": 127
+  },
+  "1054": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 247,
+    "length": 124
+  },
+  "1055": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 248,
+    "length": 147
+  },
+  "1056": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 249,
+    "length": 163
+  },
+  "1057": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 250,
+    "length": 135
+  },
+  "1058": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 251,
+    "length": 141
+  },
+  "1059": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 252,
+    "length": 161
+  },
+  "1060": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 253,
+    "length": 156
+  },
+  "1061": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 254,
+    "length": 139
+  },
+  "1062": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 255,
+    "length": 140
+  },
+  "1063": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 256,
+    "length": 148
+  },
+  "1064": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 257,
+    "length": 157
+  },
+  "1065": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 258,
+    "length": 131
+  },
+  "1066": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 259,
+    "length": 164
+  },
+  "1067": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 260,
+    "length": 162
+  },
+  "1068": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 261,
+    "length": 168
+  },
+  "1069": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 262,
+    "length": 146
+  },
+  "1070": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 263,
+    "length": 133
+  },
+  "1071": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 264,
+    "length": 216
+  },
+  "1072": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 265,
+    "length": 133
+  },
+  "1073": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 266,
+    "length": 134
+  },
+  "1074": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 267,
+    "length": 149
+  },
+  "1075": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 268,
+    "length": 160
+  },
+  "1076": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 269,
+    "length": 173
+  },
+  "1077": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 270,
+    "length": 135
+  },
+  "1078": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 271,
+    "length": 143
+  },
+  "1079": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 272,
+    "length": 120
+  },
+  "1080": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 273,
+    "length": 143
+  },
+  "1081": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 274,
+    "length": 165
+  },
+  "1082": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 275,
+    "length": 150
+  },
+  "1083": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 276,
+    "length": 132
+  },
+  "1084": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 277,
+    "length": 138
+  },
+  "1085": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 278,
+    "length": 131
+  },
+  "1086": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 279,
+    "length": 154
+  },
+  "1087": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 280,
+    "length": 160
+  },
+  "1088": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 281,
+    "length": 153
+  },
+  "1089": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 282,
+    "length": 136
+  },
+  "1090": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 283,
+    "length": 219
+  },
+  "1091": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 284,
+    "length": 151
+  },
+  "1092": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 285,
+    "length": 137
+  },
+  "1093": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 286,
+    "length": 133
+  },
+  "1094": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 287,
+    "length": 148
+  },
+  "1095": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 288,
+    "length": 150
+  },
+  "1096": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 289,
+    "length": 149
+  },
+  "1097": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 290,
+    "length": 158
+  },
+  "1098": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 291,
+    "length": 129
+  },
+  "1099": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 292,
+    "length": 164
+  },
+  "1100": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 293,
+    "length": 179
+  },
+  "1101": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 294,
+    "length": 128
+  },
+  "1102": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 295,
+    "length": 150
+  },
+  "1103": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 296,
+    "length": 125
+  },
+  "1104": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 297,
+    "length": 168
+  },
+  "1105": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 298,
+    "length": 196
+  },
+  "1106": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 299,
+    "length": 169
+  },
+  "1107": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 300,
+    "length": 126
+  },
+  "1108": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 301,
+    "length": 137
+  },
+  "1109": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 302,
+    "length": 141
+  },
+  "1110": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 303,
+    "length": 151
+  },
+  "1111": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 304,
+    "length": 147
+  },
+  "1112": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 305,
+    "length": 150
+  },
+  "1113": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 306,
+    "length": 154
+  },
+  "1114": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 307,
+    "length": 127
+  },
+  "1115": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 308,
+    "length": 164
+  },
+  "1116": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 309,
+    "length": 130
+  },
+  "1117": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 310,
+    "length": 149
+  },
+  "1118": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 311,
+    "length": 155
+  },
+  "1119": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 312,
+    "length": 199
+  },
+  "1120": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 313,
+    "length": 194
+  },
+  "1121": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 314,
+    "length": 168
+  },
+  "1122": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 315,
+    "length": 120
+  },
+  "1123": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 316,
+    "length": 129
+  },
+  "1124": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 317,
+    "length": 155
+  },
+  "1125": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 318,
+    "length": 170
+  },
+  "1126": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 319,
+    "length": 131
+  },
+  "1127": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 320,
+    "length": 159
+  },
+  "1128": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 321,
+    "length": 157
+  },
+  "1129": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 322,
+    "length": 140
+  },
+  "1130": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 323,
+    "length": 166
+  },
+  "1131": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 324,
+    "length": 151
+  },
+  "1132": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 325,
+    "length": 136
+  },
+  "1133": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 326,
+    "length": 131
+  },
+  "1134": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 327,
+    "length": 139
+  },
+  "1135": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 328,
+    "length": 174
+  },
+  "1136": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 329,
+    "length": 129
+  },
+  "1137": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 330,
+    "length": 136
+  },
+  "1138": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 331,
+    "length": 154
+  },
+  "1139": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 332,
+    "length": 129
+  },
+  "1140": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 333,
+    "length": 162
+  },
+  "1141": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 334,
+    "length": 142
+  },
+  "1142": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 335,
+    "length": 145
+  },
+  "1143": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 336,
+    "length": 189
+  },
+  "1144": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 337,
+    "length": 134
+  },
+  "1145": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 338,
+    "length": 164
+  },
+  "1146": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 339,
+    "length": 163
+  },
+  "1147": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 340,
+    "length": 146
+  },
+  "1148": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 341,
+    "length": 150
+  },
+  "1149": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 342,
+    "length": 168
+  },
+  "1150": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 343,
+    "length": 149
+  },
+  "1151": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 344,
+    "length": 156
+  },
+  "1152": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 345,
+    "length": 152
+  },
+  "1153": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 346,
+    "length": 130
+  },
+  "1154": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 347,
+    "length": 175
+  },
+  "1155": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 348,
+    "length": 124
+  },
+  "1156": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 349,
+    "length": 142
+  },
+  "1157": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 350,
+    "length": 123
+  },
+  "1158": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 351,
+    "length": 154
+  },
+  "1159": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 352,
+    "length": 153
+  },
+  "1160": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 353,
+    "length": 141
+  },
+  "1161": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 354,
+    "length": 139
+  },
+  "1162": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 355,
+    "length": 164
+  },
+  "1163": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 356,
+    "length": 125
+  },
+  "1164": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 357,
+    "length": 132
+  },
+  "1165": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 358,
+    "length": 124
+  },
+  "1166": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 359,
+    "length": 148
+  },
+  "1167": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 360,
+    "length": 120
+  },
+  "1168": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 361,
+    "length": 149
+  },
+  "1169": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 362,
+    "length": 128
+  },
+  "1170": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 363,
+    "length": 123
+  },
+  "1171": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 364,
+    "length": 151
+  },
+  "1172": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 365,
+    "length": 142
+  },
+  "1173": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 366,
+    "length": 142
+  },
+  "1174": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 367,
+    "length": 135
+  },
+  "1175": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 368,
+    "length": 134
+  },
+  "1176": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 369,
+    "length": 146
+  },
+  "1177": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 370,
+    "length": 201
+  },
+  "1178": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 371,
+    "length": 146
+  },
+  "1179": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 372,
+    "length": 161
+  },
+  "1180": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 373,
+    "length": 175
+  },
+  "1181": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 374,
+    "length": 221
+  },
+  "1182": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 375,
+    "length": 132
+  },
+  "1183": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 376,
+    "length": 143
+  },
+  "1184": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 377,
+    "length": 141
+  },
+  "1185": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 378,
+    "length": 162
+  },
+  "1186": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 379,
+    "length": 175
+  },
+  "1187": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 380,
+    "length": 151
+  },
+  "1188": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 381,
+    "length": 145
+  },
+  "1189": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 382,
+    "length": 129
+  },
+  "1190": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 383,
+    "length": 136
+  },
+  "1191": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 384,
+    "length": 125
+  },
+  "1192": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 385,
+    "length": 157
+  },
+  "1193": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 386,
+    "length": 166
+  },
+  "1194": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 387,
+    "length": 144
+  },
+  "1195": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 388,
+    "length": 147
+  },
+  "1196": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 389,
+    "length": 134
+  },
+  "1197": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 390,
+    "length": 121
+  },
+  "1198": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 391,
+    "length": 187
+  },
+  "1199": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 392,
+    "length": 139
+  },
+  "1200": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 393,
+    "length": 133
+  },
+  "1201": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 394,
+    "length": 148
+  },
+  "1202": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 395,
+    "length": 139
+  },
+  "1203": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 396,
+    "length": 143
+  },
+  "1204": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 397,
+    "length": 162
+  },
+  "1205": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 398,
+    "length": 146
+  },
+  "1206": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 399,
+    "length": 150
+  },
+  "1207": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 400,
+    "length": 133
+  },
+  "1208": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 401,
+    "length": 145
+  },
+  "1209": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 402,
+    "length": 136
+  },
+  "1210": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 403,
+    "length": 162
+  },
+  "1211": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 404,
+    "length": 155
+  },
+  "1212": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 405,
+    "length": 153
+  },
+  "1213": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 406,
+    "length": 123
+  },
+  "1214": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 407,
+    "length": 148
+  },
+  "1215": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 408,
+    "length": 171
+  },
+  "1216": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 409,
+    "length": 180
+  },
+  "1217": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 410,
+    "length": 141
+  },
+  "1218": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 411,
+    "length": 145
+  },
+  "1219": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 412,
+    "length": 149
+  },
+  "1220": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 413,
+    "length": 150
+  },
+  "1221": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 414,
+    "length": 138
+  },
+  "1222": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 415,
+    "length": 128
+  },
+  "1223": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 416,
+    "length": 165
+  },
+  "1224": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 417,
+    "length": 146
+  },
+  "1225": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 418,
+    "length": 151
+  },
+  "1226": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 419,
+    "length": 177
+  },
+  "1227": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 420,
+    "length": 126
+  },
+  "1228": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 421,
+    "length": 124
+  },
+  "1229": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 422,
+    "length": 135
+  },
+  "1230": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 423,
+    "length": 131
+  },
+  "1231": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 424,
+    "length": 141
+  },
+  "1232": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 425,
+    "length": 128
+  },
+  "1233": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 426,
+    "length": 146
+  },
+  "1234": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 427,
+    "length": 169
+  },
+  "1235": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 428,
+    "length": 168
+  },
+  "1236": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 429,
+    "length": 135
+  },
+  "1237": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 430,
+    "length": 149
+  },
+  "1238": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 431,
+    "length": 164
+  },
+  "1239": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 432,
+    "length": 130
+  },
+  "1240": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 433,
+    "length": 155
+  },
+  "1241": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 434,
+    "length": 137
+  },
+  "1242": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 435,
+    "length": 155
+  },
+  "1243": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 436,
+    "length": 155
+  },
+  "1244": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 437,
+    "length": 150
+  },
+  "1245": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 438,
+    "length": 157
+  },
+  "1246": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 439,
+    "length": 132
+  },
+  "1247": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 440,
+    "length": 118
+  },
+  "1248": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 441,
+    "length": 135
+  },
+  "1249": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 442,
+    "length": 177
+  },
+  "1250": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 443,
+    "length": 153
+  },
+  "1251": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 444,
+    "length": 141
+  },
+  "1252": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 445,
+    "length": 125
+  },
+  "1253": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 446,
+    "length": 120
+  },
+  "1254": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 447,
+    "length": 142
+  },
+  "1255": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 448,
+    "length": 155
+  },
+  "1256": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 449,
+    "length": 128
+  },
+  "1257": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 450,
+    "length": 132
+  },
+  "1258": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 451,
+    "length": 148
+  },
+  "1259": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 452,
+    "length": 153
+  },
+  "1260": {
+    "variant": "libero_object_no_noops_1.0.0_lerobot",
+    "episode_id": 453,
+    "length": 152
+  },
+  "1261": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 0,
+    "length": 110
+  },
+  "1262": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 1,
+    "length": 138
+  },
+  "1263": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 2,
+    "length": 127
+  },
+  "1264": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 3,
+    "length": 100
+  },
+  "1265": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 4,
+    "length": 116
+  },
+  "1266": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 5,
+    "length": 107
+  },
+  "1267": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 6,
+    "length": 124
+  },
+  "1268": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 7,
+    "length": 129
+  },
+  "1269": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 8,
+    "length": 139
+  },
+  "1270": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 9,
+    "length": 148
+  },
+  "1271": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 10,
+    "length": 101
+  },
+  "1272": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 11,
+    "length": 84
+  },
+  "1273": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 12,
+    "length": 85
+  },
+  "1274": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 13,
+    "length": 113
+  },
+  "1275": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 14,
+    "length": 128
+  },
+  "1276": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 15,
+    "length": 140
+  },
+  "1277": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 16,
+    "length": 111
+  },
+  "1278": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 17,
+    "length": 101
+  },
+  "1279": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 18,
+    "length": 96
+  },
+  "1280": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 19,
+    "length": 107
+  },
+  "1281": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 20,
+    "length": 112
+  },
+  "1282": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 21,
+    "length": 84
+  },
+  "1283": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 22,
+    "length": 135
+  },
+  "1284": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 23,
+    "length": 149
+  },
+  "1285": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 24,
+    "length": 125
+  },
+  "1286": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 25,
+    "length": 132
+  },
+  "1287": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 26,
+    "length": 100
+  },
+  "1288": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 27,
+    "length": 86
+  },
+  "1289": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 28,
+    "length": 120
+  },
+  "1290": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 29,
+    "length": 164
+  },
+  "1291": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 30,
+    "length": 125
+  },
+  "1292": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 31,
+    "length": 157
+  },
+  "1293": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 32,
+    "length": 121
+  },
+  "1294": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 33,
+    "length": 120
+  },
+  "1295": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 34,
+    "length": 137
+  },
+  "1296": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 35,
+    "length": 135
+  },
+  "1297": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 36,
+    "length": 116
+  },
+  "1298": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 37,
+    "length": 131
+  },
+  "1299": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 38,
+    "length": 121
+  },
+  "1300": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 39,
+    "length": 102
+  },
+  "1301": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 40,
+    "length": 141
+  },
+  "1302": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 41,
+    "length": 156
+  },
+  "1303": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 42,
+    "length": 119
+  },
+  "1304": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 43,
+    "length": 113
+  },
+  "1305": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 44,
+    "length": 143
+  },
+  "1306": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 45,
+    "length": 132
+  },
+  "1307": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 46,
+    "length": 138
+  },
+  "1308": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 47,
+    "length": 142
+  },
+  "1309": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 48,
+    "length": 115
+  },
+  "1310": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 49,
+    "length": 111
+  },
+  "1311": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 50,
+    "length": 140
+  },
+  "1312": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 51,
+    "length": 145
+  },
+  "1313": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 52,
+    "length": 113
+  },
+  "1314": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 53,
+    "length": 117
+  },
+  "1315": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 54,
+    "length": 106
+  },
+  "1316": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 55,
+    "length": 103
+  },
+  "1317": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 56,
+    "length": 114
+  },
+  "1318": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 57,
+    "length": 135
+  },
+  "1319": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 58,
+    "length": 102
+  },
+  "1320": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 59,
+    "length": 123
+  },
+  "1321": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 60,
+    "length": 111
+  },
+  "1322": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 61,
+    "length": 120
+  },
+  "1323": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 62,
+    "length": 125
+  },
+  "1324": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 63,
+    "length": 99
+  },
+  "1325": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 64,
+    "length": 135
+  },
+  "1326": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 65,
+    "length": 144
+  },
+  "1327": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 66,
+    "length": 124
+  },
+  "1328": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 67,
+    "length": 111
+  },
+  "1329": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 68,
+    "length": 124
+  },
+  "1330": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 69,
+    "length": 168
+  },
+  "1331": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 70,
+    "length": 137
+  },
+  "1332": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 71,
+    "length": 125
+  },
+  "1333": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 72,
+    "length": 141
+  },
+  "1334": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 73,
+    "length": 147
+  },
+  "1335": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 74,
+    "length": 117
+  },
+  "1336": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 75,
+    "length": 135
+  },
+  "1337": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 76,
+    "length": 133
+  },
+  "1338": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 77,
+    "length": 125
+  },
+  "1339": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 78,
+    "length": 165
+  },
+  "1340": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 79,
+    "length": 122
+  },
+  "1341": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 80,
+    "length": 154
+  },
+  "1342": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 81,
+    "length": 126
+  },
+  "1343": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 82,
+    "length": 108
+  },
+  "1344": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 83,
+    "length": 112
+  },
+  "1345": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 84,
+    "length": 109
+  },
+  "1346": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 85,
+    "length": 123
+  },
+  "1347": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 86,
+    "length": 92
+  },
+  "1348": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 87,
+    "length": 114
+  },
+  "1349": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 88,
+    "length": 153
+  },
+  "1350": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 89,
+    "length": 127
+  },
+  "1351": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 90,
+    "length": 125
+  },
+  "1352": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 91,
+    "length": 96
+  },
+  "1353": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 92,
+    "length": 107
+  },
+  "1354": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 93,
+    "length": 138
+  },
+  "1355": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 94,
+    "length": 138
+  },
+  "1356": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 95,
+    "length": 137
+  },
+  "1357": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 96,
+    "length": 95
+  },
+  "1358": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 97,
+    "length": 105
+  },
+  "1359": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 98,
+    "length": 137
+  },
+  "1360": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 99,
+    "length": 134
+  },
+  "1361": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 100,
+    "length": 133
+  },
+  "1362": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 101,
+    "length": 144
+  },
+  "1363": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 102,
+    "length": 164
+  },
+  "1364": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 103,
+    "length": 167
+  },
+  "1365": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 104,
+    "length": 147
+  },
+  "1366": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 105,
+    "length": 94
+  },
+  "1367": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 106,
+    "length": 89
+  },
+  "1368": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 107,
+    "length": 88
+  },
+  "1369": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 108,
+    "length": 133
+  },
+  "1370": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 109,
+    "length": 152
+  },
+  "1371": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 110,
+    "length": 122
+  },
+  "1372": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 111,
+    "length": 115
+  },
+  "1373": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 112,
+    "length": 156
+  },
+  "1374": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 113,
+    "length": 124
+  },
+  "1375": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 114,
+    "length": 125
+  },
+  "1376": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 115,
+    "length": 126
+  },
+  "1377": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 116,
+    "length": 134
+  },
+  "1378": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 117,
+    "length": 115
+  },
+  "1379": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 118,
+    "length": 75
+  },
+  "1380": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 119,
+    "length": 110
+  },
+  "1381": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 120,
+    "length": 128
+  },
+  "1382": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 121,
+    "length": 121
+  },
+  "1383": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 122,
+    "length": 114
+  },
+  "1384": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 123,
+    "length": 126
+  },
+  "1385": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 124,
+    "length": 108
+  },
+  "1386": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 125,
+    "length": 97
+  },
+  "1387": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 126,
+    "length": 138
+  },
+  "1388": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 127,
+    "length": 106
+  },
+  "1389": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 128,
+    "length": 136
+  },
+  "1390": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 129,
+    "length": 130
+  },
+  "1391": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 130,
+    "length": 96
+  },
+  "1392": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 131,
+    "length": 122
+  },
+  "1393": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 132,
+    "length": 109
+  },
+  "1394": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 133,
+    "length": 163
+  },
+  "1395": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 134,
+    "length": 87
+  },
+  "1396": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 135,
+    "length": 110
+  },
+  "1397": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 136,
+    "length": 95
+  },
+  "1398": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 137,
+    "length": 142
+  },
+  "1399": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 138,
+    "length": 145
+  },
+  "1400": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 139,
+    "length": 140
+  },
+  "1401": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 140,
+    "length": 89
+  },
+  "1402": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 141,
+    "length": 173
+  },
+  "1403": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 142,
+    "length": 137
+  },
+  "1404": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 143,
+    "length": 91
+  },
+  "1405": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 144,
+    "length": 92
+  },
+  "1406": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 145,
+    "length": 126
+  },
+  "1407": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 146,
+    "length": 130
+  },
+  "1408": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 147,
+    "length": 136
+  },
+  "1409": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 148,
+    "length": 110
+  },
+  "1410": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 149,
+    "length": 89
+  },
+  "1411": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 150,
+    "length": 139
+  },
+  "1412": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 151,
+    "length": 145
+  },
+  "1413": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 152,
+    "length": 97
+  },
+  "1414": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 153,
+    "length": 155
+  },
+  "1415": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 154,
+    "length": 133
+  },
+  "1416": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 155,
+    "length": 133
+  },
+  "1417": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 156,
+    "length": 96
+  },
+  "1418": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 157,
+    "length": 152
+  },
+  "1419": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 158,
+    "length": 135
+  },
+  "1420": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 159,
+    "length": 156
+  },
+  "1421": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 160,
+    "length": 118
+  },
+  "1422": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 161,
+    "length": 129
+  },
+  "1423": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 162,
+    "length": 137
+  },
+  "1424": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 163,
+    "length": 129
+  },
+  "1425": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 164,
+    "length": 86
+  },
+  "1426": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 165,
+    "length": 115
+  },
+  "1427": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 166,
+    "length": 150
+  },
+  "1428": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 167,
+    "length": 111
+  },
+  "1429": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 168,
+    "length": 123
+  },
+  "1430": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 169,
+    "length": 169
+  },
+  "1431": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 170,
+    "length": 134
+  },
+  "1432": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 171,
+    "length": 131
+  },
+  "1433": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 172,
+    "length": 142
+  },
+  "1434": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 173,
+    "length": 134
+  },
+  "1435": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 174,
+    "length": 142
+  },
+  "1436": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 175,
+    "length": 109
+  },
+  "1437": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 176,
+    "length": 100
+  },
+  "1438": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 177,
+    "length": 106
+  },
+  "1439": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 178,
+    "length": 139
+  },
+  "1440": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 179,
+    "length": 129
+  },
+  "1441": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 180,
+    "length": 153
+  },
+  "1442": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 181,
+    "length": 124
+  },
+  "1443": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 182,
+    "length": 128
+  },
+  "1444": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 183,
+    "length": 136
+  },
+  "1445": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 184,
+    "length": 109
+  },
+  "1446": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 185,
+    "length": 106
+  },
+  "1447": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 186,
+    "length": 131
+  },
+  "1448": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 187,
+    "length": 119
+  },
+  "1449": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 188,
+    "length": 93
+  },
+  "1450": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 189,
+    "length": 92
+  },
+  "1451": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 190,
+    "length": 111
+  },
+  "1452": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 191,
+    "length": 96
+  },
+  "1453": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 192,
+    "length": 158
+  },
+  "1454": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 193,
+    "length": 145
+  },
+  "1455": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 194,
+    "length": 143
+  },
+  "1456": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 195,
+    "length": 129
+  },
+  "1457": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 196,
+    "length": 96
+  },
+  "1458": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 197,
+    "length": 130
+  },
+  "1459": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 198,
+    "length": 100
+  },
+  "1460": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 199,
+    "length": 109
+  },
+  "1461": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 200,
+    "length": 167
+  },
+  "1462": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 201,
+    "length": 129
+  },
+  "1463": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 202,
+    "length": 97
+  },
+  "1464": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 203,
+    "length": 113
+  },
+  "1465": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 204,
+    "length": 111
+  },
+  "1466": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 205,
+    "length": 125
+  },
+  "1467": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 206,
+    "length": 109
+  },
+  "1468": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 207,
+    "length": 95
+  },
+  "1469": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 208,
+    "length": 137
+  },
+  "1470": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 209,
+    "length": 159
+  },
+  "1471": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 210,
+    "length": 95
+  },
+  "1472": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 211,
+    "length": 122
+  },
+  "1473": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 212,
+    "length": 124
+  },
+  "1474": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 213,
+    "length": 158
+  },
+  "1475": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 214,
+    "length": 111
+  },
+  "1476": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 215,
+    "length": 125
+  },
+  "1477": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 216,
+    "length": 131
+  },
+  "1478": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 217,
+    "length": 122
+  },
+  "1479": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 218,
+    "length": 115
+  },
+  "1480": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 219,
+    "length": 127
+  },
+  "1481": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 220,
+    "length": 118
+  },
+  "1482": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 221,
+    "length": 98
+  },
+  "1483": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 222,
+    "length": 101
+  },
+  "1484": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 223,
+    "length": 182
+  },
+  "1485": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 224,
+    "length": 123
+  },
+  "1486": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 225,
+    "length": 124
+  },
+  "1487": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 226,
+    "length": 103
+  },
+  "1488": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 227,
+    "length": 133
+  },
+  "1489": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 228,
+    "length": 86
+  },
+  "1490": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 229,
+    "length": 127
+  },
+  "1491": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 230,
+    "length": 100
+  },
+  "1492": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 231,
+    "length": 137
+  },
+  "1493": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 232,
+    "length": 84
+  },
+  "1494": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 233,
+    "length": 142
+  },
+  "1495": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 234,
+    "length": 135
+  },
+  "1496": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 235,
+    "length": 100
+  },
+  "1497": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 236,
+    "length": 140
+  },
+  "1498": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 237,
+    "length": 131
+  },
+  "1499": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 238,
+    "length": 117
+  },
+  "1500": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 239,
+    "length": 91
+  },
+  "1501": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 240,
+    "length": 154
+  },
+  "1502": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 241,
+    "length": 146
+  },
+  "1503": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 242,
+    "length": 105
+  },
+  "1504": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 243,
+    "length": 89
+  },
+  "1505": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 244,
+    "length": 150
+  },
+  "1506": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 245,
+    "length": 79
+  },
+  "1507": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 246,
+    "length": 107
+  },
+  "1508": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 247,
+    "length": 113
+  },
+  "1509": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 248,
+    "length": 123
+  },
+  "1510": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 249,
+    "length": 114
+  },
+  "1511": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 250,
+    "length": 124
+  },
+  "1512": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 251,
+    "length": 138
+  },
+  "1513": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 252,
+    "length": 111
+  },
+  "1514": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 253,
+    "length": 119
+  },
+  "1515": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 254,
+    "length": 114
+  },
+  "1516": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 255,
+    "length": 136
+  },
+  "1517": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 256,
+    "length": 127
+  },
+  "1518": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 257,
+    "length": 133
+  },
+  "1519": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 258,
+    "length": 121
+  },
+  "1520": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 259,
+    "length": 134
+  },
+  "1521": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 260,
+    "length": 128
+  },
+  "1522": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 261,
+    "length": 97
+  },
+  "1523": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 262,
+    "length": 130
+  },
+  "1524": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 263,
+    "length": 123
+  },
+  "1525": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 264,
+    "length": 119
+  },
+  "1526": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 265,
+    "length": 130
+  },
+  "1527": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 266,
+    "length": 134
+  },
+  "1528": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 267,
+    "length": 113
+  },
+  "1529": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 268,
+    "length": 111
+  },
+  "1530": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 269,
+    "length": 126
+  },
+  "1531": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 270,
+    "length": 142
+  },
+  "1532": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 271,
+    "length": 96
+  },
+  "1533": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 272,
+    "length": 165
+  },
+  "1534": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 273,
+    "length": 127
+  },
+  "1535": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 274,
+    "length": 92
+  },
+  "1536": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 275,
+    "length": 121
+  },
+  "1537": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 276,
+    "length": 132
+  },
+  "1538": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 277,
+    "length": 145
+  },
+  "1539": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 278,
+    "length": 122
+  },
+  "1540": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 279,
+    "length": 104
+  },
+  "1541": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 280,
+    "length": 143
+  },
+  "1542": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 281,
+    "length": 117
+  },
+  "1543": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 282,
+    "length": 145
+  },
+  "1544": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 283,
+    "length": 121
+  },
+  "1545": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 284,
+    "length": 106
+  },
+  "1546": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 285,
+    "length": 173
+  },
+  "1547": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 286,
+    "length": 104
+  },
+  "1548": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 287,
+    "length": 96
+  },
+  "1549": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 288,
+    "length": 125
+  },
+  "1550": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 289,
+    "length": 120
+  },
+  "1551": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 290,
+    "length": 151
+  },
+  "1552": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 291,
+    "length": 110
+  },
+  "1553": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 292,
+    "length": 133
+  },
+  "1554": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 293,
+    "length": 101
+  },
+  "1555": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 294,
+    "length": 131
+  },
+  "1556": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 295,
+    "length": 110
+  },
+  "1557": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 296,
+    "length": 98
+  },
+  "1558": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 297,
+    "length": 117
+  },
+  "1559": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 298,
+    "length": 112
+  },
+  "1560": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 299,
+    "length": 105
+  },
+  "1561": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 300,
+    "length": 121
+  },
+  "1562": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 301,
+    "length": 117
+  },
+  "1563": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 302,
+    "length": 151
+  },
+  "1564": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 303,
+    "length": 114
+  },
+  "1565": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 304,
+    "length": 110
+  },
+  "1566": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 305,
+    "length": 143
+  },
+  "1567": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 306,
+    "length": 92
+  },
+  "1568": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 307,
+    "length": 92
+  },
+  "1569": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 308,
+    "length": 103
+  },
+  "1570": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 309,
+    "length": 106
+  },
+  "1571": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 310,
+    "length": 133
+  },
+  "1572": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 311,
+    "length": 116
+  },
+  "1573": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 312,
+    "length": 117
+  },
+  "1574": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 313,
+    "length": 105
+  },
+  "1575": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 314,
+    "length": 133
+  },
+  "1576": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 315,
+    "length": 158
+  },
+  "1577": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 316,
+    "length": 111
+  },
+  "1578": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 317,
+    "length": 99
+  },
+  "1579": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 318,
+    "length": 108
+  },
+  "1580": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 319,
+    "length": 100
+  },
+  "1581": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 320,
+    "length": 132
+  },
+  "1582": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 321,
+    "length": 137
+  },
+  "1583": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 322,
+    "length": 97
+  },
+  "1584": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 323,
+    "length": 115
+  },
+  "1585": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 324,
+    "length": 128
+  },
+  "1586": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 325,
+    "length": 131
+  },
+  "1587": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 326,
+    "length": 137
+  },
+  "1588": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 327,
+    "length": 189
+  },
+  "1589": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 328,
+    "length": 93
+  },
+  "1590": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 329,
+    "length": 164
+  },
+  "1591": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 330,
+    "length": 170
+  },
+  "1592": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 331,
+    "length": 95
+  },
+  "1593": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 332,
+    "length": 124
+  },
+  "1594": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 333,
+    "length": 110
+  },
+  "1595": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 334,
+    "length": 139
+  },
+  "1596": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 335,
+    "length": 141
+  },
+  "1597": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 336,
+    "length": 96
+  },
+  "1598": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 337,
+    "length": 129
+  },
+  "1599": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 338,
+    "length": 116
+  },
+  "1600": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 339,
+    "length": 97
+  },
+  "1601": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 340,
+    "length": 134
+  },
+  "1602": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 341,
+    "length": 95
+  },
+  "1603": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 342,
+    "length": 122
+  },
+  "1604": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 343,
+    "length": 120
+  },
+  "1605": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 344,
+    "length": 119
+  },
+  "1606": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 345,
+    "length": 113
+  },
+  "1607": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 346,
+    "length": 137
+  },
+  "1608": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 347,
+    "length": 89
+  },
+  "1609": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 348,
+    "length": 99
+  },
+  "1610": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 349,
+    "length": 92
+  },
+  "1611": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 350,
+    "length": 123
+  },
+  "1612": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 351,
+    "length": 124
+  },
+  "1613": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 352,
+    "length": 108
+  },
+  "1614": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 353,
+    "length": 133
+  },
+  "1615": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 354,
+    "length": 90
+  },
+  "1616": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 355,
+    "length": 124
+  },
+  "1617": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 356,
+    "length": 92
+  },
+  "1618": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 357,
+    "length": 90
+  },
+  "1619": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 358,
+    "length": 156
+  },
+  "1620": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 359,
+    "length": 162
+  },
+  "1621": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 360,
+    "length": 150
+  },
+  "1622": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 361,
+    "length": 131
+  },
+  "1623": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 362,
+    "length": 127
+  },
+  "1624": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 363,
+    "length": 108
+  },
+  "1625": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 364,
+    "length": 149
+  },
+  "1626": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 365,
+    "length": 112
+  },
+  "1627": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 366,
+    "length": 136
+  },
+  "1628": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 367,
+    "length": 139
+  },
+  "1629": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 368,
+    "length": 100
+  },
+  "1630": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 369,
+    "length": 99
+  },
+  "1631": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 370,
+    "length": 120
+  },
+  "1632": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 371,
+    "length": 123
+  },
+  "1633": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 372,
+    "length": 193
+  },
+  "1634": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 373,
+    "length": 125
+  },
+  "1635": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 374,
+    "length": 109
+  },
+  "1636": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 375,
+    "length": 140
+  },
+  "1637": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 376,
+    "length": 141
+  },
+  "1638": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 377,
+    "length": 99
+  },
+  "1639": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 378,
+    "length": 116
+  },
+  "1640": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 379,
+    "length": 172
+  },
+  "1641": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 380,
+    "length": 93
+  },
+  "1642": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 381,
+    "length": 90
+  },
+  "1643": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 382,
+    "length": 128
+  },
+  "1644": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 383,
+    "length": 136
+  },
+  "1645": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 384,
+    "length": 155
+  },
+  "1646": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 385,
+    "length": 98
+  },
+  "1647": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 386,
+    "length": 120
+  },
+  "1648": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 387,
+    "length": 140
+  },
+  "1649": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 388,
+    "length": 114
+  },
+  "1650": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 389,
+    "length": 129
+  },
+  "1651": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 390,
+    "length": 182
+  },
+  "1652": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 391,
+    "length": 120
+  },
+  "1653": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 392,
+    "length": 141
+  },
+  "1654": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 393,
+    "length": 128
+  },
+  "1655": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 394,
+    "length": 124
+  },
+  "1656": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 395,
+    "length": 129
+  },
+  "1657": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 396,
+    "length": 126
+  },
+  "1658": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 397,
+    "length": 101
+  },
+  "1659": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 398,
+    "length": 98
+  },
+  "1660": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 399,
+    "length": 92
+  },
+  "1661": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 400,
+    "length": 130
+  },
+  "1662": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 401,
+    "length": 99
+  },
+  "1663": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 402,
+    "length": 138
+  },
+  "1664": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 403,
+    "length": 150
+  },
+  "1665": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 404,
+    "length": 117
+  },
+  "1666": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 405,
+    "length": 130
+  },
+  "1667": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 406,
+    "length": 132
+  },
+  "1668": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 407,
+    "length": 102
+  },
+  "1669": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 408,
+    "length": 98
+  },
+  "1670": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 409,
+    "length": 90
+  },
+  "1671": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 410,
+    "length": 120
+  },
+  "1672": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 411,
+    "length": 113
+  },
+  "1673": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 412,
+    "length": 130
+  },
+  "1674": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 413,
+    "length": 119
+  },
+  "1675": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 414,
+    "length": 138
+  },
+  "1676": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 415,
+    "length": 140
+  },
+  "1677": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 416,
+    "length": 142
+  },
+  "1678": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 417,
+    "length": 97
+  },
+  "1679": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 418,
+    "length": 88
+  },
+  "1680": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 419,
+    "length": 98
+  },
+  "1681": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 420,
+    "length": 152
+  },
+  "1682": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 421,
+    "length": 111
+  },
+  "1683": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 422,
+    "length": 124
+  },
+  "1684": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 423,
+    "length": 102
+  },
+  "1685": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 424,
+    "length": 138
+  },
+  "1686": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 425,
+    "length": 117
+  },
+  "1687": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 426,
+    "length": 143
+  },
+  "1688": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 427,
+    "length": 145
+  },
+  "1689": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 428,
+    "length": 102
+  },
+  "1690": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 429,
+    "length": 133
+  },
+  "1691": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 430,
+    "length": 140
+  },
+  "1692": {
+    "variant": "libero_spatial_no_noops_1.0.0_lerobot",
+    "episode_id": 431,
+    "length": 109
+  }
+}
