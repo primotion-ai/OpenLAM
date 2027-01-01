@@ -6,7 +6,7 @@
 </p>
 
 <h3 align="center">
-  <a href="https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf"><img src="docs/assets/arxiv.svg" alt="" width="22" align="absmiddle">&#8239;<strong>Tech&nbsp;Report</strong></a> &nbsp;
+  <a href="https://arxiv.org/abs/2612.49308"><img src="docs/assets/arxiv.svg" alt="" width="22" align="absmiddle">&#8239;<strong>Tech&nbsp;Report</strong></a> &nbsp;
   <a href="https://primotion-ai.github.io/OpenLAM/"><img src="docs/assets/website.svg" alt="" width="22" align="absmiddle">&#8239;<strong>Website</strong></a> &nbsp;
   <a href="#4-models"><img src="docs/assets/favicon.svg" alt="" width="22" align="absmiddle">&#8239;<strong>Models</strong></a> &nbsp;
   <a href="https://huggingface.co/primotion-ai"><img src="docs/assets/huggingface.svg" alt="" width="22" align="absmiddle">&#8239;<strong>Hugging&nbsp;Face</strong></a> &nbsp;
@@ -346,18 +346,13 @@ Scan with WeChat to join the OpenLAM discussion group.
 ## 7. Citation
 
 ```bibtex
-@misc{tang2026openlam,
-  title        = {{OpenLAM}: A Latent Action Foundation Model for World Modeling and Robot Control},
-  author       = {Tang, Zuojin and Peng, Yunchuan and You, Jingzhou and Guo, Zeyu and
-               Liu, Yechi and Cui, Renwen and Lang, Siyi and Luo, Feifan and
-               He, Haisen and Jiao, Tiancai and Bai, Yifan and Bu, Xizhou and
-               Liu, Bin and Ma, De and Lai, Zhengqin and Meng, Xinpan and
-               Liu, Haoyun and Liu, Zihao and Dong, Songlin and Cheng, De and
-               Kang, Zhijie and Zhang, Hanqi and Huang, Chunsen and Zhang, Gangcheng and
-               Chang, Xinyuan and Ma, Zhiheng and Pan, Gang},
-  year         = {2026},
-  month        = dec,
-  howpublished = {Technical report},
-  url          = {https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf}
+@misc{tang2026openlamlatentactionfoundation,
+      title={OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control},
+      author={Zuojin Tang and Yunchuan Peng and Jingzhou You and Zeyu Guo and Yechi Liu and Renwen Cui and Siyi Lang and Feifan Luo and Haisen He and Tiancai Jiao and Yifan Bai and Xizhou Bu and Bin Liu and De Ma and Zhengqin Lai and Xinpan Meng and Haoyun Liu and Zihao Liu and Songlin Dong and De Cheng and Zhijie Kang and Hanqi Zhang and Chunsen Huang and Gangcheng Zhang and Xinyuan Chang and Zhiheng Ma and Gang Pan},
+      year={2026},
+      eprint={2612.49308},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.49308},
 }
 ```

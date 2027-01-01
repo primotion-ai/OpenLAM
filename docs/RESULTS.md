@@ -13,7 +13,7 @@ We evaluated frozen encoders at step 50,000 using posterior means. Human and Rob
 | OpenLAM‑7B | 66.98% | 66.34% | 66.66% | 0.25 | 0.08 | 0.46 | 0.49 | 0.32 |
 | OpenLAM‑14B | 67.34% | 65.86% | 66.60% | 0.24 | 0.08 | 0.46 | 0.50 | 0.32 |
 
-We use the LARYBench validation splits, including the seen splits for RoboCOIN and AgiBot-Beta. Each task has equal weight within its metric. We compute the means before rounding ([Table 23](https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf#page=51)).
+We use the LARYBench validation splits, including the seen splits for RoboCOIN and AgiBot-Beta. Each task has equal weight within its metric. We compute the means before rounding ([Table 23](https://arxiv.org/abs/2612.49308)).
 
 Regression uses the epoch with the lowest validation MSE. Classification uses the final epoch and complete batches of 2,048. Top-1 covers 194,560 of 195,690 indexed Composite Human examples and 159,744 of 161,527 indexed Composite Robot examples. The projected 14B readout follows a [separate protocol](../openlam/evaluation/larybench/#3-probes-and-readouts).
 

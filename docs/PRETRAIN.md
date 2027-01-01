@@ -47,7 +47,7 @@ torchrun --nnodes=6 --nproc-per-node=8 --node-rank="$NODE_RANK" \
 
 ## 3. Source proportions
 
-For pretraining, we sampled 72 million RGB frame pairs from 21,968.19 hours of video across 11 datasets ([Table 1](https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf#page=5)). Each camera view contributes separate frame pairs, but we count the duration of each recording only once. We sum the durations of sampled trajectories before rounding to two decimal places.
+For pretraining, we sampled 72 million RGB frame pairs from 21,968.19 hours of video across 11 datasets ([Table 1](https://arxiv.org/abs/2612.49308)). Each camera view contributes separate frame pairs, but we count the duration of each recording only once. We sum the durations of sampled trajectories before rounding to two decimal places.
 
 The cleaned pool contains 72,731,541 candidate pairs. The last two columns give cumulative counts from replaying the training order. The 50k column matches the sampled pairs in Table 1 (50,000 updates × 1,440 pairs per update).
 

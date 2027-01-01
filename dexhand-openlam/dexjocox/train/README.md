@@ -10,7 +10,7 @@ bash 2/launch.sh --dry-run
 
 ## 1. Experiments
 
-The directory number matches [Table 17 and Figure 23](https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf#page=35). For example, `bash 4/launch.sh --dry-run` previews A4. From the repository root, use `bash wam-openlam/train/train.sh dexjoco-A4 --dry-run` or the numeric alias `dexjoco-4`.
+The directory number matches [Table 17 and Figure 23](https://arxiv.org/abs/2612.49308). For example, `bash 4/launch.sh --dry-run` previews A4. From the repository root, use `bash wam-openlam/train/train.sh dexjoco-A4 --dry-run` or the numeric alias `dexjoco-4`.
 
 | Table 17 | Config | LA width | Attention | LA coefficient |
 |---|---|---:|---|---:|

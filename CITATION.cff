@@ -1,16 +1,18 @@
 cff-version: 1.2.0
-message: "If you use OpenLAM, please cite the technical report."
+message: "If you use OpenLAM, please cite the OpenLAM paper on arXiv."
 type: software
 title: OpenLAM
 authors:
   - name: OpenLAM contributors
 repository-code: "https://github.com/primotion-ai/OpenLAM"
 preferred-citation:
-  type: report
+  type: generic
   title: "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control"
   year: 2026
   month: 12
-  url: "https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf"
+  doi: "10.48550/arXiv.2612.49308"
+  url: "https://arxiv.org/abs/2612.49308"
+  notes: "arXiv:2612.49308 [cs.RO]"
   authors:
     - family-names: "Tang"
       given-names: "Zuojin"

@@ -36,7 +36,7 @@ Train one policy per task with a separate projection for each view and a latent 
 | Carton folding (`paperbox`) | 64 | 7 |
 | Pen capping and placement (`pen`) | 89 | 10 |
 
-For all four YAM tasks, use the checkpoint saved after 3,000 fine-tuning updates. Run 20 trials per policy per task. Record one binary outcome per trial using the success criteria in [Appendix B.3](../OpenLAM.pdf#page=56). Count timeouts as failures and log equipment faults separately.
+For all four YAM tasks, use the checkpoint saved after 3,000 fine-tuning updates. Run 20 trials per policy per task. Record one binary outcome per trial using the success criteria in [Appendix B.3](https://arxiv.org/abs/2612.49308). Count timeouts as failures and log equipment faults separately.
 
 The scorer groups older YAM logs using `plug_insertion` under `socket`. Episode IDs must be unique across both names.
 
